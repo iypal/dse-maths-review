@@ -1,0 +1,348 @@
+{
+  "id": "4bf73072ca9c2b699c06162d4c0e85c2ea334d1cbe9322aea615350d5c4835a7",
+  "title": "A1 每課一題",
+  "english": "Topic practice",
+  "count": 21,
+  "marks": 78,
+  "coverQuestion": 4,
+  "cover": "figures/ad5be78ef87d19e0687f4b06a02ad6c2d8e91ccc320534a95ea19a5d826c7d24.png",
+  "pdfNames": {
+    "zh": "A1 每課一題 - 中文學生卷.pdf",
+    "en": "A1 每課一題 - 英文學生卷.pdf"
+  },
+  "sourceFile": "Maths/runs/A1-final/逐課驗收/題目及評分.json",
+  "questions": [
+    {
+      "q": 1,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "(a) 化簡 (x+1)/(x−3) − (2x+14)/[(x−3)(x+2)]。（3 分）\n(b) 寫出使原式沒有定義的兩個實數 x，先寫較小者。（1 分）",
+        "page": 1
+      },
+      "en": {
+        "stem": "(a) Simplify (x+1)/(x−3) − (2x+14)/[(x−3)(x+2)]. (3 marks)\n(b) Write down the two real values of x for which the original expression is undefined, giving the smaller value first. (1 mark)",
+        "page": 1
+      }
+    },
+    {
+      "q": 2,
+      "marks": 2,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "一次量度所得的質量為 0.0396 kg。寫出此質量的近似值，以 kg 為單位，並在答案中清楚顯示所要求的有效數字位數。\n(a) 準至一位有效數字。（1 分）\n(b) 準至兩位有效數字。（1 分）",
+        "page": 2
+      },
+      "en": {
+        "stem": "A mass is measured as 0.0396 kg. Round it in kg, showing the requested number of significant figures in each answer.\n(a) Give the mass correct to one significant figure. (1 mark)\n(b) Give the mass correct to two significant figures. (1 mark)",
+        "page": 2
+      }
+    },
+    {
+      "q": 3,
+      "marks": 3,
+      "parts": [],
+      "zh": {
+        "stem": "已知 r=(3u−2v)/(u+v)，其中 u+v≠0、v≠0 及 r≠3。以 u 為公式的主項。",
+        "page": 3
+      },
+      "en": {
+        "stem": "It is given that r=(3u−2v)/(u+v), where u+v≠0, v≠0 and r≠3. Make u the subject of the formula.",
+        "page": 3
+      }
+    },
+    {
+      "q": 4,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "AC 是圓 ABCD 的直徑。弦 BD 與 AC 交於 E，圖中標示 ∠BAC=41° 及 ∠BEC=78°。\n(a) 求 ∠BCA。（2 分）\n(b) 一名學生認為 ∠DAC=∠BCA。求 ∠DAC，並以理由判斷這個說法是否成立。（2 分）",
+        "page": 4,
+        "figure": "figures/ad5be78ef87d19e0687f4b06a02ad6c2d8e91ccc320534a95ea19a5d826c7d24.png"
+      },
+      "en": {
+        "stem": "AC is a diameter of circle ABCD. Chords BD and AC meet at E. The figure shows ∠BAC=41° and ∠BEC=78°.\n(a) Find ∠BCA. (2 marks)\n(b) A student claims that ∠DAC=∠BCA. Find ∠DAC and justify whether the claim is correct. (2 marks)",
+        "page": 4,
+        "figure": "figures/ad5be78ef87d19e0687f4b06a02ad6c2d8e91ccc320534a95ea19a5d826c7d24.png"
+      }
+    },
+    {
+      "q": 5,
+      "marks": 3,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "點 A(−2,5) 關於 x 軸反射至 A′。點 B 的坐標為 (4,3)。\n(a) 寫出 A′ 的坐標。（1 分）\n(b) 動點 P 到 A′ 和 B 的距離相等。求 P 的軌跡方程。（2 分）",
+        "page": 5
+      },
+      "en": {
+        "stem": "Point A(−2,5) is reflected in the x-axis to A′. Point B has coordinates (4,3).\n(a) Write down the coordinates of A′. (1 mark)\n(b) A moving point P is equidistant from A′ and B. Find the equation of the locus of P. (2 marks)",
+        "page": 5
+      }
+    },
+    {
+      "q": 6,
+      "marks": 3,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "(a) 因式分解 4s²+4st−15t²。（1 分）\n(b) 因式分解 4s²+4st−15t²+6tu−4su。（2 分）",
+        "page": 6
+      },
+      "en": {
+        "stem": "(a) Factorize 4s²+4st−15t². (1 mark)\n(b) Factorize 4s²+4st−15t²+6tu−4su. (2 marks)",
+        "page": 6
+      }
+    },
+    {
+      "q": 7,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "圖中 D、E 分別在 △ABC 的邊 AB、AC 上，且 DE∥BC。圖上標示 AD=5 cm、DB=7 cm、DE=8 cm。\n(a) 求 BC 的長度。（3 分）\n(b) 一名學生說 △ADE 的面積是 △ABC 面積的 5/12。求正確的面積比值，並判斷該說法。（1 分）",
+        "page": 7,
+        "figure": "figures/6a76eba64e3d09d8342e14b210aab84641f7c3fdf3aaa29f8c19df8295bc90ed.png"
+      },
+      "en": {
+        "stem": "In the figure, D and E lie on AB and AC respectively in triangle ABC, with DE∥BC. The marked lengths are AD=5 cm, DB=7 cm and DE=8 cm.\n(a) Find the length of BC. (3 marks)\n(b) A student claims that the area of triangle ADE is 5/12 of the area of triangle ABC. Find the correct fraction and decide whether the claim is correct. (1 mark)",
+        "page": 7,
+        "figure": "figures/6a76eba64e3d09d8342e14b210aab84641f7c3fdf3aaa29f8c19df8295bc90ed.png"
+      }
+    },
+    {
+      "q": 8,
+      "marks": 3,
+      "parts": [],
+      "zh": {
+        "stem": "設 a、b 為非零數。化簡 (3a⁻²b)⁻² ÷ (2ab⁻³)，並以正指數表示答案。",
+        "page": 8
+      },
+      "en": {
+        "stem": "Let a and b be non-zero. Simplify (3a⁻²b)⁻² ÷ (2ab⁻³), expressing your answer with positive indices.",
+        "page": 8
+      }
+    },
+    {
+      "q": 9,
+      "marks": 4,
+      "parts": [],
+      "zh": {
+        "stem": "展覽會的標準票每張 18 元，優惠票每張 11 元。某時段共售出 43 張票，票款合共 641 元。分別求標準票及優惠票的售出數目。",
+        "page": 9
+      },
+      "en": {
+        "stem": "At an exhibition, a standard ticket costs $18 and a concession ticket costs $11. In one period, 43 tickets are sold for a total of $641. Find the numbers of standard tickets and concession tickets sold, in that order.",
+        "page": 9
+      }
+    },
+    {
+      "q": 10,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "(a) 求同時滿足 5−3x>−5 及 (x+7)/2≥2 的實數 x 的範圍。（3 分）\n(b) 有多少個整數滿足 (a) 的兩個不等式？（1 分）",
+        "page": 10
+      },
+      "en": {
+        "stem": "(a) Find the range of real values of x satisfying both 5−3x>−5 and (x+7)/2≥2. (3 marks)\n(b) How many integers satisfy both inequalities in (a)? (1 mark)",
+        "page": 10
+      }
+    },
+    {
+      "q": 11,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "五粒砝碼逐一量度，每粒的質量均錄得為 40 g，準至最接近的 1 g。以下取近似值時，若數值正好居中，取較大的刻度值。\n(a) 求五粒砝碼的總質量的最小可能值。（2 分）\n(b) 若把五粒砝碼一起量度，並準至最接近的 5 g，有可能錄得 205 g 嗎？解釋你的答案。（2 分）",
+        "page": 11
+      },
+      "en": {
+        "stem": "Five weights are measured separately. Each has a recorded mass of 40 g correct to the nearest 1 g. For all rounding in this question, an exact halfway value is rounded to the higher mark.\n(a) Find the least possible total mass of the five weights. (2 marks)\n(b) If the five weights are measured together to the nearest 5 g, could the recorded total be 205 g? Explain your answer. (2 marks)",
+        "page": 11
+      }
+    },
+    {
+      "q": 12,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "一個水壺若以標價的八折售出，盈利為 12 元。若以同一標價的九折售出，盈利率則為 25%。\n(a) 求水壺的標價。（3 分）\n(b) 求水壺的成本。（1 分）",
+        "page": 12
+      },
+      "en": {
+        "stem": "If a bottle is sold at a 20% discount on its marked price, the profit is $12. If it is sold at a 10% discount on the same marked price, the percentage profit is 25%.\n(a) Find the marked price of the bottle. (3 marks)\n(b) Find its cost. (1 mark)",
+        "page": 12
+      }
+    },
+    {
+      "q": 13,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "設 f(x)=2x³+kx−6，其中 k 為常數。f(x) 除以 x+2 所得的餘數為 −30。\n(a) 求 k。（2 分）\n(b) 求 f(x) 除以 2x−1 所得的餘數，並據此判斷 2x−1 是否 f(x) 的因式。（2 分）",
+        "page": 13
+      },
+      "en": {
+        "stem": "Let f(x)=2x³+kx−6, where k is a constant. The remainder when f(x) is divided by x+2 is −30.\n(a) Find k. (2 marks)\n(b) Find the remainder when f(x) is divided by 2x−1, and hence decide whether 2x−1 is a factor of f(x). (2 marks)",
+        "page": 13
+      }
+    },
+    {
+      "q": 14,
+      "marks": 3,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "甲盒有三張卡，分別寫上 1、2、5。乙盒有四張卡，分別寫上 1、3、4、6。從每盒獨立地隨機抽一張，每盒內各卡被抽到的機會相等。\n(a) 求兩數的和恰為 6 的概率。（2 分）\n(b) 求兩數的和至少為 6 的概率。（1 分）",
+        "page": 14
+      },
+      "en": {
+        "stem": "Box A contains three cards numbered 1, 2 and 5. Box B contains four cards numbered 1, 3, 4 and 6. Draw one card independently from each box, with all cards in each box equally likely.\n(a) Find the probability that the sum is exactly 6. (2 marks)\n(b) Find the probability that the sum is at least 6. (1 mark)",
+        "page": 14
+      }
+    },
+    {
+      "q": 15,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "設 k 為整數。方程 3x²−12x+k+1=0 有兩個相異實根。\n(a) 求 k 的最大可能值。（3 分）\n(b) 把 (a) 的 k 值加 1，並代入同一方程。求所得方程的重根。（1 分）",
+        "page": 15
+      },
+      "en": {
+        "stem": "Let k be an integer. The equation 3x²−12x+k+1=0 has two distinct real roots.\n(a) Find the greatest possible value of k. (3 marks)\n(b) Increase the value of k found in (a) by 1 and substitute it into the same equation. Find the repeated root of the resulting equation. (1 mark)",
+        "page": 15
+      }
+    },
+    {
+      "q": 16,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "三條彩帶 A、B、C 的長度比滿足 A : B = 3 : 5，B : C = 6 : 7。\n(a) 求 C 的長度除以 A 的長度所得的比值。（2 分）\n(b) 已知 C 比 A 長 51 cm。求 B 的長度。（2 分）",
+        "page": 16
+      },
+      "en": {
+        "stem": "The lengths of ribbons A and B are in the ratio 3 to 5, while the lengths of B and C are in the ratio 6 to 7.\n(a) Find the length of C divided by the length of A. (2 marks)\n(b) C is 51 cm longer than A. Find the length of B. (2 marks)",
+        "page": 16
+      }
+    },
+    {
+      "q": 17,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "把一個圓沿兩條不同的半徑剪成兩個扇形。較大的扇形面積為 45π cm²，它的兩條直邊長度之和為 18 cm。\n(a) 求較大扇形的圓心角。（2 分）\n(b) 求較小扇形的周界，以 π 表示。（2 分）",
+        "page": 17
+      },
+      "en": {
+        "stem": "A circle is cut along two different radii into two sectors. The larger sector has area 45π cm², and its two straight sides have a combined length of 18 cm.\n(a) Find the angle at the centre of the larger sector. (2 marks)\n(b) Find the perimeter of the smaller sector in terms of π. (2 marks)",
+        "page": 17
+      }
+    },
+    {
+      "q": 18,
+      "marks": 5,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "圖中 ABCD 與 EFGH 是直柱體的兩個全等梯形端面，AE、BF、CG、DH 為對應棱。AB∥DC，AD⊥AB。圖上標示 AB=25 cm、DC=18 cm、AD=24 cm。柱體體積為 3096 cm³。\n(a) 求 AE。（2 分）\n(b) 求柱體的總表面面積。（3 分）",
+        "page": 18,
+        "figure": "figures/7980445324b9d7f0cecbfa37f8e43708072c45daf11ecdc62c799c0715f786b2.png"
+      },
+      "en": {
+        "stem": "ABCD and EFGH are the congruent trapezoidal ends of the right prism shown, with corresponding edges AE, BF, CG and DH. AB∥DC and AD⊥AB. The marked lengths are AB=25 cm, DC=18 cm and AD=24 cm. The volume of the prism is 3096 cm³.\n(a) Find AE. (2 marks)\n(b) Find the total surface area of the prism. (3 marks)",
+        "page": 18,
+        "figure": "figures/7980445324b9d7f0cecbfa37f8e43708072c45daf11ecdc62c799c0715f786b2.png"
+      }
+    },
+    {
+      "q": 19,
+      "marks": 4,
+      "parts": [],
+      "zh": {
+        "stem": "家明走完一段 12 km 的路程。他先以 15 km/h 騎單車，再以 6 km/h 步行，途中沒有停留。全程用了 1 小時 6 分鐘。他騎單車的路程是多少公里？",
+        "page": 19
+      },
+      "en": {
+        "stem": "Ming travels along a 12 km route, first cycling at 15 km/h and then walking at 6 km/h, with no stops. The whole journey takes 1 hour 6 minutes. How many kilometres does he cycle?",
+        "page": 19
+      }
+    },
+    {
+      "q": 20,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "下表顯示一組參展者在開放日獲得的印章數目。每人只有一個紀錄，表中的每一組均包括兩端。\n(a) 求表中的頻數 p 及累積頻數 q，依次寫出答案。（2 分）\n(b) 從這組參展者中隨機抽一人，求該參展者獲得 9 至 16 個印章的概率。（2 分）",
+        "page": 20,
+        "figure": "figures/45efe9c6c2ff6d339370d3ed1919c6183a25756c462b41ad4bf5051a804f6e9e.png"
+      },
+      "en": {
+        "stem": "The table shows the numbers of stamps collected by a group of visitors at an open day. Each visitor has one entry and each class includes both endpoints.\n(a) Find the frequency p and the cumulative frequency q in the table, giving them in that order. (2 marks)\n(b) One visitor is chosen at random from the group. Find the probability that this visitor collected from 9 to 16 stamps inclusive. (2 marks)",
+        "page": 20,
+        "figure": "figures/70c5c31b9c5ddadaeccb5ce085f41c1f7d75e99ff590536fdbe447335ae8cc63.png"
+      }
+    },
+    {
+      "q": 21,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "已知 y 與 x 的平方成反比，其中 x>0。當 x=4 時，y=18。\n(a) 求 x=3 時 y 的值。（2 分）\n(b) x 從 3 增至 8，求 y 的改變量（終值減初值）。（2 分）",
+        "page": 21
+      },
+      "en": {
+        "stem": "It is given that y varies inversely as the square of x, where x>0. When x=4, y=18.\n(a) Find y when x=3. (2 marks)\n(b) As x increases from 3 to 8, find the change in y (final value minus initial value). (2 marks)",
+        "page": 21
+      }
+    }
+  ]
+}

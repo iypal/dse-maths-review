@@ -1,0 +1,271 @@
+{
+  "id": "c3180c71a635bf29d0c90a66038186e28fd63a33b66c4feac22dea74837023e4",
+  "title": "A1 考法與變式練習",
+  "english": "Question variations",
+  "count": 16,
+  "marks": 63,
+  "coverQuestion": 16,
+  "cover": "figures/511c00be66a18943e19e2568459fcc86ea78d232a44e71cbfaaad9fb919e4ceb.png",
+  "pdfNames": {
+    "zh": "A1 考法與變式練習 - 中文學生卷.pdf",
+    "en": "A1 考法與變式練習 - 英文學生卷.pdf"
+  },
+  "sourceFile": "Maths/runs/A1-final/補驗考法/題目及評分.json",
+  "questions": [
+    {
+      "q": 1,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "一個直角三角形的三邊長分別為 (x+1) cm、(x+8) cm 和 (x+9) cm，其中 x>0。\n(a) 求 x。（2 分）\n(b) 三邊各加長 1 cm 後，求兩條較短邊的平方和減去最長邊平方所得的差，並判斷新三角形是否直角三角形。（2 分）",
+        "page": 1
+      },
+      "en": {
+        "stem": "A right-angled triangle has sides of lengths (x+1) cm, (x+8) cm and (x+9) cm, with x>0.\n(a) Find x. (2 marks)\n(b) Each side is increased by 1 cm. Find the sum of the squares of the two shorter lengths minus the square of the longest length, and decide whether the new triangle is right-angled. (2 marks)",
+        "page": 1
+      }
+    },
+    {
+      "q": 2,
+      "marks": 5,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "阿晴於 09:14 從 A 步行出發，先循方位角 035° 行 1.0 km 至 B，再循方位角 125° 行 2.4 km，於 09:48 到達 C。方位角從正北順時針量度。她立即由 C 沿直線返回 A，全程保持相同速率。\n(a) 求 CA 的長度。（2 分）\n(b) 求回程所需的分鐘數，並說明她能否不遲於 10:14 返回 A。（3 分）",
+        "page": 2
+      },
+      "en": {
+        "stem": "At 09:14 Ching leaves A on foot. She walks 1.0 km on a bearing of 035° to B, then 2.4 km on a bearing of 125°, reaching C at 09:48. Bearings are measured clockwise from north. She immediately walks straight back from C to A. Her speed is constant throughout.\n(a) Find the length of CA. (2 marks)\n(b) Find the return time in minutes and say whether she gets back to A by 10:14, including 10:14 itself. (3 marks)",
+        "page": 2
+      }
+    },
+    {
+      "q": 3,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "m 和 n 是正整數。對所有實數 x，(x+m)(4x+n)≡4x²+17x+c。\n(a) 有多少對不同的有序數對 (m,n) 符合這個恆等式，當中 c 可隨 (m,n) 改變？（2 分）\n(b) 求 c 的最大可能值。（2 分）",
+        "page": 3
+      },
+      "en": {
+        "stem": "The variables m and n are positive integers. For every real x, (x+m)(4x+n)≡4x²+17x+c.\n(a) How many different ordered pairs (m,n) are possible, allowing c to vary with the pair? (2 marks)\n(b) Find the greatest possible value of c. (2 marks)",
+        "page": 3
+      }
+    },
+    {
+      "q": 4,
+      "marks": 3,
+      "parts": [],
+      "zh": {
+        "stem": "將 2a³−24a²b+72ab²−18ac² 完全因式分解。",
+        "page": 4
+      },
+      "en": {
+        "stem": "Factorize 2a³−24a²b+72ab²−18ac² completely.",
+        "page": 4
+      }
+    },
+    {
+      "q": 5,
+      "marks": 3,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "一匹布的長度錄得 2.40 m，準至最接近的 2 cm。\n(a) 以 mm 為單位，求量度的最大絕對誤差。（2 分）\n(b) 求最大絕對誤差佔記錄長度的幾分之幾，以最簡分數表示。（1 分）",
+        "page": 5
+      },
+      "en": {
+        "stem": "A length of fabric is recorded as 2.40 m correct to the nearest 2 cm.\n(a) Find the maximum absolute error in mm. (2 marks)\n(b) Express the maximum absolute error as a fraction of the recorded length. Give your answer in lowest terms. (1 mark)",
+        "page": 5
+      }
+    },
+    {
+      "q": 6,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "一個隊伍原有的成員中，40% 為女生。其後有 8 名女生加入，沒有人離隊，女生佔新隊伍的 50%。\n(a) 求隊伍原有的人數。（3 分）\n(b) 女生人數較原來增加了百分之幾？（1 分）",
+        "page": 6
+      },
+      "en": {
+        "stem": "Originally, girls made up 40% of a team. Eight girls then joined and nobody left. Girls now make up 50% of the team.\n(a) Find the original number of team members. (3 marks)\n(b) By what percentage did the number of girls increase? (1 mark)",
+        "page": 6
+      }
+    },
+    {
+      "q": 7,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "A、B、C、D 的坐標分別為 (−4,1)、(2,4)、(3,−2)、(7,4)。\n(a) 求 AB 的斜率。（1 分）\n(b) 把 D 垂直平移至 D′，使 CD′ 垂直於 AB。以向上為正，求 D 的有向垂直位移。（3 分）",
+        "page": 7
+      },
+      "en": {
+        "stem": "A, B, C and D have coordinates (−4,1), (2,4), (3,−2) and (7,4) respectively.\n(a) Find the slope of AB. (1 mark)\n(b) D is translated vertically to D′ so that CD′ is perpendicular to AB. Taking upward as positive, find the signed vertical displacement of D. (3 marks)",
+        "page": 7
+      }
+    },
+    {
+      "q": 8,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "阿仁把 20 000 元存放一年，期間沒有存款或提款。計劃甲的名義年利率為 8%，每半年複利一次。計劃乙的年利率為 8.1%，每年複利一次。\n(a) 求計劃甲在年終所得的利息。（2 分）\n(b) 求「計劃甲年終本利和減去計劃乙年終本利和」的差額，並指出哪個計劃的本利和較高。（2 分）",
+        "page": 8
+      },
+      "en": {
+        "stem": "Yan deposits $20,000 for one year with no further deposits or withdrawals. Plan A has a nominal annual interest rate of 8%, compounded half-yearly. Plan B pays 8.1% per annum, compounded annually.\n(a) Find the interest earned under Plan A by the end of the year. (2 marks)\n(b) Find the year-end amount under Plan A minus that under Plan B, and state which plan has the higher amount. (2 marks)",
+        "page": 8
+      }
+    },
+    {
+      "q": 9,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "(a) 有多少個負整數 n 同時滿足 3−2n<14 及 4n+1≤−7？（3 分）\n(b) 求這些負整數的和。（1 分）",
+        "page": 9
+      },
+      "en": {
+        "stem": "(a) How many negative integers n satisfy both 3−2n<14 and 4n+1≤−7? (3 marks)\n(b) Find the sum of these negative integers. (1 mark)",
+        "page": 9
+      }
+    },
+    {
+      "q": 10,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "在等腰三角形 ABC 中，AB=AC。點 D 在 B 與 C 之間的線段 BC 上，且 ∠BAD=24°、∠ADB=98°。\n(a) 求 ∠ACD。（2 分）\n(b) 求 ∠DAC。（2 分）",
+        "page": 10
+      },
+      "en": {
+        "stem": "In isosceles triangle ABC, AB=AC. Point D lies on segment BC strictly between B and C, with ∠BAD=24° and ∠ADB=98°.\n(a) Find ∠ACD. (2 marks)\n(b) Find ∠DAC. (2 marks)",
+        "page": 10
+      }
+    },
+    {
+      "q": 11,
+      "marks": 3,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "一筆 16 000 元的存款以單利計息。1 年 9 個月後，一次過取回本利和 17 344 元，期間沒有其他交易。\n(a) 求這段期間的總利息。（1 分）\n(b) 求單利年利率。（2 分）",
+        "page": 11
+      },
+      "en": {
+        "stem": "A deposit of $16,000 earns simple interest. After 1 year and 9 months, the final amount of $17,344 is withdrawn. There are no other transactions.\n(a) Find the total interest earned. (1 mark)\n(b) Find the simple interest rate per annum. (2 marks)",
+        "page": 11
+      }
+    },
+    {
+      "q": 12,
+      "marks": 5,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "在極坐標平面上，O 是極點，P、Q、T 的極坐標分別是 (r,330°)、(r,30°)、(r,210°)，其中 r>0，長度單位為 cm。已知 PQ=8 cm。\n(a) 求 r。（2 分）\n(b) 求 △PQT 的周界，答案保留根式。（3 分）",
+        "page": 12
+      },
+      "en": {
+        "stem": "In a polar coordinate system with pole O, P, Q and T have polar coordinates (r,330°), (r,30°) and (r,210°) respectively, where r>0 and lengths are in cm. It is given that PQ=8 cm.\n(a) Find r. (2 marks)\n(b) Find the perimeter of triangle PQT in exact surd form. (3 marks)",
+        "page": 12
+      }
+    },
+    {
+      "q": 13,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "某隊六次試行所用時間依次為 8、9、11、12、13、19 分鐘。\n(a) 求原來的平均時間。（1 分）\n(b) 8 分鐘及 19 分鐘的兩次紀錄其後均被撤銷。求新平均時間減去原平均時間的差，並說明平均時間如何改變。（3 分）",
+        "page": 13
+      },
+      "en": {
+        "stem": "A team records times of 8, 9, 11, 12, 13 and 19 minutes in six trials.\n(a) Find the original mean time. (1 mark)\n(b) The 8-minute and 19-minute records are both withdrawn. Find the new mean minus the original mean and describe the change. (3 marks)",
+        "page": 13
+      }
+    },
+    {
+      "q": 14,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "f(x) 除以 x²−4x+3 時，商為 x³−2x+4，餘式為 −2x+k，其中 k 為常數。已知 x−3 是 f(x) 的因式。\n(a) 求 k。（2 分）\n(b) 求 f(x) 除以 x+1 所得的餘數。（2 分）",
+        "page": 14
+      },
+      "en": {
+        "stem": "When f(x) is divided by x²−4x+3, the quotient is x³−2x+4 and the remainder is −2x+k, where k is a constant. It is given that x−3 is a factor of f(x).\n(a) Find k. (2 marks)\n(b) Find the remainder when f(x) is divided by x+1. (2 marks)",
+        "page": 14
+      }
+    },
+    {
+      "q": 15,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "O 是半徑為 10 cm 的圓的圓心，A 和 B 是圓周上的兩點。弦 AB 與 OA 在 A 所成的內角 ∠OAB=63°。\n(a) 求小弧 AB 所對的圓心角。（2 分）\n(b) 求由 OA、OB 和大弧 AB 圍成的扇形面積，以 π 表示。（2 分）",
+        "page": 15
+      },
+      "en": {
+        "stem": "O is the centre of a circle of radius 10 cm, and A and B lie on its circumference. The interior angle ∠OAB between OA and chord AB is 63°.\n(a) Find the angle at the centre subtended by the minor arc AB. (2 marks)\n(b) Find the area of the sector bounded by OA, OB and the major arc AB, in terms of π. (2 marks)",
+        "page": 15
+      }
+    },
+    {
+      "q": 16,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "甲、乙兩人同時沿同一直路騎單車。甲由 O 出發，以均勻速率前進。乙從另一端出發，途中休息一次，最後抵達 O。圖中顯示二人與 O 的距離隨時間的變化。\n(a) 出發後多少分鐘，兩人相遇？\n(b) 求乙全程的平均速率，以 km/h 為單位。",
+        "page": 16,
+        "figure": "figures/511c00be66a18943e19e2568459fcc86ea78d232a44e71cbfaaad9fb919e4ceb.png"
+      },
+      "en": {
+        "stem": "Two cyclists start simultaneously on the same straight road. P starts from O and travels at a constant speed. Q starts at the other end, stops once and finally reaches O. The graph shows their distances from O against time.\n(a) How many minutes after the start do they meet?\n(b) Find Q's average speed for the whole journey, in km/h.",
+        "page": 16,
+        "figure": "figures/9478e3653136ba2c6bf2bf7ccf90c290e6b38cdcf94675cec611a541482b4a2c.png"
+      }
+    }
+  ]
+}

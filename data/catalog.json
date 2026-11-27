@@ -1,0 +1,38 @@
+[
+  {
+    "id": "d3960457db4d25bab7d9f6c78c55c3dbb40663007900fdb6f37a22574cab41b0",
+    "title": "數學卷一 A1 模擬卷",
+    "english": "Mock paper",
+    "count": 9,
+    "marks": 35,
+    "coverQuestion": 8,
+    "cover": "figures/3933f55ee11e96fcf6de83ffc38d920f5624f80e9dcfa59593076fe9709ab4ae.png"
+  },
+  {
+    "id": "c0637dc68269ad65dfb1803ee9297d64a3633cd0f80a4442d9b2b0742a80a7af",
+    "title": "A1 圖表練習（修訂版）",
+    "english": "Diagrams & charts",
+    "count": 14,
+    "marks": 52,
+    "coverQuestion": 3,
+    "cover": "figures/f481d2a85d54288de09b101b5d2260e9042cc1cde8a36ad556b412a3ddc2fea5.png"
+  },
+  {
+    "id": "4bf73072ca9c2b699c06162d4c0e85c2ea334d1cbe9322aea615350d5c4835a7",
+    "title": "A1 每課一題",
+    "english": "Topic practice",
+    "count": 21,
+    "marks": 78,
+    "coverQuestion": 4,
+    "cover": "figures/ad5be78ef87d19e0687f4b06a02ad6c2d8e91ccc320534a95ea19a5d826c7d24.png"
+  },
+  {
+    "id": "c3180c71a635bf29d0c90a66038186e28fd63a33b66c4feac22dea74837023e4",
+    "title": "A1 考法與變式練習",
+    "english": "Question variations",
+    "count": 16,
+    "marks": 63,
+    "coverQuestion": 16,
+    "cover": "figures/511c00be66a18943e19e2568459fcc86ea78d232a44e71cbfaaad9fb919e4ceb.png"
+  }
+]

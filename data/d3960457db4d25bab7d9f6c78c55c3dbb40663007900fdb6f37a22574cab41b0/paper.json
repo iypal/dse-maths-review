@@ -1,0 +1,151 @@
+{
+  "id": "d3960457db4d25bab7d9f6c78c55c3dbb40663007900fdb6f37a22574cab41b0",
+  "title": "數學卷一 A1 模擬卷",
+  "english": "Mock paper",
+  "count": 9,
+  "marks": 35,
+  "coverQuestion": 8,
+  "cover": "figures/3933f55ee11e96fcf6de83ffc38d920f5624f80e9dcfa59593076fe9709ab4ae.png",
+  "pdfNames": {
+    "zh": "數學卷一 A1 模擬卷 - 中文學生卷.pdf",
+    "en": "數學卷一 A1 模擬卷 - 英文學生卷.pdf"
+  },
+  "sourceFile": "Maths/runs/A1-final/完整A1/題目及評分.json",
+  "questions": [
+    {
+      "q": 1,
+      "marks": 3,
+      "parts": [],
+      "zh": {
+        "stem": "設 (4n − 3p)/7 = n + 2p。以 n 作公式的主項。",
+        "page": 1
+      },
+      "en": {
+        "stem": "Make n the subject of the formula (4n − 3p)/7 = n + 2p.",
+        "page": 1
+      }
+    },
+    {
+      "q": 2,
+      "marks": 3,
+      "parts": [],
+      "zh": {
+        "stem": "化簡 (2a²b⁻¹)³/(4ab²)，並以正指數表示答案，其中 a 和 b 均不為零。",
+        "page": 1
+      },
+      "en": {
+        "stem": "Simplify (2a²b⁻¹)³/(4ab²) and express your answer with positive indices, where a and b are non-zero.",
+        "page": 1
+      }
+    },
+    {
+      "q": 3,
+      "marks": 3,
+      "parts": [],
+      "zh": {
+        "stem": "五包茶葉各重 80 g，準確至最接近的 2 g。若量度值恰在兩個可記錄值正中，取較大的值。這五包茶葉的實際總重量有可能達到 405 g 嗎？解釋你的答案。",
+        "page": 2
+      },
+      "en": {
+        "stem": "Each of five packets of tea is recorded as weighing 80 g, correct to the nearest 2 g. A value halfway between two possible readings is rounded up. Can the actual total weight reach 405 g? Explain your answer.",
+        "page": 2
+      }
+    },
+    {
+      "q": 4,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "(a) 解聯立不等式 (x − 1)/2 < 4 及 3x + 2 ≥ −7。\n(b) 有多少個正整數滿足 (a) 的不等式？",
+        "page": 2
+      },
+      "en": {
+        "stem": "(a) Solve the simultaneous inequalities (x − 1)/2 < 4 and 3x + 2 ≥ −7.\n(b) How many positive integers satisfy the inequalities in (a)?",
+        "page": 2
+      }
+    },
+    {
+      "q": 5,
+      "marks": 4,
+      "parts": [],
+      "zh": {
+        "stem": "一部掃描器的標價較成本高 30%。商店按標價減去 $108 售出該掃描器，虧蝕 6%。求這部掃描器的成本。",
+        "page": 3
+      },
+      "en": {
+        "stem": "The marked price of a scanner is 30% above its cost. A shop sells it for $108 below its marked price and makes a loss of 6%. Find the cost of the scanner.",
+        "page": 3
+      }
+    },
+    {
+      "q": 6,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "甲、乙、丙三箱分別有 A、B、C 枝鉛筆。已知 A : B = 3 : 5 及 B : C = 4 : 7。\n(a) 求 A/C。\n(b) 若丙箱比甲箱多 69 枝鉛筆，求乙箱的鉛筆數目。",
+        "page": 3
+      },
+      "en": {
+        "stem": "Three boxes contain A, B and C pencils respectively. It is given that A : B = 3 : 5 and B : C = 4 : 7.\n(a) Find A/C.\n(b) The third box contains 69 more pencils than the first box. Find the number of pencils in the second box.",
+        "page": 3
+      }
+    },
+    {
+      "q": 7,
+      "marks": 4,
+      "parts": [],
+      "zh": {
+        "stem": "圖中，AC 是圓 ABCD 的直徑，AC 與 BD 相交於 E。已知 ∠BAC = 30° 及 ∠BEC = 76°。求 ∠DAC。",
+        "page": 4,
+        "figure": "figures/7e3a10d9eed965ab323554e443b294225ce9e99ac7aeb1743ff62acc126853e5.png"
+      },
+      "en": {
+        "stem": "In the figure, AC is a diameter of circle ABCD. AC and BD intersect at E. Given that ∠BAC = 30° and ∠BEC = 76°, find ∠DAC.",
+        "page": 4,
+        "figure": "figures/7e3a10d9eed965ab323554e443b294225ce9e99ac7aeb1743ff62acc126853e5.png"
+      }
+    },
+    {
+      "q": 8,
+      "marks": 5,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "圖中，四邊形 ABCD 的邊 AB 與 CD 平行，對角線 AC 與 BD 相交於 E。已知 AB = 6 cm、CD = 9 cm 及 AC = 20 cm。\n(a) 證明 △ABE ∼ △CDE。\n(b) 求 CE 的長度。若 △ABE 的面積為 12 cm²，求 △CDE 的面積。",
+        "page": 5,
+        "figure": "figures/3933f55ee11e96fcf6de83ffc38d920f5624f80e9dcfa59593076fe9709ab4ae.png"
+      },
+      "en": {
+        "stem": "In the figure, AB ∥ CD in quadrilateral ABCD. The diagonals AC and BD intersect at E. It is given that AB = 6 cm, CD = 9 cm and AC = 20 cm.\n(a) Prove that △ABE ∼ △CDE.\n(b) Find the length of CE. If the area of △ABE is 12 cm², find the area of △CDE.",
+        "page": 5,
+        "figure": "figures/3933f55ee11e96fcf6de83ffc38d920f5624f80e9dcfa59593076fe9709ab4ae.png"
+      }
+    },
+    {
+      "q": 9,
+      "marks": 5,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "莖葉圖顯示一組學生在測驗中所得的分數。圖中 1｜4 代表 14 分。\n(a) 求這組分數的中位數。\n(b) 從這組學生中隨機選出一人。求所選學生的分數高於該中位數的概率。",
+        "page": 6,
+        "figure": "figures/130b2691a41b3d0f4f9c82db211b8291afb6fb0f6ea9992e20dd736438b224e9.png"
+      },
+      "en": {
+        "stem": "The stem-and-leaf diagram shows the test scores of a group of students. In the diagram, 1 | 4 represents a score of 14.\n(a) Find the median score.\n(b) A student is randomly selected from the group. Find the probability that this student's score is higher than the median.",
+        "page": 6,
+        "figure": "figures/130b2691a41b3d0f4f9c82db211b8291afb6fb0f6ea9992e20dd736438b224e9.png"
+      }
+    }
+  ]
+}

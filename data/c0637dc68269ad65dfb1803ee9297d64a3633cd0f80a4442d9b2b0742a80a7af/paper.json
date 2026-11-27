@@ -1,0 +1,263 @@
+{
+  "id": "c0637dc68269ad65dfb1803ee9297d64a3633cd0f80a4442d9b2b0742a80a7af",
+  "title": "A1 圖表練習（修訂版）",
+  "english": "Diagrams & charts",
+  "count": 14,
+  "marks": 52,
+  "coverQuestion": 3,
+  "cover": "figures/f481d2a85d54288de09b101b5d2260e9042cc1cde8a36ad556b412a3ddc2fea5.png",
+  "pdfNames": {
+    "zh": "A1 圖表練習（修訂版） - 中文學生卷.pdf",
+    "en": "A1 圖表練習（修訂版） - 英文學生卷.pdf"
+  },
+  "sourceFile": "Maths/runs/A1-final/圖表修訂/題目及評分.json",
+  "questions": [
+    {
+      "q": 1,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "AC 是圓 ABCD 的直徑。弦 AC 與 BD 相交於 E。已知 ∠BAC = 32° 及 ∠BEC = 68°。\n(a) 求 ∠BCA。\n(b) 求 ∠DAC。",
+        "page": 1,
+        "figure": "figures/e846d29bc440cf9375115194800d8c129d8919e3680af1238f08eb3800076ebd.png"
+      },
+      "en": {
+        "stem": "AC is a diameter of circle ABCD. Chords AC and BD intersect at E. It is given that ∠BAC = 32° and ∠BEC = 68°.\n(a) Find ∠BCA.\n(b) Find ∠DAC.",
+        "page": 1,
+        "figure": "figures/e846d29bc440cf9375115194800d8c129d8919e3680af1238f08eb3800076ebd.png"
+      }
+    },
+    {
+      "q": 2,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "下列棒形圖顯示一組學生在活動中完成的摺紙件數。\n(a) 有多少名學生完成了至少 2 件摺紙？\n(b) 從完成了至少 1 件摺紙的學生中隨機選一人。求該學生恰好完成 3 件摺紙的概率。",
+        "page": 2,
+        "figure": "figures/725a11085169b2e7c814c956b966ea1fc813e4d948a6155474f4574ecbbc2b6d.png"
+      },
+      "en": {
+        "stem": "The bar chart shows how many origami pieces each student in a group made.\n(a) How many students made at least 2 pieces?\n(b) One student is chosen at random from those who made at least 1 piece. Find the probability that this student made exactly 3 pieces.",
+        "page": 2,
+        "figure": "figures/60076fca68d1950e56d0392164305ce26bffe7aa79396a5f1ea931c4c6adef34.png"
+      }
+    },
+    {
+      "q": 3,
+      "marks": 5,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "圖中直柱體的兩個梯形端面為 ABCD 和 EFGH，對應頂點以 AE、BF、CG 和 DH 連接。AB ∥ DC，AD ⊥ AB。已知 AB = 12 cm、DC = 6 cm 及 AD = 8 cm。柱體體積為 648 cm³。\n(a) 求 AE。　(b) 求柱體的總表面面積。",
+        "page": 3,
+        "figure": "figures/f481d2a85d54288de09b101b5d2260e9042cc1cde8a36ad556b412a3ddc2fea5.png"
+      },
+      "en": {
+        "stem": "The trapezia ABCD and EFGH are the end faces of a right prism. Corresponding vertices are joined by AE, BF, CG and DH. AB ∥ DC and AD ⊥ AB. It is given that AB = 12 cm, DC = 6 cm and AD = 8 cm. The volume is 648 cm³.\n(a) Find AE.   (b) Find the total surface area of the prism.",
+        "page": 3,
+        "figure": "figures/f481d2a85d54288de09b101b5d2260e9042cc1cde8a36ad556b412a3ddc2fea5.png"
+      }
+    },
+    {
+      "q": 4,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "zh": {
+        "stem": "D 和 E 分別位於 △ABC 的邊 AB 和 AC 上，DE ∥ BC。已知 AD = 6 cm、DB = 4 cm 及 DE = 9 cm。\n(a) 說明 △ADE 與 △ABC 相似的理由。\n(b) 求 BC。\n(c) △ADE 的面積是 △ABC 面積的幾分之幾？",
+        "page": 4,
+        "figure": "figures/5bccfaca890231daa861d0b54ca00cd4ebbbc2050ad9a8fdea2a35673e3086f9.png"
+      },
+      "en": {
+        "stem": "D and E lie on sides AB and AC of triangle ABC respectively, with DE ∥ BC. It is given that AD = 6 cm, DB = 4 cm and DE = 9 cm.\n(a) Explain why triangle ADE is similar to triangle ABC.\n(b) Find BC.\n(c) What fraction of the area of triangle ABC is the area of triangle ADE?",
+        "page": 4,
+        "figure": "figures/5bccfaca890231daa861d0b54ca00cd4ebbbc2050ad9a8fdea2a35673e3086f9.png"
+      }
+    },
+    {
+      "q": 5,
+      "marks": 3,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "在直角坐標平面上，P 和 Q 的坐標分別為 (−3, 2) 和 (5, −3)。將 P 繞原點 O 順時針旋轉 90° 至 P′。\n(a) 寫出 P′ 的坐標。\n(b) 求直線 QP′ 的斜率。",
+        "page": 5
+      },
+      "en": {
+        "stem": "In the rectangular coordinate plane, P and Q have coordinates (−3, 2) and (5, −3) respectively. P is rotated clockwise through 90° about the origin O to P′.\n(a) Write down the coordinates of P′.\n(b) Find the slope of line QP′.",
+        "page": 5
+      }
+    },
+    {
+      "q": 6,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "圓形圖顯示學生所選的四項活動 A、B、C 和 D。選 B 與選 D 的人數比為 3 : 2。\n(a) 求代表 B 的扇形的圓心角。\n(b) 已知 24 人選 D，求學生總數。",
+        "page": 6,
+        "figure": "figures/9dccd690d6ffc8cc63b095c5f1e07169f1df7bab8d60c036e89bc20d013c05ca.png"
+      },
+      "en": {
+        "stem": "The pie chart shows the choices of four activities A, B, C and D. The ratio of the number choosing B to the number choosing D is 3 to 2.\n(a) Find the angle of the sector for B.\n(b) Given that 24 students chose D, find the total number of students.",
+        "page": 6,
+        "figure": "figures/9dccd690d6ffc8cc63b095c5f1e07169f1df7bab8d60c036e89bc20d013c05ca.png"
+      }
+    },
+    {
+      "q": 7,
+      "marks": 3,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "箱線圖顯示一組學生完成某項任務所用的時間，單位為分鐘。\n(a) 寫出所用時間的中位數。\n(b) 將每個時間值乘以 2，再減去 3。求新數據的四分位數間距。",
+        "page": 7,
+        "figure": "figures/26bc44c76e4c709e9f1162fa2525a5bbfbe173b1caa2691fb9557b14c6eeff55.png"
+      },
+      "en": {
+        "stem": "The box-and-whisker diagram shows the times, in minutes, taken by a group of students to complete a task.\n(a) Write down the median time.\n(b) Each time is multiplied by 2 and then decreased by 3. Find the inter-quartile range of the new data.",
+        "page": 7,
+        "figure": "figures/26bc44c76e4c709e9f1162fa2525a5bbfbe173b1caa2691fb9557b14c6eeff55.png"
+      }
+    },
+    {
+      "q": 8,
+      "marks": 3,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "莖葉圖顯示一組學生的測驗分數。莖代表十位，葉代表個位，例如 1｜2 代表 12 分。\n(a) 求中位數。\n(b) 從這組學生中隨機選一人，求其分數嚴格高於中位數的概率。",
+        "page": 8,
+        "figure": "figures/7926c53dceeabb5220b9d6ec2d8fcc9361ba91d01b41e259dfa749d87a17846b.png"
+      },
+      "en": {
+        "stem": "The stem-and-leaf diagram shows the test scores of a group of students. Stems are tens and leaves are units, so 1 | 2 represents 12 marks.\n(a) Find the median.\n(b) One student is chosen at random. Find the probability that the score is strictly greater than the median.",
+        "page": 8,
+        "figure": "figures/7926c53dceeabb5220b9d6ec2d8fcc9361ba91d01b41e259dfa749d87a17846b.png"
+      }
+    },
+    {
+      "q": 9,
+      "marks": 3,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "下表顯示 20 名學生在一個月內各自借閱的書冊數目。\n(a) 求 k。\n(b) 求這組學生借書冊數的平均數。",
+        "page": 9,
+        "figure": "figures/b0273a09259c4a68a4e49c9a956c27de1f06ac52f9d32dca1710b1c294dbfc17.png"
+      },
+      "en": {
+        "stem": "The table shows how many books each of 20 students borrowed in one month.\n(a) Find k.\n(b) Find the mean number of books borrowed per student.",
+        "page": 9,
+        "figure": "figures/f8ac64925276aaf93bdc0e4bb9167b52b95c1a887a760f8649ec05175259d80f.png"
+      }
+    },
+    {
+      "q": 10,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "下表顯示一組學生各自完成的挑戰數目。\n(a) 分別求 p 和 q。\n(b) 從這組學生中隨機選一人。求該學生完成 5 至 14 項挑戰（包括兩端）的概率。",
+        "page": 10,
+        "figure": "figures/e750807143eb47036ecfff3099751b63314923ca8722f88aaf058fe41449792f.png"
+      },
+      "en": {
+        "stem": "The table shows the number of challenges completed by each student in a group.\n(a) Find p and q respectively.\n(b) One student is chosen at random. Find the probability that this student completed between 5 and 14 challenges inclusive.",
+        "page": 10,
+        "figure": "figures/8abad1e421c6739f8a4f836e7a19ba0eb86c84fdb6ea986c6e9059b0cd1df7fc.png"
+      }
+    },
+    {
+      "q": 11,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "圖中 O 為圓心，半徑為 6 cm，較小的圓心角為 120°。求塗色扇形的 (a) 面積及 (b) 周界，兩個答案均須以 π 表示。",
+        "page": 11,
+        "figure": "figures/fe6cfb1e2776adf0f4a17f8fad2afb31906f3b835f9657f78c452e8a4ad1c850.png"
+      },
+      "en": {
+        "stem": "O is the centre of the circle. The radius is 6 cm and the smaller angle at O is 120°. Find (a) the area and (b) the perimeter of the shaded sector. Express both answers in terms of π.",
+        "page": 11,
+        "figure": "figures/fe6cfb1e2776adf0f4a17f8fad2afb31906f3b835f9657f78c452e8a4ad1c850.png"
+      }
+    },
+    {
+      "q": 12,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "四邊形 ABCD 的邊上，相同的短劃表示長度相等。已知 ∠BAD = 76° 及 ∠BCA = 54°。\n(a) 求 ∠BAC。\n(b) 求 ∠ADC。",
+        "page": 12,
+        "figure": "figures/b4f7690e63e05f18852100da7698263cde146d8fc1ff63496a218d1c0108851d.png"
+      },
+      "en": {
+        "stem": "Sides of quadrilateral ABCD with the same tick marks have equal lengths. It is given that ∠BAD = 76° and ∠BCA = 54°.\n(a) Find ∠BAC.\n(b) Find ∠ADC.",
+        "page": 12,
+        "figure": "figures/b4f7690e63e05f18852100da7698263cde146d8fc1ff63496a218d1c0108851d.png"
+      }
+    },
+    {
+      "q": 13,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "一個直圓錐和一個半球以半徑為 r cm 的圓形底面接合，兩者位於共同底面的兩側。圓錐的垂直高度為 18 cm，圓錐的體積是半球體積的 3 倍。\n(a) 求 r。\n(b) 求整個立體的體積，以 π 表示。",
+        "page": 13
+      },
+      "en": {
+        "stem": "A right circular cone and a hemisphere are joined along their common circular base of radius r cm. They lie on opposite sides of the base. The vertical height of the cone is 18 cm, and its volume is three times the volume of the hemisphere.\n(a) Find r.\n(b) Find the volume of the whole solid in terms of π.",
+        "page": 13
+      }
+    },
+    {
+      "q": 14,
+      "marks": 3,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "一扇形的半徑為 10 cm，弧長為 5π cm。\n(a) 求該扇形的圓心角。　(b) 求該扇形的周界，以 π 表示。",
+        "page": 14
+      },
+      "en": {
+        "stem": "A sector has radius 10 cm and arc length 5π cm.\n(a) Find the angle of the sector.   (b) Find its perimeter in terms of π.",
+        "page": 14
+      }
+    }
+  ]
+}
