@@ -17,6 +17,7 @@ const esc = value => String(value ?? "").replace(/[&<>"']/g, c => (
 ));
 const selected = yes => yes ? " selected" : "";
 const fileURL = (id, file) => "data/" + id + "/" + file;
+const folderLink = id => "#reviews=" + encodeURIComponent(id);
 const arrow = '<span class="arrow" aria-hidden="true">↗</span>';
 let catalog = [];
 let active = null;
@@ -53,7 +54,7 @@ function resume(paper, done) {
   return paper.numbers.find(n => !done.has(n)) ?? "paper";
 }
 function resumeText(done, next) {
-  if (next === "paper") return "查看全卷評語";
+  if (next === "paper") return "查看全卷總評";
   return done.size ? "繼續評 Q" + pad(next) : "開始試閱";
 }
 function home() {
@@ -131,8 +132,8 @@ const prompts = {
   "中英有出入":"中英文的哪一句意思不同？", "不合理":"哪項數據或要求不合理？", "有疑問":"哪個地方需要澄清？",
   "分數太少":"哪一步值得多給分？", "分數太多":"哪一步的配分偏多？", "太難":"最難的是哪一步？", "太淺":"哪一步可以留給學生自行判斷？",
 };
-function feedbackForm(records, keepOpen) {
-  const {question, part, noteLang, noteSource} = active;
+function feedbackForm(records, keepOpen, nextLink) {
+  const {paper, question, part, noteLang, noteSource} = active;
   const scopes = question ? ["whole", ...question.parts, ...(noteSource.figure_url ? ["figure"] : [])] : ["paper"];
   const here = atPosition(records,noteSource);
   const record = here.find(r=>r.source.language === noteLang);
@@ -147,13 +148,13 @@ function feedbackForm(records, keepOpen) {
       <span></span><button type="button" class="link-button" data-action="write-note">補一句評語</button></div>
     <label class="note-label" for="note">${question ? "你的評語" : "整份試卷的觀察"}</label>
     <p class="note-prompt" id="note-prompt" aria-live="polite" hidden></p>
-    <textarea id="note" rows="3" aria-describedby="note-prompt" placeholder="${question ? "哪一句或哪一步令你這樣想？" : "題序、課題分布或整體配分有甚麼可以改善？"}">${esc(record?.comment || "")}</textarea></div>`;
-  return `<aside class="review-panel" aria-label="評語編輯"><div class="review-heading"><h2>${question ? "逐題評語" : "全卷評語"}</h2><span id="save-state"></span></div>
+    <textarea id="note" rows="3" aria-describedby="note-prompt" placeholder="${question ? "哪一句或哪一步令你這樣想？" : "題序、課題分布或整體配分有甚麼可以改善？"}">${esc(record?.comment || "")}</textarea>
+    <div class="editor-next">${question ? nextLink : `<a href="${folderLink(paper.id)}">查看這份卷的評語 →</a>`}</div></div>`;
+  return `<aside class="review-panel" aria-label="評語編輯"><div class="review-heading"><h2>${question ? "逐題評語" : "全卷總評"}</h2><span id="save-state"></span></div>
     ${question ? `<button type="button" class="button primary quick" data-action="quick"></button>
       <button class="link-button" data-action="undo-ok" hidden>撤銷整體 OK</button>
       <details class="edit-details"${keepOpen || here.length || part !== "whole" ? " open" : ""}><summary>有地方要改善・逐項評閱</summary>${editor}</details>` : editor}
-    <div class="form-actions"><button class="button" id="copy-current" data-action="copy-current">${question ? "複製本題評語" : "複製全卷總評"}</button></div>
-    <p class="local-note">評語儲存在此裝置。複製後可貼到 WhatsApp 傳送。</p></aside>`;
+    </aside>`;
 }
 function questionGrid() {
   const {paper,question,language} = active;
@@ -170,22 +171,22 @@ function paperScreen(keepOpen, showMarking) {
   const nextNumber = paper.questions[index+1]?.q ?? "paper";
   const next = question && nav(nextNumber);
   const prevLink = previous ? `<a href="${previous}">← 上一題</a>` : '<span aria-disabled="true">← 上一題</span>';
-  const nextLink = next ? `<a href="${next}">${nextNumber==="paper" ? "全卷評語 →" : "下一題 →"}</a>` : '<span aria-disabled="true">下一題 →</span>';
+  const nextLink = next ? `<a href="${next}">${nextNumber==="paper" ? "全卷總評 →" : "下一題 →"}</a>` : '<span aria-disabled="true">下一題 →</span>';
   const figure = source.figure_url ? `<figure class="question-figure"><button data-action="figure" class="figure-button" aria-label="放大第 ${number} 題題圖">
     <img src="${esc(source.figure_url)}" alt="第 ${number} 題題圖"></button><figcaption><button class="link-button" data-action="figure">放大題圖</button></figcaption></figure>` : "";
   main.innerHTML = `<div class="wrap reader"><div class="crumb"><a href="#">試卷目錄</a><span>/</span>${esc(titleOf(paper))}</div>
     <div class="reader-title"><div><div class="english" lang="en">${esc(paper.english)}</div><h1>${esc(titleOf(paper))}</h1></div>
       <div class="lang-switch" aria-label="題目語言">${languages.map(l=>`<a data-language="${l}" class="${l===language?"on":""}" href="${linkTo(paper.id,number,l,active.part)}"${l===language ? ' aria-current="true"' : ""}>${l==="zh"?"中文":"English"}</a>`).join("")}</div></div>
     <div class="reader-columns"><div class="question-column"><section class="question-sheet">
-      <div class="sheet-title"><h2>${question ? `<span class="mono">Q${pad(number)}</span>` : "全卷回顧"}</h2><span class="mark">${question ? question.marks+" 分" : paper.count+" 題 · "+paper.marks+" 分"}</span></div>
-      ${question ? `<div class="stem" lang="${language==="en"?"en":"zh-Hant-HK"}">${splitStem(item,question.parts)}</div>${figure}${marking(item,language)}` : '<p class="overall-copy">可以在這裡留下關於題序、課題分布和整體難度的意見，或複製整份試卷的評語。</p>'}
-      <div class="sheet-source"><button class="link-button" data-action="pdf">查看原卷${item ? " · 第 "+item.page+" 頁" : ""}</button><button class="link-button" data-action="share">複製${question?"題目":"試卷"}連結</button></div></section>
+      <div class="sheet-title"><h2><a href="${esc(source.question_url)}" title="${question ? "題目連結" : "試卷連結"}">${question ? `<span class="mono">Q${pad(number)}</span>` : "全卷回顧"}</a></h2><span class="mark">${question ? question.marks+" 分" : paper.count+" 題 · "+paper.marks+" 分"}</span></div>
+      ${question ? `<div class="stem" lang="${language==="en"?"en":"zh-Hant-HK"}">${splitStem(item,question.parts)}</div>${figure}${marking(item,language)}` : '<p class="overall-copy">全卷總評可以留空。你寫下的總評會連同逐題意見，一起收在「我的評語」。</p>'}
+      <div class="sheet-source"><button class="link-button" data-action="pdf">查看原卷${item ? " · 第 "+item.page+" 頁" : ""}</button></div></section>
       <div class="turn-page">${prevLink}<span>${question ? (index+1)+" / "+paper.count : "全卷"}</span>${nextLink}</div>
       <section class="question-index"><h2>題號</h2><div class="index-grid">${questionGrid()}</div>
-        <div class="index-footer"><a href="${nav("paper")}">全卷評語 →</a><button class="link-button" data-action="copy-paper"></button></div></section></div>
-      ${feedbackForm(reviews(),keepOpen)}</div>
+        ${question ? `<div class="index-footer"><a href="${nav("paper")}">全卷總評 →</a></div>` : ""}</section></div>
+      ${feedbackForm(reviews(),keepOpen,nextLink)}</div>
     <nav class="mobile-bar" aria-label="手機題目導覽">${prevLink}<button data-action="jump">${question ? "Q"+pad(number) : "全卷"} ▾ <small id="mobile-progress"></small></button>
-      ${nextLink}<button class="mobile-copy" data-action="copy-paper" aria-label="複製此卷評語">複製此卷</button></nav></div>`;
+      ${nextLink}<a class="mobile-reviews" href="${folderLink(paper.id)}">我的評語</a></nav></div>`;
   if (showMarking && main.querySelector(".marking")) main.querySelector(".marking").open = true;
   refreshForm();
 }
@@ -211,15 +212,11 @@ function refreshForm() {
     }
   }
   document.querySelector("#draft-count").textContent = all.length;
-  document.querySelector("#save-state").textContent = !savedOnDevice() ? "此分頁暫存" : here.length ? "已儲存在此裝置" : "";
-  document.querySelector("#copy-current").disabled = !onQuestion.length;
-  for (const btn of main.querySelectorAll('[data-action="copy-paper"]')) {
-    btn.disabled = !items.length;
-    if (!btn.classList.contains("mobile-copy")) btn.textContent = copyLabel(items);
-  }
+  document.querySelector("#save-state").textContent = !savedOnDevice() ? "此分頁暫存" : here.length ? "已自動儲存在此裝置" : "自動儲存至此裝置";
   const quick = main.querySelector('[data-action="quick"]');
   if (quick) {
-    quick.textContent = onQuestion.length ? "保留評語・下一題 →" : "整體 OK・下一題 →";
+    const destination = question === paper.questions[paper.questions.length-1] ? "全卷總評 →" : "下一題 →";
+    quick.textContent = (onQuestion.length ? "保留評語・" : "整體 OK・") + destination;
     main.querySelector('[data-action="undo-ok"]').hidden = !onQuestion.some(r=>r.overall==="ok");
   }
   document.querySelector("#mobile-progress").textContent = "已評 "+done.size+"/"+paper.count;
@@ -248,34 +245,37 @@ function markNumbers(container,done) {
     a.setAttribute("aria-label","第 "+n+" 題"+(done.has(n)?"，已有評語":""));
   }
 }
-function copyLabel(items) {
-  const n = uniqueQuestions(items);
-  return n ? "複製此卷評語（"+n+" 題）" : items.length ? "複製此卷總評" : "複製此卷評語";
+function hasPaperReview(items) {
+  return items.some(record => record.source.question == null);
 }
-function savedScreen() {
+function savedScreen(currentPaper, entering) {
   const all = reviews();
   const folders = new Map(catalog.map(p=>[p.id,p]));
   for (const {source:s} of all) if (!folders.has(s.practice_id))
     folders.set(s.practice_id,{id:s.practice_id,title:s.display_title||s.paper});
+  const focusFolder = entering && folders.has(currentPaper);
+  if (focusFolder) openFolders.add(currentPaper);
+  const ordered = [...folders.values()].sort((a,b) => Number(b.id === currentPaper) - Number(a.id === currentPaper));
   main.innerHTML = `<div class="wrap saved"><div class="crumb"><a href="#">試卷目錄</a><span>/</span>我的評語</div>
-    <div class="section-head"><div><h1>我的評語</h1><p>已評 ${uniqueQuestions(all)} 題 · 共 ${all.length} 則意見</p></div>
-    ${all.length ? '<button class="button" data-action="copy-all">複製全部試卷評語</button>' : ""}</div>
-    <div class="folders">${[...folders.values()].map(p=>{
+    <div class="section-head"><div><h1>我的評語</h1><p>已評 ${uniqueQuestions(all)} 題 · 共 ${all.length} 則意見</p></div></div>
+    <div class="folders">${ordered.map(p=>{
       const {items,done} = progress(all,p.id);
       const open = openFolders.has(p.id);
+      const count = p.count ? done.size+"/"+p.count : done.size;
       const rows = [...items].sort((a,b)=>(a.source.question??Infinity)-(b.source.question??Infinity) || a.source.part.localeCompare(b.source.part) || a.source.language.localeCompare(b.source.language));
       return `<section class="folder"><div class="folder-head">
-        <button class="folder-toggle" data-action="folder" data-paper="${esc(p.id)}" aria-controls="folder-${esc(p.id)}" aria-expanded="${open}">
-          <span class="folder-caret" aria-hidden="true"></span><span><strong>${esc(titleOf(p))}</strong>
-          <small>${progressText(done,p.count)} · ${items.length} 則意見${p.count ? "" : " · 版本 "+esc(p.id.slice(0,12))}</small></span></button>
-        <button class="button" data-action="copy-folder" data-paper="${esc(p.id)}"${items.length ? "" : " disabled"}>${copyLabel(items)}</button></div>
+        <button id="toggle-${esc(p.id)}" class="folder-toggle" data-action="folder" data-paper="${esc(p.id)}" aria-controls="folder-${esc(p.id)}" aria-expanded="${open}">
+          <span class="folder-caret" aria-hidden="true"></span><span><strong id="title-${esc(p.id)}">${esc(titleOf(p))}</strong>
+          <small id="scope-${esc(p.id)}">已評 ${count} 題${hasPaperReview(items) ? " · 有全卷總評" : ""}${p.count ? "" : " · 版本 "+esc(p.id.slice(0,12))}</small></span></button>
+        ${items.length ? `<button class="button primary" data-action="copy-folder" data-paper="${esc(p.id)}" aria-describedby="title-${esc(p.id)} scope-${esc(p.id)}">複製這份卷的評語</button>` : ""}</div>
         <div class="folder-rows" id="folder-${esc(p.id)}"${open ? "" : " hidden"}>${rows.map(r=>{
           const s=r.source;
           return `<a class="saved-row" href="${linkTo(s.practice_id,s.question??"paper",s.language,s.part,s.language)}">
-            <div><strong>${esc(position(s))} · ${label(s.language)}版</strong>
+            <div><strong>${s.question == null ? "全卷總評" : esc(position(s))} · ${label(s.language)}版</strong>
             <p>${esc([r.overall==="ok" ? "整體 OK" : "", ...ratingLines(r), r.comment].filter(Boolean).join(" · "))}</p></div>${arrow}</a>`;
         }).join("") || '<p>這份卷還未有評語。</p>'}</div></section>`;
     }).join("")}</div></div>`;
+  if (focusFolder) document.getElementById("toggle-" + currentPaper).focus({preventScroll:true});
 }
 function setViewer(title,body) {
   document.querySelector("#viewer-title").textContent = title;
@@ -298,15 +298,20 @@ async function render(keepScroll = false) {
   const hash = location.hash.slice(1);
   const params = new URLSearchParams(hash);
   const id = params.get("paper");
+  const currentFolder = params.get("reviews");
+  const showingReviews = !id && currentFolder !== null;
   const old = active;
   try {
     if (viewer.open) viewer.close();
-    document.querySelector("#nav-home").ariaCurrent = !id && hash!=="reviews" ? "page" : null;
-    document.querySelector("#nav-reviews").ariaCurrent = hash==="reviews" ? "page" : null;
+    document.querySelector("#nav-home").ariaCurrent = !id && !showingReviews ? "page" : null;
+    const reviewNav = document.querySelector("#nav-reviews");
+    reviewNav.ariaCurrent = showingReviews ? "page" : null;
+    reviewNav.href = "#reviews";
     if (id) {
       if (!/^[a-f0-9]{64}$/.test(id)) throw Error("找不到這個版本");
       const paper = await loadPaper(id);
       if (ticket !== routeTicket) return;
+      reviewNav.href = folderLink(paper.id);
       const q = params.get("q") || String(paper.questions[0].q);
       const question = q==="paper" ? null : paper.questions.find(item=>String(item.q)===q);
       if (question === undefined) throw Error("找不到這一題");
@@ -328,8 +333,8 @@ async function render(keepScroll = false) {
       document.title = titleOf(paper)+" · "+position(source)+"｜數學試閱室";
     } else {
       active=null;
-      if (hash==="reviews") savedScreen(); else home();
-      document.title = hash==="reviews" ? "我的評語｜數學試閱室" : "DSE 數學試閱室";
+      if (showingReviews) savedScreen(currentFolder,!keepScroll); else home();
+      document.title = showingReviews ? "我的評語｜數學試閱室" : "DSE 數學試閱室";
     }
     document.querySelector("#draft-count").textContent = reviews().length;
     if (!keepScroll) window.scrollTo(0,0);
@@ -359,12 +364,13 @@ function clearQuick() {
   const quick=reviews().find(r=>r.source.practice_id===active.paper.id && r.source.question===active.source.question && r.overall==="ok");
   if (quick) setField(quick.source,"overall","");
 }
-async function copyRecords(list) {
-  if (!list.length) return;
-  if (await copyValue(exportReviews(list))) {
-    const n=uniqueQuestions(list);
-    notify("✓ 已複製"+(n ? " "+n+" 題評語" : "全卷總評")+"，可直接貼上 WhatsApp 傳送");
-  }
+async function copyPaperReviews(id) {
+  const {items, done} = progress(reviews(),id);
+  if (!items.length || !await copyValue(exportReviews(items))) return;
+  const contents = [];
+  if (done.size) contents.push(done.size+" 題評語");
+  if (hasPaperReview(items)) contents.push("全卷總評");
+  notify("✓ 已複製 "+contents.join("及")+"，可直接貼到 WhatsApp 傳送");
 }
 main.addEventListener("click",async event=>{
   const langLink=event.target.closest("[data-language]");
@@ -379,7 +385,6 @@ main.addEventListener("click",async event=>{
   if (chip && active) { toggleChip(chip); return; }
   const btn=event.target.closest("[data-action]");
   if (!btn) return;
-  const all=reviews();
   const action=btn.dataset.action;
   if (action==="folder") {
     const id=btn.dataset.paper;
@@ -387,28 +392,23 @@ main.addEventListener("click",async event=>{
     if (open) openFolders.add(id); else openFolders.delete(id);
     btn.setAttribute("aria-expanded",open);
     document.getElementById("folder-"+id).hidden=!open;
-  } else if (action==="copy-all") await copyRecords(all);
-  else if (action==="copy-folder") await copyRecords(progress(all,btn.dataset.paper).items);
+  } else if (action==="copy-folder") await copyPaperReviews(btn.dataset.paper);
   else if (active) {
     const {paper,question,language,source}=active;
-    const items=progress(all,paper.id).items;
-    const onQuestion=items.filter(r=>r.source.question===source.question);
     switch (action) {
       case "quick":
-        if (!onQuestion.length) setField(sourceFor(paper,question,language,"whole"),"overall","ok");
+        if (!reviews().some(r=>r.source.practice_id===paper.id && r.source.question===question.q))
+          setField(sourceFor(paper,question,language,"whole"),"overall","ok");
         location.hash=linkTo(paper.id,paper.questions[paper.questions.indexOf(question)+1]?.q ?? "paper",language);
         break;
       case "undo-ok": clearQuick(); refreshForm(); break;
       case "write-note": document.querySelector("#note").focus(); break;
-      case "copy-current": await copyRecords(onQuestion); break;
-      case "copy-paper": await copyRecords(items); break;
-      case "share": if (await copyValue(source.question_url)) notify("已複製連結"); break;
       case "pdf": openPdf(source.pdf_page||1); break;
       case "figure":
         setViewer(position(source)+" · 題圖",`<div class="figure-surface"><img src="${esc(source.figure_url)}" alt="第 ${question.q} 題題圖"></div><button class="button" data-action="zoom" aria-pressed="false">原尺寸放大</button>`); break;
       case "jump":
-        setViewer("跳至題目",`<div class="index-grid">${questionGrid()}</div><a class="pdf-link" href="${linkTo(paper.id,"paper",language,"paper")}">全卷評語 →</a>`);
-        markNumbers(viewer,progress(all,paper.id).done); break;
+        setViewer("跳至題目",`<div class="index-grid">${questionGrid()}</div><a class="pdf-link" href="${linkTo(paper.id,"paper",language,"paper")}">全卷總評 →</a>`);
+        markNumbers(viewer,progress(reviews(),paper.id).done); break;
     }
   }
 });
