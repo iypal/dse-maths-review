@@ -1,70 +1,121 @@
 export const categories = [
-  { key: "difficulty", title: "同一分部的難度", options: ["太淺", "適中", "太難", "未能判斷"] },
+  { key: "difficulty", title: "同一分部的難度", shared: true, options: ["太淺", "適中", "太難", "未能判斷"] },
   { key: "tone", title: "問法及語氣似 DSE 嗎？", options: ["似", "部分似", "唔似", "未能判斷"] },
-  { key: "marks", title: "難度與配分", options: ["分數太少", "合適", "分數太多"] },
-  { key: "validity", title: "題目合理嗎？", options: ["合理", "有疑問", "不合理"] },
+  { key: "marks", title: "難度與配分", shared: true, options: ["分數太少", "合適", "分數太多"] },
+  { key: "validity", title: "題目合理嗎？", shared: true, options: ["合理", "有疑問", "不合理"] },
   { key: "issues", title: "需要改善的地方", multiple: true,
     options: ["提示太多", "漏條件", "題意有歧義", "圖表不清", "中英有出入", "答案或評分有問題"] },
 ];
 
-const prefix = "maths-review:v1:" + location.pathname.replace(/index\.html$/, "") + ":";
-const memory = new Map();
+const path = location.pathname.replace(/index\.html$/, "");
+const previousPrefix = "maths-review:v1:" + path + ":";
+const prefix = "maths-review:v2:" + path + ":";
+const preferenceKey = "maths-review:language:" + path;
+const entries = new Map();
+const common = new Set([...categories.filter(c => c.shared).map(c => c.key), "overall"]);
 let storageAvailable = true;
+let preferred = "en";
+const validLang = value => value === "zh" || value === "en";
+const scopeKey = s => [s.practice_id, s.question ?? "paper", s.part].join("|");
+const languageKey = s => scopeKey(s) + "|" + s.language;
+
+function readEntry(key, value) {
+  if (!key || !(key.startsWith(previousPrefix) || key.startsWith(prefix))) return;
+  entries.delete(key);
+  if (!value) return;
+  try {
+    const item = JSON.parse(value);
+    if (item?.source?.practice_id && validLang(item.source.language)) entries.set(key, item);
+  } catch { /* A damaged entry does not prevent access to the other drafts. */ }
+}
+
+function readDevice() {
+  try {
+    const lang = localStorage.getItem(preferenceKey);
+    preferred = validLang(lang) ? lang : "en";
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      readEntry(key, localStorage.getItem(key));
+    }
+  } catch { storageAvailable = false; }
+}
+readDevice();
+window.addEventListener("storage", event => {
+  if (!event.key) {
+    entries.clear();
+    readDevice();
+  } else if (event.key === preferenceKey) preferred = validLang(event.newValue) ? event.newValue : "en";
+  else readEntry(event.key, event.newValue);
+});
+
+export function preferredLanguage() { return preferred; }
+export function rememberLanguage(lang) {
+  if (!validLang(lang)) return;
+  preferred = lang;
+  try { localStorage.setItem(preferenceKey, lang); } catch { /* Keep the choice for this visit. */ }
+}
+export function savedOnDevice() { return storageAvailable; }
+export function uniqueQuestions(records) {
+  return new Set(records.filter(r => r.source.question != null).map(r => r.source.practice_id + "/" + r.source.question)).size;
+}
+export function atPosition(records, s) {
+  return records.filter(r => scopeKey(r.source) === scopeKey(s));
+}
+
+// Keep each v1 language snapshot intact. Independent per-field edits allow two tabs
+// to change, for example, the Chinese wording and a shared mark without overwriting each other.
+export function setField(source, field, value) {
+  const shared = common.has(field);
+  const key = prefix + [scopeKey(source), shared ? "both" : source.language, field].join("|");
+  const hasValue = Boolean(Array.isArray(value) ? value.length : typeof value === "string" && value.trim());
+  const shadowsOld = [...entries].some(([k, r]) => k.startsWith(previousPrefix) &&
+    scopeKey(r.source) === scopeKey(source) && (shared || r.source.language === source.language) &&
+    (field === "comment" ? r.comment : r.ratings?.[field])?.length);
+  const overlay = hasValue || shadowsOld ? { source, field, value: hasValue ? value : null } : null;
+  if (overlay) entries.set(key, overlay);
+  else entries.delete(key);
+  try {
+    if (overlay) localStorage.setItem(key, JSON.stringify(overlay));
+    else localStorage.removeItem(key);
+  } catch { storageAvailable = false; }
+}
+
 export function reviews() {
-  if (storageAvailable) {
-    try {
-      memory.clear();
-      for (let index = 0; index < localStorage.length; index++) {
-        const key = localStorage.key(index);
-        if (!key?.startsWith(prefix)) continue;
-        try {
-          const record = JSON.parse(localStorage.getItem(key));
-          if (record?.source?.practice_id && record.ratings) memory.set(key, record);
-        } catch { /* A damaged entry should not hide other reviews. */ }
+  const records = new Map();
+  for (const [key, original] of entries) {
+    if (!key.startsWith(previousPrefix)) continue;
+    const { source, ratings, comment } = original;
+    records.set(languageKey(source), { source, ratings: { ...ratings }, comment: comment || "" });
+  }
+  for (const [key, edit] of entries) {
+    if (!key.startsWith(prefix)) continue;
+    const { source, field, value } = edit;
+    const id = languageKey(source);
+    if (!records.has(id)) records.set(id, { source, ratings: {}, comment: "" });
+    const record = records.get(id);
+    if (field === "comment") record.comment = value || "";
+    else if (field === "overall") record.overall = value;
+    else {
+      if (common.has(field)) {
+        for (const r of records.values()) {
+          if (scopeKey(r.source) === scopeKey(source)) delete r.ratings[field];
+        }
       }
-    } catch { storageAvailable = false; }
+      if (value?.length) record.ratings[field] = value;
+      else delete record.ratings[field];
+    }
   }
-  return [...memory.values()];
+  return [...records.values()].filter(r => r.overall || r.comment.trim() || Object.values(r.ratings).some(v => v?.length));
 }
 
-function keyFor(source) {
-  return prefix + [source.practice_id, source.question ?? "paper", source.part, source.language].join("|");
+export function sharedValues(records, field) {
+  return [...new Set(records.map(r => r.ratings[field]).filter(Boolean))];
 }
 
-export function findReview(source) {
-  const key = keyFor(source);
-  if (storageAvailable) {
-    try {
-      const stored = localStorage.getItem(key);
-      return stored ? JSON.parse(stored) : null;
-    } catch { /* Use the session copy if device storage is unavailable. */ }
-  }
-  return memory.get(key) || null;
-}
-
-export function hasFeedback(review) {
-  return Boolean(review?.comment.trim() || Object.values(review?.ratings || {}).some(
-    value => Array.isArray(value) ? value.length > 0 : Boolean(value)
-  ));
-}
-
-export function saveReview(record) {
-  const key = keyFor(record.source);
-  const keep = hasFeedback(record);
-  if (keep) memory.set(key, record);
-  else memory.delete(key);
-  if (storageAvailable) {
-    try {
-      if (keep) localStorage.setItem(key, JSON.stringify(record));
-      else localStorage.removeItem(key);
-    } catch { storageAvailable = false; }
-  }
-  return storageAvailable;
-}
-
-export function linkTo(id, question = 1, language = "zh", part = "whole") {
+export function linkTo(id, question = 1, language = preferred, part = "whole", noteLang) {
   const hash = new URLSearchParams({ paper: id, q: String(question ?? "paper"), lang: language });
   if (part !== "whole") hash.set("part", part);
+  if (validLang(noteLang)) hash.set("note", noteLang);
   return "#" + hash.toString();
 }
 
@@ -74,7 +125,8 @@ export function sourceFor(paper, question, language, part) {
   const pdf = new URL(language + ".pdf", base);
   if (item) pdf.hash = "page=" + item.page;
   return {
-    paper: paper.title, practice_id: paper.id, question: question?.q ?? null, part, language,
+    paper: paper.title, display_title: paper.displayTitle || paper.title, practice_id: paper.id,
+    question: question?.q ?? null, part, part_label: partLabel(part), language,
     marks: question?.marks ?? paper.marks, pdf_name: paper.pdfNames[language],
     pdf_page: item?.page ?? null, pdf_url: pdf.href, source_file: paper.sourceFile,
     question_url: new URL(linkTo(paper.id, question?.q ?? "paper", language, part), document.baseURI).href,
@@ -83,7 +135,8 @@ export function sourceFor(paper, question, language, part) {
 }
 
 export function partLabel(part) {
-  return ({ whole: "整題", figure: "題圖", paper: "整份試卷" })[part] || "(" + part + ")";
+  return ({ whole: "整題", figure: "題圖", paper: "整份試卷" })[part] ||
+    part.split(".").map(level => "(" + level + ")").join("");
 }
 
 export function position(source) {
@@ -99,26 +152,12 @@ export function ratingLines(record) {
   });
 }
 
-function asText(record) {
-  const s = record.source;
-  return [
-    s.paper + " · " + position(s) + " · " + (s.language === "zh" ? "中文版" : "英文版"),
-    "來源 PDF　" + s.pdf_name + (s.pdf_page ? "，第 " + s.pdf_page + " 頁" : ""),
-    "practice_id　" + s.practice_id,
-    "出題檔　" + s.source_file,
-    "題目連結　" + s.question_url, "原卷連結　" + s.pdf_url,
-    ...(s.figure_url ? ["題圖連結　" + s.figure_url] : []),
-    ...(s.question_text ? ["", "原題（全題 " + s.marks + " 分）", s.question_text] : []),
-    "", ...ratingLines(record), ...(record.comment.trim() ? ["評語　" + record.comment.trim()] : []),
-  ].join("\n");
-}
-
-export function exportReviews(records, format) {
+export function exportReviews(records) {
   const sorted = [...records].sort((a, b) => a.source.paper.localeCompare(b.source.paper, "zh-HK") ||
     (a.source.question ?? Infinity) - (b.source.question ?? Infinity) ||
     a.source.language.localeCompare(b.source.language) || a.source.part.localeCompare(b.source.part));
-  return format === "json" ? JSON.stringify({ schema_version: 1, reviews: sorted }, null, 2)
-    : sorted.map(asText).join("\n\n────────────\n\n");
+  return JSON.stringify({ schema_version: 2, question_count: uniqueQuestions(sorted),
+    shared_rating_fields: ["difficulty", "marks", "validity"], reviews: sorted }, null, 2);
 }
 
 export async function copyValue(value) {

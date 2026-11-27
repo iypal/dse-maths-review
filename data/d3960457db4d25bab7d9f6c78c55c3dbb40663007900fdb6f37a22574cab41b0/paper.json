@@ -1,14 +1,30 @@
 {
   "id": "d3960457db4d25bab7d9f6c78c55c3dbb40663007900fdb6f37a22574cab41b0",
   "title": "數學卷一 A1 模擬卷",
+  "displayTitle": "DSE 卷一 A(1) 模擬卷",
   "english": "Mock paper",
   "count": 9,
   "marks": 35,
+  "numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
   "coverQuestion": 8,
   "cover": "figures/3933f55ee11e96fcf6de83ffc38d920f5624f80e9dcfa59593076fe9709ab4ae.png",
   "pdfNames": {
     "zh": "數學卷一 A1 模擬卷 - 中文學生卷.pdf",
     "en": "數學卷一 A1 模擬卷 - 英文學生卷.pdf"
+  },
+  "pageCounts": {
+    "zh": 6,
+    "en": 6
   },
   "sourceFile": "Maths/runs/A1-final/完整A1/題目及評分.json",
   "questions": [
@@ -18,11 +34,47 @@
       "parts": [],
       "zh": {
         "stem": "設 (4n − 3p)/7 = n + 2p。以 n 作公式的主項。",
-        "page": 1
+        "page": 1,
+        "solution": "等式兩邊同乘 7，得 4n − 3p = 7n + 14p。移項後 −3n = 17p，故 n = −17p/3。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "兩邊乘 7 得 4n − 3p = 7n + 14p。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "整理得 −3n = 17p。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "n = −17p/3。"
+          }
+        ]
       },
       "en": {
         "stem": "Make n the subject of the formula (4n − 3p)/7 = n + 2p.",
-        "page": 1
+        "page": 1,
+        "solution": "Multiply both sides by 7 to get 4n − 3p = 7n + 14p. Subtract 4n and 14p from both sides to obtain −17p = 3n. Hence n = −17p/3.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Multiply both sides by 7."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Collect like terms to obtain −3n = 17p."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "n = −17p/3."
+          }
+        ]
       }
     },
     {
@@ -31,11 +83,47 @@
       "parts": [],
       "zh": {
         "stem": "化簡 (2a²b⁻¹)³/(4ab²)，並以正指數表示答案，其中 a 和 b 均不為零。",
-        "page": 1
+        "page": 1,
+        "solution": "分子 (2a²b⁻¹)³ = 8a⁶b⁻³。除以 4ab² 後得 2a⁵b⁻⁵，以正指數表示即為 2a⁵/b⁵。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "分子展開為 8a⁶b⁻³。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "同底求商得 2a⁵b⁻⁵。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "2a⁵/b⁵。"
+          }
+        ]
       },
       "en": {
         "stem": "Simplify (2a²b⁻¹)³/(4ab²) and express your answer with positive indices, where a and b are non-zero.",
-        "page": 1
+        "page": 1,
+        "solution": "Cubing the numerator gives 8a⁶b⁻³. On dividing by 4ab², divide the coefficients and subtract the exponents of like bases to obtain 2a⁵b⁻⁵. Using positive indices gives 2a⁵/b⁵.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Expand the numerator as 8a⁶b⁻³."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Apply the quotient rule to obtain 2a⁵b⁻⁵."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "2a⁵/b⁵."
+          }
+        ]
       }
     },
     {
@@ -44,11 +132,47 @@
       "parts": [],
       "zh": {
         "stem": "五包茶葉各重 80 g，準確至最接近的 2 g。若量度值恰在兩個可記錄值正中，取較大的值。這五包茶葉的實際總重量有可能達到 405 g 嗎？解釋你的答案。",
-        "page": 2
+        "page": 2,
+        "solution": "79 g 恰在 78 g 與 80 g 正中，記作 80 g。81 g 恰在 80 g 與 82 g 正中，記作 82 g。因此每包的實際重量 w 滿足 79 ≤ w < 81，五包的實際總重量 W 滿足 395 ≤ W < 405，單位均為克。五包合計無法達到 405 g。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "每包的實際重量最少 79 g 而小於 81 g。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "五包合計小於 5 × 81 = 405 g。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "不可能達到 405 g；相等亦不成立。"
+          }
+        ]
       },
       "en": {
         "stem": "Each of five packets of tea is recorded as weighing 80 g, correct to the nearest 2 g. A value halfway between two possible readings is rounded up. Can the actual total weight reach 405 g? Explain your answer.",
-        "page": 2
+        "page": 2,
+        "solution": "The readings on either side of 80 g are 78 g and 82 g. Since a halfway value rounds up, 79 g rounds to 80 g and 81 g rounds to 82 g. Each actual weight w therefore satisfies 79 ≤ w < 81 in grams. Adding the five bounds gives 395 ≤ total weight < 405 in grams. No, the total cannot reach 405 g.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Each packet weighs at least 79 g and strictly less than 81 g."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The total is strictly less than 5 × 81 = 405 g."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "No. Equality at the upper endpoint is excluded."
+          }
+        ]
       }
     },
     {
@@ -60,11 +184,57 @@
       ],
       "zh": {
         "stem": "(a) 解聯立不等式 (x − 1)/2 < 4 及 3x + 2 ≥ −7。\n(b) 有多少個正整數滿足 (a) 的不等式？",
-        "page": 2
+        "page": 2,
+        "solution": "(a) 第一條不等式給出 x − 1 < 8，即 x < 9。第二條給出 3x ≥ −9，即 x ≥ −3。兩者的交集為 −3 ≤ x < 9。(b) 正整數解由 1 至 8，共 8 個。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "分別化簡兩條不等式。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "得 x < 9 及 x ≥ −3。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) −3 ≤ x < 9。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 從 1 至 8，共 8 個。"
+          }
+        ]
       },
       "en": {
         "stem": "(a) Solve the simultaneous inequalities (x − 1)/2 < 4 and 3x + 2 ≥ −7.\n(b) How many positive integers satisfy the inequalities in (a)?",
-        "page": 2
+        "page": 2,
+        "solution": "(a) Multiplying (x − 1)/2 < 4 by 2 gives x − 1 < 8, so x < 9. Subtracting 2 from 3x + 2 ≥ −7 gives 3x ≥ −9, so x ≥ −3. Their intersection is −3 ≤ x < 9. (b) The positive integers in this interval are 1 through 8 inclusive, giving 8 integers.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Rearrange the two inequalities."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Obtain x < 9 and x ≥ −3."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) −3 ≤ x < 9."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The integers run from 1 to 8, giving 8."
+          }
+        ]
       }
     },
     {
@@ -73,11 +243,57 @@
       "parts": [],
       "zh": {
         "stem": "一部掃描器的標價較成本高 30%。商店按標價減去 $108 售出該掃描器，虧蝕 6%。求這部掃描器的成本。",
-        "page": 3
+        "page": 3,
+        "solution": "設成本為 x 元。標價為 1.30x 元，虧蝕 6% 時的售價為 0.94x 元。由 1.30x − 108 = 0.94x 得 0.36x = 108，故成本為 300 元。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設成本為 C 元，標價為 1.30C。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "以兩種方式表示售價，得 1.30C − 108 和 0.94C。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "令兩式相等得 0.36C = 108；亦可直接計算相差成本的 36%。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "成本為 $300。"
+          }
+        ]
       },
       "en": {
         "stem": "The marked price of a scanner is 30% above its cost. A shop sells it for $108 below its marked price and makes a loss of 6%. Find the cost of the scanner.",
-        "page": 3
+        "page": 3,
+        "solution": "Let the cost be c dollars. The marked price is 1.30c dollars and a 6% loss makes the selling price 0.94c dollars. The discount therefore gives 1.30c − 0.94c = 108, or 0.36c = 108. The cost is 108/0.36 = $300.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Let C dollars be the cost. The marked price is 1.30C."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Express the selling price as 1.30C − 108 and 0.94C."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Equate them to obtain 0.36C = 108. A direct percentage-difference argument is also valid."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The cost is $300."
+          }
+        ]
       }
     },
     {
@@ -89,11 +305,57 @@
       ],
       "zh": {
         "stem": "甲、乙、丙三箱分別有 A、B、C 枝鉛筆。已知 A : B = 3 : 5 及 B : C = 4 : 7。\n(a) 求 A/C。\n(b) 若丙箱比甲箱多 69 枝鉛筆，求乙箱的鉛筆數目。",
-        "page": 3
+        "page": 3,
+        "solution": "(a) 把兩個比中代表乙箱的份數都化為 20，得 A、B、C 的份數依次為 12、20、35，故 A/C = 12/35。(b) 丙箱比甲箱多 35 − 12 = 23 份，合共 69 枝。每份有 3 枝，乙箱有 20 × 3 = 60 枝。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "兩比中把 B 統一，例如化為 A : B : C = 12 : 20 : 35。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) A/C = 12/35。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "23 份相當於 69 枝，每份 3 枝。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 乙箱有 20 × 3 = 60 枝。"
+          }
+        ]
       },
       "en": {
         "stem": "Three boxes contain A, B and C pencils respectively. It is given that A : B = 3 : 5 and B : C = 4 : 7.\n(a) Find A/C.\n(b) The third box contains 69 more pencils than the first box. Find the number of pencils in the second box.",
-        "page": 3
+        "page": 3,
+        "solution": "(a) Scale A : B = 3 : 5 to 12 : 20 and B : C = 4 : 7 to 20 : 35. Thus A : B : C = 12 : 20 : 35 and A/C = 12/35. (b) The 69 extra pencils in the third box correspond to 35 − 12 = 23 parts. Each part represents 69/23 = 3 pencils, so the second box contains 20 × 3 = 60 pencils.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Use a common scale for B, for example 12 : 20 : 35."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) A/C = 12/35."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The difference of 23 parts represents 69 pencils, so one part represents 3."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The second box has 60 pencils."
+          }
+        ]
       }
     },
     {
@@ -103,11 +365,57 @@
       "zh": {
         "stem": "圖中，AC 是圓 ABCD 的直徑，AC 與 BD 相交於 E。已知 ∠BAC = 30° 及 ∠BEC = 76°。求 ∠DAC。",
         "page": 4,
+        "solution": "AC 為直徑，故 ∠ABC = 90°。在 △ABC 中，∠BCA = 180° − 90° − 30° = 60°。圖中 E 在 AC 上，故 ∠BCE = 60°。在 △BEC 中，∠EBC = 180° − 76° − 60° = 44°。E 在 BD 上，所以 ∠DBC = 44°。∠DAC 與 ∠DBC 均是同弓形內弦 DC 所對的圓周角，故 ∠DAC = 44°。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由直徑知 ∠ABC = 90°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠BCE = 180° − 90° − 30° = 60°。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "在 △BCE 中得 ∠CBE = 180° − 76° − 60° = 44°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠DAC = ∠DBC = 44°。接受以弧度數推導的另解。"
+          }
+        ],
         "figure": "figures/7e3a10d9eed965ab323554e443b294225ce9e99ac7aeb1743ff62acc126853e5.png"
       },
       "en": {
         "stem": "In the figure, AC is a diameter of circle ABCD. AC and BD intersect at E. Given that ∠BAC = 30° and ∠BEC = 76°, find ∠DAC.",
         "page": 4,
+        "solution": "Since AC is a diameter, ∠ABC = 90° by the angle in a semicircle theorem. In triangle ABC, ∠BCA = 180° − 90° − 30° = 60°. As E lies on AC, ∠BCE = 60°. In triangle BEC, ∠EBC = 180° − 76° − 60° = 44°. Since E lies on BD, ∠DBC = ∠EBC. Angles DBC and DAC stand on the same chord DC in the same segment, so ∠DAC = 44°.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The angle in a semicircle gives ∠ABC = 90°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠BCE = 60°."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "In triangle BCE, ∠CBE = 180° − 76° − 60° = 44°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠DAC = ∠DBC = 44°. An equivalent arc argument is acceptable."
+          }
+        ],
         "figure": "figures/7e3a10d9eed965ab323554e443b294225ce9e99ac7aeb1743ff62acc126853e5.png"
       }
     },
@@ -121,11 +429,67 @@
       "zh": {
         "stem": "圖中，四邊形 ABCD 的邊 AB 與 CD 平行，對角線 AC 與 BD 相交於 E。已知 AB = 6 cm、CD = 9 cm 及 AC = 20 cm。\n(a) 證明 △ABE ∼ △CDE。\n(b) 求 CE 的長度。若 △ABE 的面積為 12 cm²，求 △CDE 的面積。",
         "page": 5,
+        "solution": "(a) 由 AB ∥ CD 及截線 AC，得 ∠BAE = ∠DCE（內錯角）。又 ∠AEB = ∠CED（對頂角），由兩角相等可證 △ABE ∼ △CDE。(b) 對應邊給出 AE/CE = AB/CD = 6/9 = 2/3。由圖知 E 在 A、C 之間，故 CE = (3/5) × AC = 12 cm。相似三角形的面積比等於對應邊比的平方，故 △CDE 的面積為 12 × (9/6)² = 27 cm²。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) ∠AEB = ∠CED（對頂角）。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠BAE = ∠DCE（AB ∥ CD，內錯角），故 △ABE ∼ △CDE（AA）。接受任何兩對有理由支持的對應等角。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) AE : CE = AB : CD = 2 : 3，且 AE + CE = 20 cm。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "CE = (3/5) × 20 = 12 cm。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "△CDE 的面積為 12 × (3/2)² = 27 cm²。接受以兩三角形的高和底比推算。"
+          }
+        ],
         "figure": "figures/3933f55ee11e96fcf6de83ffc38d920f5624f80e9dcfa59593076fe9709ab4ae.png"
       },
       "en": {
         "stem": "In the figure, AB ∥ CD in quadrilateral ABCD. The diagonals AC and BD intersect at E. It is given that AB = 6 cm, CD = 9 cm and AC = 20 cm.\n(a) Prove that △ABE ∼ △CDE.\n(b) Find the length of CE. If the area of △ABE is 12 cm², find the area of △CDE.",
         "page": 5,
+        "solution": "(a) Since AB ∥ CD and AC is a transversal, ∠BAE = ∠DCE by alternate interior angles. Also, ∠AEB = ∠CED because they are vertically opposite. Therefore △ABE ∼ △CDE by AA. (b) Corresponding sides give AE/CE = AB/CD = 6/9 = 2/3. Since AE + CE = AC = 20 cm, CE = (3/5) × 20 = 12 cm. The area ratio of similar triangles is the square of their side ratio, so the area of △CDE is 12 × (9/6)² = 27 cm².",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) ∠AEB = ∠CED (vertically opposite angles)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠BAE = ∠DCE (alternate angles, AB ∥ CD). Hence △ABE ∼ △CDE by AA. Accept any two justified pairs of corresponding equal angles."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) AE : CE = AB : CD = 2 : 3 and AE + CE = 20 cm."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "CE = (3/5) × 20 = 12 cm."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The area of △CDE is 12 × (3/2)² = 27 cm². Accept an equivalent calculation using bases and heights."
+          }
+        ],
         "figure": "figures/3933f55ee11e96fcf6de83ffc38d920f5624f80e9dcfa59593076fe9709ab4ae.png"
       }
     },
@@ -139,11 +503,67 @@
       "zh": {
         "stem": "莖葉圖顯示一組學生在測驗中所得的分數。圖中 1｜4 代表 14 分。\n(a) 求這組分數的中位數。\n(b) 從這組學生中隨機選出一人。求所選學生的分數高於該中位數的概率。",
         "page": 6,
+        "solution": "(a) 圖中 12 個分數由小至大為 14、17、19、20、21、23、23、25、31、32、37、42。第 6 及第 7 個分數都是 23，故中位數為 23 分。(b) 得分高於 23 的有 25、31、32、37、42 分這五人。每人被選機會相等，所求概率為 5/12。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 數出 12 人，取第 6、7 個數的平均。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "兩數都是 23，中位數為 23 分。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 只計嚴格高於 23 分的觀測。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "合資格的分數為 25、31、32、37、42，共 5 個。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "概率為 5/12。"
+          }
+        ],
         "figure": "figures/130b2691a41b3d0f4f9c82db211b8291afb6fb0f6ea9992e20dd736438b224e9.png"
       },
       "en": {
         "stem": "The stem-and-leaf diagram shows the test scores of a group of students. In the diagram, 1 | 4 represents a score of 14.\n(a) Find the median score.\n(b) A student is randomly selected from the group. Find the probability that this student's score is higher than the median.",
         "page": 6,
+        "solution": "(a) Reading the stems as tens and the leaves as units gives the ordered scores 14, 17, 19, 20, 21, 23, 23, 25, 31, 32, 37, 42. There are 12 scores. The sixth and seventh are both 23, so their mean, the median, is 23. (b) The five scores strictly above 23 are 25, 31, 32, 37 and 42. The required probability is 5/12.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) There are 12 scores. Average the 6th and 7th scores."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Both middle scores are 23, so the median is 23."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) Select scores strictly greater than 23."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The qualifying scores are 25, 31, 32, 37 and 42, giving 5 students."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The probability is 5/12."
+          }
+        ],
         "figure": "figures/130b2691a41b3d0f4f9c82db211b8291afb6fb0f6ea9992e20dd736438b224e9.png"
       }
     }

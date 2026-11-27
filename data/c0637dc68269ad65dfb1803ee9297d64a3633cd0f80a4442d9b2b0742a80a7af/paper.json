@@ -1,14 +1,35 @@
 {
   "id": "c0637dc68269ad65dfb1803ee9297d64a3633cd0f80a4442d9b2b0742a80a7af",
   "title": "A1 圖表練習（修訂版）",
+  "displayTitle": "A(1) 圖表與幾何練習",
   "english": "Diagrams & charts",
   "count": 14,
   "marks": 52,
+  "numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
   "coverQuestion": 3,
   "cover": "figures/f481d2a85d54288de09b101b5d2260e9042cc1cde8a36ad556b412a3ddc2fea5.png",
   "pdfNames": {
     "zh": "A1 圖表練習（修訂版） - 中文學生卷.pdf",
     "en": "A1 圖表練習（修訂版） - 英文學生卷.pdf"
+  },
+  "pageCounts": {
+    "zh": 14,
+    "en": 14
   },
   "sourceFile": "Maths/runs/A1-final/圖表修訂/題目及評分.json",
   "questions": [
@@ -22,11 +43,57 @@
       "zh": {
         "stem": "AC 是圓 ABCD 的直徑。弦 AC 與 BD 相交於 E。已知 ∠BAC = 32° 及 ∠BEC = 68°。\n(a) 求 ∠BCA。\n(b) 求 ∠DAC。",
         "page": 1,
+        "solution": "由於 AC 為直徑，∠ABC＝90°，所以 ∠BCA＝90°−32°＝58°。在 △BEC 中，∠EBC＝180°−68°−58°＝54°。射線 BE 與 BD 相同，故 ∠DBC＝54°。∠DAC 與 ∠DBC 是同弦 DC 在同一弓形內所對的圓周角，故 ∠DAC＝54°。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "∠ABC = 90°，理由是半圓所對的圓周角為直角。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) ∠BCA = 90° − 32° = 58°。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "在 △BCE 中，∠EBC = 180° − 68° − 58° = 54°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) ∠DAC = ∠DBC = 54°，因兩角同對弦 DC。也接受利用弧所對圓周角的正確推導。"
+          }
+        ],
         "figure": "figures/e846d29bc440cf9375115194800d8c129d8919e3680af1238f08eb3800076ebd.png"
       },
       "en": {
         "stem": "AC is a diameter of circle ABCD. Chords AC and BD intersect at E. It is given that ∠BAC = 32° and ∠BEC = 68°.\n(a) Find ∠BCA.\n(b) Find ∠DAC.",
         "page": 1,
+        "solution": "Since AC is a diameter, ∠ABC = 90°, and ∠BCA = 90° − 32° = 58°. With E on AC, triangle BEC gives ∠EBC = 180° − 68° − 58° = 54°. E is on BD, so ∠DBC = 54°. Angles DBC and DAC subtend the same chord DC in the same segment, hence ∠DAC = 54°.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Angle ABC is 90° since AC is a diameter."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) Angle BCA = 90° − 32° = 58°."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "In triangle BCE, angle EBC = 180° − 68° − 58° = 54°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) Angles DAC and DBC subtend the same chord DC, so angle DAC = 54°. A justified arc argument is also valid."
+          }
+        ],
         "figure": "figures/e846d29bc440cf9375115194800d8c129d8919e3680af1238f08eb3800076ebd.png"
       }
     },
@@ -40,11 +107,57 @@
       "zh": {
         "stem": "下列棒形圖顯示一組學生在活動中完成的摺紙件數。\n(a) 有多少名學生完成了至少 2 件摺紙？\n(b) 從完成了至少 1 件摺紙的學生中隨機選一人。求該學生恰好完成 3 件摺紙的概率。",
         "page": 2,
+        "solution": "圖中完成 0、1、2、3、4 件摺紙的人數依次為 3、6、8、5、2。完成至少 2 件的有 8＋5＋2＝15 人。完成至少 1 件的有 6＋8＋5＋2＝21 人，其中 5 人恰好完成 3 件，故概率為 5/21。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 從圖讀出完成 2、3、4 件的人數分別為 8、5、2。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "共有 8 + 5 + 2 = 15 人。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 合資格的學生共有 6 + 8 + 5 + 2 = 21 人。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "所求概率為 5/21。"
+          }
+        ],
         "figure": "figures/725a11085169b2e7c814c956b966ea1fc813e4d948a6155474f4574ecbbc2b6d.png"
       },
       "en": {
         "stem": "The bar chart shows how many origami pieces each student in a group made.\n(a) How many students made at least 2 pieces?\n(b) One student is chosen at random from those who made at least 1 piece. Find the probability that this student made exactly 3 pieces.",
         "page": 2,
+        "solution": "The bars for 0, 1, 2, 3 and 4 pieces have heights 3, 6, 8, 5 and 2. Hence 8 + 5 + 2 = 15 students made at least 2 pieces. Of the 6 + 8 + 5 + 2 = 21 who made at least 1, exactly 5 made 3, giving probability 5/21.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) The frequencies at 2, 3 and 4 are 8, 5 and 2."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "There are 8 + 5 + 2 = 15 students."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The eligible group contains 6 + 8 + 5 + 2 = 21 students."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The probability is 5/21."
+          }
+        ],
         "figure": "figures/60076fca68d1950e56d0392164305ce26bffe7aa79396a5f1ea931c4c6adef34.png"
       }
     },
@@ -58,11 +171,67 @@
       "zh": {
         "stem": "圖中直柱體的兩個梯形端面為 ABCD 和 EFGH，對應頂點以 AE、BF、CG 和 DH 連接。AB ∥ DC，AD ⊥ AB。已知 AB = 12 cm、DC = 6 cm 及 AD = 8 cm。柱體體積為 648 cm³。\n(a) 求 AE。　(b) 求柱體的總表面面積。",
         "page": 3,
+        "solution": "AB、DC 為梯形的兩底，AD 是高，因此端面面積為 (12＋6)×8/2＝72 cm²。柱體長 AE＝648/72＝9 cm。從 C 向 AB 作垂線，直角三角形的兩股為 8 cm 及 12−6＝6 cm，故 BC＝√(8²＋6²)＝10 cm。兩個端面及四個側面的總面積為 2×72＋(12＋6＋8＋10)×9＝468 cm²。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "梯形端面面積 = (12 + 6) × 8 ÷ 2 = 72 cm²。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) AE = 648 ÷ 72 = 9 cm。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "BC = √(8² + (12 − 6)²) = 10 cm。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "兩端及四個側面面積之和為 2 × 72 + 9 × (12 + 6 + 8 + 10)。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 總表面面積為 468 cm²。按展開圖逐面計算亦可。"
+          }
+        ],
         "figure": "figures/f481d2a85d54288de09b101b5d2260e9042cc1cde8a36ad556b412a3ddc2fea5.png"
       },
       "en": {
         "stem": "The trapezia ABCD and EFGH are the end faces of a right prism. Corresponding vertices are joined by AE, BF, CG and DH. AB ∥ DC and AD ⊥ AB. It is given that AB = 12 cm, DC = 6 cm and AD = 8 cm. The volume is 648 cm³.\n(a) Find AE.   (b) Find the total surface area of the prism.",
         "page": 3,
+        "solution": "The area of a trapezoidal end is (12 + 6) × 8/2 = 72 cm², so AE = 648/72 = 9 cm. Across side BC the horizontal and vertical differences are 12 − 6 = 6 cm and 8 cm. Pythagoras gives BC = 10 cm. The two ends and the four side faces have total area 2 × 72 + (12 + 6 + 8 + 10) × 9 = 468 cm².",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The area of one end is (12 + 6) × 8 ÷ 2 = 72 cm²."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) AE = 648 ÷ 72 = 9 cm."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "BC = √(8² + (12 − 6)²) = 10 cm."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The two ends and four lateral faces have area 2 × 72 + 9 × (12 + 6 + 8 + 10)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The total is 468 cm². Adding the faces of a net is also valid."
+          }
+        ],
         "figure": "figures/f481d2a85d54288de09b101b5d2260e9042cc1cde8a36ad556b412a3ddc2fea5.png"
       }
     },
@@ -77,11 +246,57 @@
       "zh": {
         "stem": "D 和 E 分別位於 △ABC 的邊 AB 和 AC 上，DE ∥ BC。已知 AD = 6 cm、DB = 4 cm 及 DE = 9 cm。\n(a) 說明 △ADE 與 △ABC 相似的理由。\n(b) 求 BC。\n(c) △ADE 的面積是 △ABC 面積的幾分之幾？",
         "page": 4,
+        "solution": "∠DAE 與 ∠BAC 是公共角，DE ∥ BC 又給出同位角 ∠ADE＝∠ABC，故 △ADE ∼ △ABC。由已知長度得 AB＝AD＋DB＝6＋4＝10 cm。對應邊滿足 9/BC＝6/10，故 BC＝15 cm。小三角形面積佔大三角形面積的 (6/10)²＝9/25。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) ∠DAE = ∠BAC 是公共角。由 DE ∥ BC，得 ∠ADE = ∠ABC 及 ∠AED = ∠ACB。以其中兩對相等的角及其理由證明 △ADE ∼ △ABC（AA）。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 配對相應邊，列 DE/BC = AD/AB = 6/(6+4)。也接受用平行線截比寫出等價比例。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) BC = 15 cm。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(c) 面積所佔的分數為 (6/10)² = 9/25。"
+          }
+        ],
         "figure": "figures/5bccfaca890231daa861d0b54ca00cd4ebbbc2050ad9a8fdea2a35673e3086f9.png"
       },
       "en": {
         "stem": "D and E lie on sides AB and AC of triangle ABC respectively, with DE ∥ BC. It is given that AD = 6 cm, DB = 4 cm and DE = 9 cm.\n(a) Explain why triangle ADE is similar to triangle ABC.\n(b) Find BC.\n(c) What fraction of the area of triangle ABC is the area of triangle ADE?",
         "page": 4,
+        "solution": "Angle DAE is the angle BAC, and DE parallel to BC gives ∠ADE = ∠ABC by corresponding angles. This proves similarity by AA. Since AB = 6 + 4 = 10 cm, the side ratio is AD/AB = 3/5. Thus 9/BC = 3/5, giving BC = 15 cm. The area fraction is (3/5)² = 9/25.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) The angle at A is common. Since DE ∥ BC, ∠ADE = ∠ABC and ∠AED = ∠ACB. Any two of these angle equalities with their reasons establish similarity by AA."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) From corresponding sides, DE/BC = AD/AB = 6/(6+4). An equivalent proportion obtained from the parallel lines is also valid."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) BC = 15 cm."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(c) The fraction of the area is (6/10)² = 9/25."
+          }
+        ],
         "figure": "figures/5bccfaca890231daa861d0b54ca00cd4ebbbc2050ad9a8fdea2a35673e3086f9.png"
       }
     },
@@ -94,11 +309,47 @@
       ],
       "zh": {
         "stem": "在直角坐標平面上，P 和 Q 的坐標分別為 (−3, 2) 和 (5, −3)。將 P 繞原點 O 順時針旋轉 90° 至 P′。\n(a) 寫出 P′ 的坐標。\n(b) 求直線 QP′ 的斜率。",
-        "page": 5
+        "page": 5,
+        "solution": "順時針旋轉 90° 把 (x,y) 變為 (y,−x)，故 P′＝(2,3)。由 Q(5,−3) 到 P′，縱坐標增加 6，橫坐標減少 3，斜率為 6/(−3)＝−2。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 順時針旋轉 90° 把 (x, y) 變成 (y, −x)。也接受以正確自繪坐標圖或方向分量求像點。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) P′ = (2, 3)。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 斜率為 [3−(−3)]/(2−5) = −2。兩個點以前後相反的次序作差，答案亦相同。"
+          }
+        ]
       },
       "en": {
         "stem": "In the rectangular coordinate plane, P and Q have coordinates (−3, 2) and (5, −3) respectively. P is rotated clockwise through 90° about the origin O to P′.\n(a) Write down the coordinates of P′.\n(b) Find the slope of line QP′.",
-        "page": 5
+        "page": 5,
+        "solution": "A 90° clockwise rotation about the origin takes (x, y) to (y, −x). It sends P to P′(2, 3). From Q(5, −3) to P′, the slope is [3 − (−3)]/(2 − 5) = −2.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) A clockwise quarter turn maps (x, y) to (y, −x). A correct construction on coordinate axes or an equivalent component argument is also valid."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) P′ = (2, 3)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The slope is [3−(−3)]/(2−5) = −2. Reversing the order of both differences is equally valid."
+          }
+        ]
       }
     },
     {
@@ -111,11 +362,57 @@
       "zh": {
         "stem": "圓形圖顯示學生所選的四項活動 A、B、C 和 D。選 B 與選 D 的人數比為 3 : 2。\n(a) 求代表 B 的扇形的圓心角。\n(b) 已知 24 人選 D，求學生總數。",
         "page": 6,
+        "solution": "扣除圖中 A 的 105° 和 C 的 75°，B、D 共佔 180°。人數比 3 比 2 亦為圓心角比，所以 B 佔 180°×3/5＝108°，D 佔 72°。24 人佔全體的 72/360＝1/5，故共有 120 人。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "B 與 D 的圓心角之和為 360° − 105° − 75° = 180°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) B 的圓心角為 180° × 3/5 = 108°。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "D 佔全組的 72/360 = 1/5。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 共有 24 × 5 = 120 人。"
+          }
+        ],
         "figure": "figures/9dccd690d6ffc8cc63b095c5f1e07169f1df7bab8d60c036e89bc20d013c05ca.png"
       },
       "en": {
         "stem": "The pie chart shows the choices of four activities A, B, C and D. The ratio of the number choosing B to the number choosing D is 3 to 2.\n(a) Find the angle of the sector for B.\n(b) Given that 24 students chose D, find the total number of students.",
         "page": 6,
+        "solution": "The labelled angles for A and C are 105° and 75°, so B and D share the remaining 180°. Their counts and angles have the same ratio, 3 to 2. The angle for B is 180° × 3/5 = 108° and that for D is 72°. D represents 72/360 of the group, so the total is 24 × 360/72 = 120 students.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The angles for B and D sum to 360° − 105° − 75° = 180°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) The angle for B is 180° × 3/5 = 108°."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "D represents 72/360 = 1/5 of the group."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) There are 24 × 5 = 120 students."
+          }
+        ],
         "figure": "figures/9dccd690d6ffc8cc63b095c5f1e07169f1df7bab8d60c036e89bc20d013c05ca.png"
       }
     },
@@ -129,11 +426,47 @@
       "zh": {
         "stem": "箱線圖顯示一組學生完成某項任務所用的時間，單位為分鐘。\n(a) 寫出所用時間的中位數。\n(b) 將每個時間值乘以 2，再減去 3。求新數據的四分位數間距。",
         "page": 7,
+        "solution": "箱內中線在 20 分鐘，箱的左、右邊界分別在 16 及 24 分鐘。每個值變為 2x−3 後次序不變，新四分位數為 29 及 45，兩者相差 16 分鐘。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) 箱內直線對應 20 分鐘。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "原四分位數為 16 及 24。可先將兩者分別變成 29 及 45。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 新四分位數間距為 45 − 29 = 16。亦可用 2(24 − 16)。"
+          }
+        ],
         "figure": "figures/26bc44c76e4c709e9f1162fa2525a5bbfbe173b1caa2691fb9557b14c6eeff55.png"
       },
       "en": {
         "stem": "The box-and-whisker diagram shows the times, in minutes, taken by a group of students to complete a task.\n(a) Write down the median time.\n(b) Each time is multiplied by 2 and then decreased by 3. Find the inter-quartile range of the new data.",
         "page": 7,
+        "solution": "The line inside the box marks the median at 20 minutes. The ends of the box give the lower and upper quartiles as 16 and 24 minutes. The transformation preserves their order, so the new interquartile range is (2 × 24 − 3) − (2 × 16 − 3) = 16 minutes.",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) The line inside the box gives 20 minutes."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The original quartiles are 16 and 24. The transformed quartiles are 29 and 45."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The new inter-quartile range is 45 − 29 = 16. Equivalently, use 2(24 − 16)."
+          }
+        ],
         "figure": "figures/26bc44c76e4c709e9f1162fa2525a5bbfbe173b1caa2691fb9557b14c6eeff55.png"
       }
     },
@@ -147,11 +480,47 @@
       "zh": {
         "stem": "莖葉圖顯示一組學生的測驗分數。莖代表十位，葉代表個位，例如 1｜2 代表 12 分。\n(a) 求中位數。\n(b) 從這組學生中隨機選一人，求其分數嚴格高於中位數的概率。",
         "page": 8,
+        "solution": "三行分別有 3、5、3 個葉，共 11 人。依次排列，第 6 個數為 24，中位數為 24 分。高於 24 分的有 27、31、34、35 分四人，概率為 4/11。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) 共有 11 個分數，第 6 個是 24 分。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "高於 24 分的有 27、31、34、35，共 4 人。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 概率為 4/11。"
+          }
+        ],
         "figure": "figures/7926c53dceeabb5220b9d6ec2d8fcc9361ba91d01b41e259dfa749d87a17846b.png"
       },
       "en": {
         "stem": "The stem-and-leaf diagram shows the test scores of a group of students. Stems are tens and leaves are units, so 1 | 2 represents 12 marks.\n(a) Find the median.\n(b) One student is chosen at random. Find the probability that the score is strictly greater than the median.",
         "page": 8,
+        "solution": "The diagram gives 12, 14, 18, 20, 21, 24, 24, 27, 31, 34 and 35. The middle of the eleven scores is the sixth, 24. Only 27, 31, 34 and 35 are strictly higher, so the probability is 4/11.",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) Of 11 scores, the sixth is 24."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The four higher scores are 27, 31, 34 and 35."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The probability is 4/11."
+          }
+        ],
         "figure": "figures/7926c53dceeabb5220b9d6ec2d8fcc9361ba91d01b41e259dfa749d87a17846b.png"
       }
     },
@@ -165,11 +534,47 @@
       "zh": {
         "stem": "下表顯示 20 名學生在一個月內各自借閱的書冊數目。\n(a) 求 k。\n(b) 求這組學生借書冊數的平均數。",
         "page": 9,
+        "solution": "五組頻數合共 20，故 k＝20−2−5−3−2＝8。合共借閱 1×2＋2×5＋3×8＋4×3＋5×2＝58 冊，平均每人借了 58/20＝2.9 冊。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) k = 20 − (2 + 5 + 3 + 2) = 8。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "借書總數為 1 × 2 + 2 × 5 + 3 × 8 + 4 × 3 + 5 × 2 = 58。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 平均數為 58/20 = 2.9 冊。"
+          }
+        ],
         "figure": "figures/b0273a09259c4a68a4e49c9a956c27de1f06ac52f9d32dca1710b1c294dbfc17.png"
       },
       "en": {
         "stem": "The table shows how many books each of 20 students borrowed in one month.\n(a) Find k.\n(b) Find the mean number of books borrowed per student.",
         "page": 9,
+        "solution": "Subtracting the four known frequencies from 20 gives k = 20 − (2 + 5 + 3 + 2) = 8. The students borrowed 1 × 2 + 2 × 5 + 3 × 8 + 4 × 3 + 5 × 2 = 58 books. The mean is 58/20 = 2.9 books per student.",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) k = 20 − (2 + 5 + 3 + 2) = 8."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The total number of books is 1 × 2 + 2 × 5 + 3 × 8 + 4 × 3 + 5 × 2 = 58."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The mean is 58/20 = 2.9 books."
+          }
+        ],
         "figure": "figures/f8ac64925276aaf93bdc0e4bb9167b52b95c1a887a760f8649ec05175259d80f.png"
       }
     },
@@ -183,11 +588,57 @@
       "zh": {
         "stem": "下表顯示一組學生各自完成的挑戰數目。\n(a) 分別求 p 和 q。\n(b) 從這組學生中隨機選一人。求該學生完成 5 至 14 項挑戰（包括兩端）的概率。",
         "page": 10,
+        "solution": "截至 9 項的累積頻數是 10，故 p＝10−3＝7。截至 14 項的累積頻數 q＝10＋8＝18。完成 5 至 14 項的共有 7＋8＝15 人，全組 20 人，概率為 15/20＝3/4。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) p = 10 − 3 = 7。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "q = 10 + 8 = 18。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 合資格人數為 7 + 8 = 15，總人數為 20。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "概率為 15/20 = 3/4。"
+          }
+        ],
         "figure": "figures/e750807143eb47036ecfff3099751b63314923ca8722f88aaf058fe41449792f.png"
       },
       "en": {
         "stem": "The table shows the number of challenges completed by each student in a group.\n(a) Find p and q respectively.\n(b) One student is chosen at random. Find the probability that this student completed between 5 and 14 challenges inclusive.",
         "page": 10,
+        "solution": "The frequency for 5–9 is p = 10 − 3 = 7. Adding the frequency for 10–14 gives q = 10 + 8 = 18. The two classes contain 7 + 8 = 15 of the 20 students, so the probability is 15/20 = 3/4.",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) p = 10 − 3 = 7."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "q = 10 + 8 = 18."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) There are 7 + 8 = 15 eligible students out of 20."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The probability is 15/20 = 3/4."
+          }
+        ],
         "figure": "figures/8abad1e421c6739f8a4f836e7a19ba0eb86c84fdb6ea986c6e9059b0cd1df7fc.png"
       }
     },
@@ -201,11 +652,57 @@
       "zh": {
         "stem": "圖中 O 為圓心，半徑為 6 cm，較小的圓心角為 120°。求塗色扇形的 (a) 面積及 (b) 周界，兩個答案均須以 π 表示。",
         "page": 11,
+        "solution": "圖中塗色的是較大扇形，故其圓心角為 360°−120°＝240°，佔全圓的 2/3。以半徑 6 cm 計算，面積為 (2/3)×π×6²＝24π cm²。塗色弧長為 (2/3)×2π×6＝8π cm，另加兩條半徑，周界為 (12＋8π) cm。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "塗色部分的圓心角為 360° − 120° = 240°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) 面積為 (240/360) × π × 6² = 24π cm²。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "優弧長為 (240/360) × 2π × 6 = 8π cm。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 周界為 (12 + 8π) cm。"
+          }
+        ],
         "figure": "figures/fe6cfb1e2776adf0f4a17f8fad2afb31906f3b835f9657f78c452e8a4ad1c850.png"
       },
       "en": {
         "stem": "O is the centre of the circle. The radius is 6 cm and the smaller angle at O is 120°. Find (a) the area and (b) the perimeter of the shaded sector. Express both answers in terms of π.",
         "page": 11,
+        "solution": "The 120° angle belongs to the unshaded sector. The shaded sector occupies (360 − 120)/360 = 2/3 of the circle. Its area is (2/3)π × 6² = 24π cm². Its arc is (2/3) × 2π × 6 = 8π cm long. Adding two radii gives a perimeter of (12 + 8π) cm.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The shaded angle is 360° − 120° = 240°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) The area is (240/360) × π × 6² = 24π cm²."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The major arc has length (240/360) × 2π × 6 = 8π cm."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The perimeter is (12 + 8π) cm."
+          }
+        ],
         "figure": "figures/fe6cfb1e2776adf0f4a17f8fad2afb31906f3b835f9657f78c452e8a4ad1c850.png"
       }
     },
@@ -219,11 +716,57 @@
       "zh": {
         "stem": "四邊形 ABCD 的邊上，相同的短劃表示長度相等。已知 ∠BAD = 76° 及 ∠BCA = 54°。\n(a) 求 ∠BAC。\n(b) 求 ∠ADC。",
         "page": 12,
+        "solution": "圖上單短劃表示 AB＝AD，雙短劃表示 BC＝DC，加上公共邊 AC，△ABC 與 △ADC 以三邊分別相等而全等。∠BAC＝∠CAD＝76°/2＝38°，∠ACD＝∠BCA＝54°，所以 ∠ADC＝180°−38°−54°＝88°。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由 AB = AD、CB = CD 及公用邊 AC，得 △ABC ≅ △ADC（SSS）。也接受由 A、C 均到 B、D 等距，推得 AC 為 BD 的垂直平分線，再用反射對稱性。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) 對應角 ∠BAC = ∠CAD，各為 76° ÷ 2 = 38°。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "∠ACD = ∠BCA = 54°，或先求 ∠ABC 再用全等。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) ∠ADC = 180° − 54° − 38° = 88°。"
+          }
+        ],
         "figure": "figures/b4f7690e63e05f18852100da7698263cde146d8fc1ff63496a218d1c0108851d.png"
       },
       "en": {
         "stem": "Sides of quadrilateral ABCD with the same tick marks have equal lengths. It is given that ∠BAD = 76° and ∠BCA = 54°.\n(a) Find ∠BAC.\n(b) Find ∠ADC.",
         "page": 12,
+        "solution": "The ticks give AB = AD and BC = DC. With AC common, triangles ABC and ADC are congruent by SSS. Thus AC bisects the 76° angle at A, giving ∠BAC = ∠DAC = 38°. Also ∠ACD = ∠BCA = 54°, so ∠ADC = 180° − 38° − 54° = 88°.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AB = AD, CB = CD and AC is common, so △ABC ≅ △ADC by SSS. Alternatively, A and C are both equidistant from B and D, so AC is the perpendicular bisector of BD and reflection in AC interchanges B and D."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) Corresponding angles BAC and CAD are equal, hence each is 76° ÷ 2 = 38°."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Angle ACD equals angle BCA, 54°. Alternatively find angle ABC first."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) Angle ADC = 180° − 54° − 38° = 88°."
+          }
+        ],
         "figure": "figures/b4f7690e63e05f18852100da7698263cde146d8fc1ff63496a218d1c0108851d.png"
       }
     },
@@ -236,11 +779,57 @@
       ],
       "zh": {
         "stem": "一個直圓錐和一個半球以半徑為 r cm 的圓形底面接合，兩者位於共同底面的兩側。圓錐的垂直高度為 18 cm，圓錐的體積是半球體積的 3 倍。\n(a) 求 r。\n(b) 求整個立體的體積，以 π 表示。",
-        "page": 13
+        "page": 13,
+        "solution": "圓錐體積為 πr²×18/3＝6πr²，半球體積為 2πr³/3。由 6πr²＝3×(2πr³/3) 且 r＞0，得 r＝3 cm。半球體積為 18π cm³，連同三倍於它的圓錐，總體積為 72π cm³。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由體積比列出 πr² × 18/3 = 3 × (2πr³/3)。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) r 為正，約簡可得 r = 3。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 半球體積為 18π cm³，圓錐體積為 54π cm³。也可把半球體積乘以 4，或把圓錐體積乘以 4/3 求總體積。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 整個立體的體積為 72π cm³。"
+          }
+        ]
       },
       "en": {
         "stem": "A right circular cone and a hemisphere are joined along their common circular base of radius r cm. They lie on opposite sides of the base. The vertical height of the cone is 18 cm, and its volume is three times the volume of the hemisphere.\n(a) Find r.\n(b) Find the volume of the whole solid in terms of π.",
-        "page": 13
+        "page": 13,
+        "solution": "The cone has volume πr² × 18/3 = 6πr², and the hemisphere has volume 2πr³/3. Hence 6πr² = 3 × (2πr³/3). Since r is positive, dividing by 2πr² gives r = 3 cm. The two volumes are 54π cm³ and 18π cm³, for a total of 72π cm³.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The volume relation gives πr² × 18/3 = 3 × (2πr³/3)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) Since r is positive, simplifying gives r = 3."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The hemisphere and cone have volumes 18π cm³ and 54π cm³. Equivalently, use four times the hemisphere volume or 4/3 of the cone volume for the whole solid."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The volume of the whole solid is 72π cm³."
+          }
+        ]
       }
     },
     {
@@ -252,11 +841,47 @@
       ],
       "zh": {
         "stem": "一扇形的半徑為 10 cm，弧長為 5π cm。\n(a) 求該扇形的圓心角。　(b) 求該扇形的周界，以 π 表示。",
-        "page": 14
+        "page": 14,
+        "solution": "全圓周長為 20π cm，弧長 5π cm 佔全圓的 1/4，所以圓心角為 360°/4＝90°。扇形周界由弧和兩條半徑組成，合共 (20＋5π) cm。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "扇形佔全圓周的比例為 5π/(20π) = 1/4。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) 圓心角為 90°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 周界為 (20 + 5π) cm。"
+          }
+        ]
       },
       "en": {
         "stem": "A sector has radius 10 cm and arc length 5π cm.\n(a) Find the angle of the sector.   (b) Find its perimeter in terms of π.",
-        "page": 14
+        "page": 14,
+        "solution": "The full circumference is 2π × 10 = 20π cm. An arc of 5π cm is one quarter of it, so the central angle is 360°/4 = 90°. The perimeter is the arc plus the two radii, or (20 + 5π) cm.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The arc is 5π/(20π) = 1/4 of the circumference."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) The angle is 90°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The perimeter is (20 + 5π) cm."
+          }
+        ]
       }
     }
   ]

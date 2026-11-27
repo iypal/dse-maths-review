@@ -1,14 +1,42 @@
 {
   "id": "4bf73072ca9c2b699c06162d4c0e85c2ea334d1cbe9322aea615350d5c4835a7",
   "title": "A1 每課一題",
+  "displayTitle": "A(1) 每個課題一題",
   "english": "Topic practice",
   "count": 21,
   "marks": 78,
+  "numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
   "coverQuestion": 4,
   "cover": "figures/ad5be78ef87d19e0687f4b06a02ad6c2d8e91ccc320534a95ea19a5d826c7d24.png",
   "pdfNames": {
     "zh": "A1 每課一題 - 中文學生卷.pdf",
     "en": "A1 每課一題 - 英文學生卷.pdf"
+  },
+  "pageCounts": {
+    "zh": 21,
+    "en": 21
   },
   "sourceFile": "Maths/runs/A1-final/逐課驗收/題目及評分.json",
   "questions": [
@@ -21,11 +49,57 @@
       ],
       "zh": {
         "stem": "(a) 化簡 (x+1)/(x−3) − (2x+14)/[(x−3)(x+2)]。（3 分）\n(b) 寫出使原式沒有定義的兩個實數 x，先寫較小者。（1 分）",
-        "page": 1
+        "page": 1,
+        "solution": "通分後，分子為 (x＋1)(x＋2)−(2x＋14)＝x²＋x−12＝(x＋4)(x−3)。與分母 (x−3)(x＋2) 約去公因式 x−3，得 (x＋4)/(x＋2)。原式的分母在 x＝−2 或 x＝3 時為零。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 通分，分子為 (x+1)(x+2)−(2x+14)。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "分子 x²+x−12 可分解為 (x−3)(x+4)。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "化簡得 (x+4)/(x+2)。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 原分母在 x=−2、3 時為零，兩值皆須寫出。"
+          }
+        ]
       },
       "en": {
         "stem": "(a) Simplify (x+1)/(x−3) − (2x+14)/[(x−3)(x+2)]. (3 marks)\n(b) Write down the two real values of x for which the original expression is undefined, giving the smaller value first. (1 mark)",
-        "page": 1
+        "page": 1,
+        "solution": "Over the common denominator (x − 3)(x + 2), the numerator is (x + 1)(x + 2) − (2x + 14) = x² + x − 12 = (x − 3)(x + 4). Cancelling x − 3 leaves (x + 4)/(x + 2). The original denominators vanish at x = −2 and x = 3, in increasing order.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) Use a common denominator to obtain the numerator (x+1)(x+2)−(2x+14)."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Factor the numerator x²+x−12 as (x−3)(x+4)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Obtain (x+4)/(x+2)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) Both −2 and 3 make an original denominator zero. Give both values."
+          }
+        ]
       }
     },
     {
@@ -37,11 +111,37 @@
       ],
       "zh": {
         "stem": "一次量度所得的質量為 0.0396 kg。寫出此質量的近似值，以 kg 為單位，並在答案中清楚顯示所要求的有效數字位數。\n(a) 準至一位有效數字。（1 分）\n(b) 準至兩位有效數字。（1 分）",
-        "page": 2
+        "page": 2,
+        "solution": "第一個有效數字是 3。取一位時，下一位 9 使 3 進為 4，得 0.04 kg。取兩位時，第三位 6 使 39 進為 40，所以寫 0.040 kg，末尾的 0 顯示第二位有效數字。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) 0.04 kg，首個有效數字 3 因下一位是 9 而進位。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 0.040 kg。6 使 9 進位，末尾的 0 保留為第二位有效數字。"
+          }
+        ]
       },
       "en": {
         "stem": "A mass is measured as 0.0396 kg. Round it in kg, showing the requested number of significant figures in each answer.\n(a) Give the mass correct to one significant figure. (1 mark)\n(b) Give the mass correct to two significant figures. (1 mark)",
-        "page": 2
+        "page": 2,
+        "solution": "The first three significant digits of 0.0396 are 3, 9 and 6. To one significant figure, the following 9 rounds the 3 up, giving 0.04 kg. To two significant figures, the following 6 rounds 39 up to 40, giving 0.040 kg. The final zero displays the second significant figure.",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) 0.04 kg. The first significant digit, 3, rounds up because the next digit is 9."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 0.040 kg. The 6 rounds the 9 up, and the final zero records two significant figures."
+          }
+        ]
       }
     },
     {
@@ -50,11 +150,47 @@
       "parts": [],
       "zh": {
         "stem": "已知 r=(3u−2v)/(u+v)，其中 u+v≠0、v≠0 及 r≠3。以 u 為公式的主項。",
-        "page": 3
+        "page": 3,
+        "solution": "由 r(u＋v)＝3u−2v，合併含 u 的項，得 (3−r)u＝(r＋2)v。由於 r≠3，除以 3−r 可得 u＝(r＋2)v/(3−r)。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "得 r(u+v)=3u−2v。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "收集項得 (3−r)u=(r+2)v 或等價式。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "u=(r+2)v/(3−r)。"
+          }
+        ]
       },
       "en": {
         "stem": "It is given that r=(3u−2v)/(u+v), where u+v≠0, v≠0 and r≠3. Make u the subject of the formula.",
-        "page": 3
+        "page": 3,
+        "solution": "Multiplying by u + v gives r(u + v) = 3u − 2v. Collecting terms gives (3 − r)u = (r + 2)v. Since r ≠ 3, division gives u = (r + 2)v/(3 − r).",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Obtain r(u+v)=3u−2v."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Collect the terms to obtain (3−r)u=(r+2)v or equivalent."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "u=(r+2)v/(3−r)."
+          }
+        ]
       }
     },
     {
@@ -67,11 +203,57 @@
       "zh": {
         "stem": "AC 是圓 ABCD 的直徑。弦 BD 與 AC 交於 E，圖中標示 ∠BAC=41° 及 ∠BEC=78°。\n(a) 求 ∠BCA。（2 分）\n(b) 一名學生認為 ∠DAC=∠BCA。求 ∠DAC，並以理由判斷這個說法是否成立。（2 分）",
         "page": 4,
+        "solution": "AC 為直徑，故 ∠ABC＝90°，∠BCA＝90°−41°＝49°。在 △BEC 中，∠EBC＝180°−78°−49°＝53°。由 B、E、D 共線及同弦 DC 在同一弓形內所對的圓周角相等，∠DAC＝∠DBC＝53°，與 49° 不同，所以該說法不成立。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) AC 是直徑，故 ∠ABC=90°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠BCA=90°−41°=49°。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 在 △BCE，∠EBC=180°−78°−49°=53°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠DAC 和 ∠DBC 同對弦 DC，故 ∠DAC=53°。53° 與 49° 不相等，說法不成立。"
+          }
+        ],
         "figure": "figures/ad5be78ef87d19e0687f4b06a02ad6c2d8e91ccc320534a95ea19a5d826c7d24.png"
       },
       "en": {
         "stem": "AC is a diameter of circle ABCD. Chords BD and AC meet at E. The figure shows ∠BAC=41° and ∠BEC=78°.\n(a) Find ∠BCA. (2 marks)\n(b) A student claims that ∠DAC=∠BCA. Find ∠DAC and justify whether the claim is correct. (2 marks)",
         "page": 4,
+        "solution": "The angle ABC in a semicircle is 90°, so ∠BCA = 90° − 41° = 49°. E lies on AC, so triangle BEC gives ∠EBC = 180° − 78° − 49° = 53°. Since E lies on BD, this equals ∠DBC. Angles DBC and DAC stand on chord DC in the same segment, so ∠DAC = 53°. The claim is false because 53° differs from 49°.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) As AC is a diameter, ∠ABC=90°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠BCA=90°−41°=49°."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) In triangle BCE, ∠EBC=180°−78°−49°=53°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠DAC and ∠DBC subtend chord DC, so ∠DAC=53°. The claim is false since 53° differs from 49°."
+          }
+        ],
         "figure": "figures/ad5be78ef87d19e0687f4b06a02ad6c2d8e91ccc320534a95ea19a5d826c7d24.png"
       }
     },
@@ -84,11 +266,47 @@
       ],
       "zh": {
         "stem": "點 A(−2,5) 關於 x 軸反射至 A′。點 B 的坐標為 (4,3)。\n(a) 寫出 A′ 的坐標。（1 分）\n(b) 動點 P 到 A′ 和 B 的距離相等。求 P 的軌跡方程。（2 分）",
-        "page": 5
+        "page": 5,
+        "solution": "關於 x 軸反射後，橫坐標不變，縱坐標變號，故 A′＝(−2,−5)。等距點形成 A′B 的垂直平分線。A′B 的中點為 (1,−1)，斜率為 8/6＝4/3，故垂直平分線為 y＋1＝−3(x−1)/4，即 3x＋4y＋1＝0。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) A′=(−2,−5)。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 設 P=(x,y)，列 (x+2)²+(y+5)²=(x−4)²+(y−3)²。亦接受中點 (1,−1) 及垂直斜率 −3/4 的做法。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "化簡得 3x+4y=−1，接受等價直線方程。"
+          }
+        ]
       },
       "en": {
         "stem": "Point A(−2,5) is reflected in the x-axis to A′. Point B has coordinates (4,3).\n(a) Write down the coordinates of A′. (1 mark)\n(b) A moving point P is equidistant from A′ and B. Find the equation of the locus of P. (2 marks)",
-        "page": 5
+        "page": 5,
+        "solution": "Reflection in the x-axis reverses the sign of the y-coordinate, giving A′(−2, −5). The required locus is the perpendicular bisector of A′B. The midpoint is (1, −1) and the slope of A′B is 8/6 = 4/3. Hence the locus has equation y + 1 = −3(x − 1)/4, or 3x + 4y + 1 = 0.",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) A′=(−2,−5)."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) With P=(x,y), set (x+2)²+(y+5)²=(x−4)²+(y−3)². Alternatively, use the midpoint (1,−1) and perpendicular slope −3/4."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Obtain 3x+4y=−1 or an equivalent line equation."
+          }
+        ]
       }
     },
     {
@@ -100,11 +318,47 @@
       ],
       "zh": {
         "stem": "(a) 因式分解 4s²+4st−15t²。（1 分）\n(b) 因式分解 4s²+4st−15t²+6tu−4su。（2 分）",
-        "page": 6
+        "page": 6,
+        "solution": "把 4st 拆成 10st−6st，首式可分組為 2s(2s＋5t)−3t(2s＋5t)＝(2s−3t)(2s＋5t)。第二式多了 6tu−4su＝−2u(2s−3t)，合併得 (2s−3t)(2s＋5t−2u)。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) (2s−3t)(2s+5t)。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 6tu−4su=−2u(2s−3t)，或用等價的分組。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(2s−3t)(2s+5t−2u)，接受等價乘積。"
+          }
+        ]
       },
       "en": {
         "stem": "(a) Factorize 4s²+4st−15t². (1 mark)\n(b) Factorize 4s²+4st−15t²+6tu−4su. (2 marks)",
-        "page": 6
+        "page": 6,
+        "solution": "Splitting 4st into 10st − 6st and factoring in pairs gives 4s² + 4st − 15t² = (2s − 3t)(2s + 5t). The extra terms in part (b) are 6tu − 4su = −2u(2s − 3t). Taking out the common factor gives (2s − 3t)(2s + 5t − 2u).",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) (2s−3t)(2s+5t)."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) Write 6tu−4su=−2u(2s−3t), or group equivalently."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(2s−3t)(2s+5t−2u), or an equivalent product."
+          }
+        ]
       }
     },
     {
@@ -117,11 +371,57 @@
       "zh": {
         "stem": "圖中 D、E 分別在 △ABC 的邊 AB、AC 上，且 DE∥BC。圖上標示 AD=5 cm、DB=7 cm、DE=8 cm。\n(a) 求 BC 的長度。（3 分）\n(b) 一名學生說 △ADE 的面積是 △ABC 面積的 5/12。求正確的面積比值，並判斷該說法。（1 分）",
         "page": 7,
+        "solution": "DE ∥ BC，且兩三角形共用頂角 A，故由兩角相等得 △ADE ∼ △ABC。AB＝5＋7＝12 cm，對應邊比 DE/BC＝5/12，所以 BC＝8×12/5＝96/5 cm。面積比為 (5/12)²＝25/144，學生把邊長比當成面積比，說法不成立。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 由 DE∥BC 得相應角相等，又有公共角 A，故 △ADE 與 △ABC 相似。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AB=12 cm，對應邊之比給 8/BC=5/12。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "BC=96/5 cm（19.2 cm）。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 面積比是 (5/12)²=25/144，因此該說法不成立。"
+          }
+        ],
         "figure": "figures/6a76eba64e3d09d8342e14b210aab84641f7c3fdf3aaa29f8c19df8295bc90ed.png"
       },
       "en": {
         "stem": "In the figure, D and E lie on AB and AC respectively in triangle ABC, with DE∥BC. The marked lengths are AD=5 cm, DB=7 cm and DE=8 cm.\n(a) Find the length of BC. (3 marks)\n(b) A student claims that the area of triangle ADE is 5/12 of the area of triangle ABC. Find the correct fraction and decide whether the claim is correct. (1 mark)",
         "page": 7,
+        "solution": "DE parallel to BC gives ∠ADE = ∠ABC. Both triangles share angle A, proving similarity by AA. Since AB = 5 + 7 = 12 cm, DE/BC = AD/AB = 5/12 and BC = 8 × 12/5 = 96/5 cm. The area fraction is the square of the length ratio, (5/12)² = 25/144. The student's claim is false.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) The parallel lines give equal corresponding angles. The triangles also share angle A, so ADE and ABC are similar."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AB=12 cm and corresponding sides give 8/BC=5/12."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "BC=96/5 cm (19.2 cm)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The area fraction is (5/12)²=25/144, so the claim is false."
+          }
+        ],
         "figure": "figures/6a76eba64e3d09d8342e14b210aab84641f7c3fdf3aaa29f8c19df8295bc90ed.png"
       }
     },
@@ -131,11 +431,47 @@
       "parts": [],
       "zh": {
         "stem": "設 a、b 為非零數。化簡 (3a⁻²b)⁻² ÷ (2ab⁻³)，並以正指數表示答案。",
-        "page": 8
+        "page": 8,
+        "solution": "先得 (3a⁻²b)⁻²＝a⁴/(9b²)。再乘以 2ab⁻³ 的倒數 b³/(2a)，約去相同因子後得 a³b/18。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(3a⁻²b)⁻²=a⁴b⁻²/9。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "除以 2ab⁻³ 後，a 的指數為 4−1，b 的指數為 −2−(−3)。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "a³b/18。"
+          }
+        ]
       },
       "en": {
         "stem": "Let a and b be non-zero. Simplify (3a⁻²b)⁻² ÷ (2ab⁻³), expressing your answer with positive indices.",
-        "page": 8
+        "page": 8,
+        "solution": "Raising 3a⁻²b to the power −2 gives a⁴/(9b²). Division by 2ab⁻³ then multiplies this by b³/(2a), which reduces to a³b/18.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(3a⁻²b)⁻²=a⁴b⁻²/9."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "On division by 2ab⁻³, the powers of a and b become 4−1 and −2−(−3)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "a³b/18."
+          }
+        ]
       }
     },
     {
@@ -144,11 +480,57 @@
       "parts": [],
       "zh": {
         "stem": "展覽會的標準票每張 18 元，優惠票每張 11 元。某時段共售出 43 張票，票款合共 641 元。分別求標準票及優惠票的售出數目。",
-        "page": 9
+        "page": 9,
+        "solution": "設標準票有 s 張，則優惠票有 43−s 張。18s＋11(43−s)＝641，故 7s＝168，標準票有 24 張，優惠票有 43−24＝19 張。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設標準票為 s 張、優惠票為 c 張，列 s+c=43，或用同一未知量表示兩種張數。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "另一條件為 18s+11c=641。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "售出 24 張標準票。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "售出 19 張優惠票。"
+          }
+        ]
       },
       "en": {
         "stem": "At an exhibition, a standard ticket costs $18 and a concession ticket costs $11. In one period, 43 tickets are sold for a total of $641. Find the numbers of standard tickets and concession tickets sold, in that order.",
-        "page": 9
+        "page": 9,
+        "solution": "Selling 43 concession tickets would raise 43 × 11 = $473. Substituting a standard ticket for a concession ticket adds $7 each time. The extra $641 − $473 = $168 therefore comes from 168/7 = 24 standard tickets. The other 43 − 24 = 19 are concession tickets.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Let s and c be the ticket counts. Write s+c=43, or express both counts in terms of one unknown."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Use the revenue condition 18s+11c=641."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "24 standard tickets were sold."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "19 concession tickets were sold."
+          }
+        ]
       }
     },
     {
@@ -160,11 +542,57 @@
       ],
       "zh": {
         "stem": "(a) 求同時滿足 5−3x>−5 及 (x+7)/2≥2 的實數 x 的範圍。（3 分）\n(b) 有多少個整數滿足 (a) 的兩個不等式？（1 分）",
-        "page": 10
+        "page": 10,
+        "solution": "第一式化為 −3x＞−10，除以負數後得 x＜10/3。第二式給出 x＋7≥4，即 x≥−3。交集為 −3≤x＜10/3，當中整數由 −3 至 3，共 7 個。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 由 −3x>−10 得 x<10/3。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "另一條件給 x+7≥4，即 x≥−3。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "兩者的交集為 −3≤x<10/3。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 由 −3 至 3，共 7 個整數。"
+          }
+        ]
       },
       "en": {
         "stem": "(a) Find the range of real values of x satisfying both 5−3x>−5 and (x+7)/2≥2. (3 marks)\n(b) How many integers satisfy both inequalities in (a)? (1 mark)",
-        "page": 10
+        "page": 10,
+        "solution": "From 5 − 3x > −5 we get −3x > −10. Dividing by −3 reverses the inequality, giving x < 10/3. The other inequality gives x + 7 ≥ 4, or x ≥ −3. The range is −3 ≤ x < 10/3. The integers from −3 through 3 give a count of 7.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) From −3x>−10, obtain x<10/3."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The other condition gives x+7≥4, hence x≥−3."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The intersection is −3≤x<10/3."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) The integers run from −3 to 3 inclusive, giving 7."
+          }
+        ]
       }
     },
     {
@@ -176,11 +604,57 @@
       ],
       "zh": {
         "stem": "五粒砝碼逐一量度，每粒的質量均錄得為 40 g，準至最接近的 1 g。以下取近似值時，若數值正好居中，取較大的刻度值。\n(a) 求五粒砝碼的總質量的最小可能值。（2 分）\n(b) 若把五粒砝碼一起量度，並準至最接近的 5 g，有可能錄得 205 g 嗎？解釋你的答案。（2 分）",
-        "page": 11
+        "page": 11,
+        "solution": "每粒的實際質量至少 39.5 g 且小於 40.5 g，所以總質量在 197.5 g 至 202.5 g 之間，包括下限，排除上限。五粒都恰為 39.5 g 時可達到最小值 197.5 g。準至最接近的 5 g 要錄得 205 g，總質量須至少 202.5 g，故不可能。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 每粒質量 m 的範圍是 39.5≤m<40.5（g）。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "五粒的最小可能總質量為 5×39.5=197.5 g。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 逐件紀錄給出 197.5≤T<202.5，整體讀數 205 g 則要求 202.5≤T<207.5。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "不可能。202.5 g 已超出第一個容許區間，兩區間沒有共同質量。"
+          }
+        ]
       },
       "en": {
         "stem": "Five weights are measured separately. Each has a recorded mass of 40 g correct to the nearest 1 g. For all rounding in this question, an exact halfway value is rounded to the higher mark.\n(a) Find the least possible total mass of the five weights. (2 marks)\n(b) If the five weights are measured together to the nearest 5 g, could the recorded total be 205 g? Explain your answer. (2 marks)",
-        "page": 11
+        "page": 11,
+        "solution": "With halfway values rounded upwards, each actual mass is at least 39.5 g and strictly below 40.5 g. All five can equal 39.5 g, giving a minimum total of 197.5 g. Their total is strictly below 202.5 g, the lowest value that rounds to 205 g to the nearest 5 g. The answer to part (b) is no.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) Each individual mass m satisfies 39.5≤m<40.5 in grams."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The least possible total mass is 5×39.5=197.5 g."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The individual readings require 197.5≤T<202.5, while a recorded 205 g requires 202.5≤T<207.5."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "No. The first interval excludes 202.5 g, so the two intervals have no mass in common."
+          }
+        ]
       }
     },
     {
@@ -192,11 +666,57 @@
       ],
       "zh": {
         "stem": "一個水壺若以標價的八折售出，盈利為 12 元。若以同一標價的九折售出，盈利率則為 25%。\n(a) 求水壺的標價。（3 分）\n(b) 求水壺的成本。（1 分）",
-        "page": 12
+        "page": 12,
+        "solution": "設標價為 M 元、成本為 C 元。八折盈利 12 元給出 0.8M−C＝12，九折盈利率 25% 給出 0.9M＝1.25C，即 C＝0.72M。代入得 0.08M＝12，所以標價為 150 元，成本為 108 元。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 設標價為 P、成本為 C，列 0.8P−C=12。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "以成本為盈利率的基數，列 0.9P=1.25C。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "聯立解得 P=150 元。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) C=0.8×150−12=108 元。"
+          }
+        ]
       },
       "en": {
         "stem": "If a bottle is sold at a 20% discount on its marked price, the profit is $12. If it is sold at a 10% discount on the same marked price, the percentage profit is 25%.\n(a) Find the marked price of the bottle. (3 marks)\n(b) Find its cost. (1 mark)",
-        "page": 12
+        "page": 12,
+        "solution": "Let M be the marked price and C the cost, both in dollars. The first discount gives 0.8M = C + 12. The second gives 0.9M = 1.25C, so C = 0.72M. Then 0.8M − 0.72M = 12 gives M = 150, and C = 108. The marked price is $150 and the cost is $108.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) With marked price P and cost C, write 0.8P−C=12."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Use cost as the profit-percentage base to write 0.9P=1.25C."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Solve the two conditions to obtain a marked price of $150."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) C=0.8×150−12=$108."
+          }
+        ]
       }
     },
     {
@@ -208,11 +728,57 @@
       ],
       "zh": {
         "stem": "設 f(x)=2x³+kx−6，其中 k 為常數。f(x) 除以 x+2 所得的餘數為 −30。\n(a) 求 k。（2 分）\n(b) 求 f(x) 除以 2x−1 所得的餘數，並據此判斷 2x−1 是否 f(x) 的因式。（2 分）",
-        "page": 13
+        "page": 13,
+        "solution": "餘式定理給出 f(−2)＝−16−2k−6＝−30，故 k＝4。2x−1 的零點是 1/2，所求餘數為 f(1/2)＝1/4＋2−6＝−15/4。餘數不為零，故 2x−1 並非因式。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 餘數定理給 f(−2)=2(−2)³−2k−6=−30。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "k=4。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 2x−1=0 時 x=1/2，代入 f(1/2)。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "餘數為 −15/4。餘數不為零，所以 2x−1 並非因式。"
+          }
+        ]
       },
       "en": {
         "stem": "Let f(x)=2x³+kx−6, where k is a constant. The remainder when f(x) is divided by x+2 is −30.\n(a) Find k. (2 marks)\n(b) Find the remainder when f(x) is divided by 2x−1, and hence decide whether 2x−1 is a factor of f(x). (2 marks)",
-        "page": 13
+        "page": 13,
+        "solution": "The remainder theorem gives f(−2) = −16 − 2k − 6 = −30, so k = 4. Since 2x − 1 vanishes at x = 1/2, the next remainder is f(1/2) = 1/4 + 2 − 6 = −15/4. The nonzero remainder means 2x − 1 is not a factor.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) By the remainder theorem, f(−2)=2(−2)³−2k−6=−30."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "k=4."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The root of 2x−1 is 1/2, so evaluate f(1/2)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The remainder is −15/4. Since it is non-zero, 2x−1 is not a factor."
+          }
+        ]
       }
     },
     {
@@ -224,11 +790,47 @@
       ],
       "zh": {
         "stem": "甲盒有三張卡，分別寫上 1、2、5。乙盒有四張卡，分別寫上 1、3、4、6。從每盒獨立地隨機抽一張，每盒內各卡被抽到的機會相等。\n(a) 求兩數的和恰為 6 的概率。（2 分）\n(b) 求兩數的和至少為 6 的概率。（1 分）",
-        "page": 14
+        "page": 14,
+        "solution": "兩盒分別有 3、4 張卡，共有 12 種等可能的有序結果。和恰為 6 的只有 (2,4) 和 (5,1)，概率為 2/12＝1/6。若甲盒抽得 1、2、5，乙盒分別有 1、2、4 張卡使兩數之和至少為 6，所以概率為 (1＋2＋4)/12＝7/12。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 共有 3×4=12 個等可能數對。和等於 6 的是 (2,4)、(5,1)。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "概率為 2/12=1/6。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 甲盒分別抽到 1、2、5 時，符合的乙盒卡數分別是 1、2、4，故概率為 7/12。"
+          }
+        ]
       },
       "en": {
         "stem": "Box A contains three cards numbered 1, 2 and 5. Box B contains four cards numbered 1, 3, 4 and 6. Draw one card independently from each box, with all cards in each box equally likely.\n(a) Find the probability that the sum is exactly 6. (2 marks)\n(b) Find the probability that the sum is at least 6. (1 mark)",
-        "page": 14
+        "page": 14,
+        "solution": "There are 3 × 4 = 12 equally likely ordered draws. Only (2, 4) and (5, 1) sum to 6, so the first probability is 2/12 = 1/6. With A equal to 1, 2 and 5 respectively, the numbers of possible B cards giving a sum of at least 6 are 1, 2 and 4. Thus the second probability is (1 + 2 + 4)/12 = 7/12.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) There are 3×4=12 equally likely pairs. Only (2,4) and (5,1) have sum 6."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The probability is 2/12=1/6."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) For A values 1, 2 and 5, the respective numbers of qualifying cards in B are 1, 2 and 4. The probability is 7/12."
+          }
+        ]
       }
     },
     {
@@ -240,11 +842,57 @@
       ],
       "zh": {
         "stem": "設 k 為整數。方程 3x²−12x+k+1=0 有兩個相異實根。\n(a) 求 k 的最大可能值。（3 分）\n(b) 把 (a) 的 k 值加 1，並代入同一方程。求所得方程的重根。（1 分）",
-        "page": 15
+        "page": 15,
+        "solution": "兩相異實根要求判別式 (−12)²−4×3(k＋1)＝132−12k＞0，所以 k＜11。最大整數 k 為 10。加 1 後 k＝11，所得方程為 3(x−2)²＝0，重根為 2。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 兩相異實根要求 (−12)²−4×3(k+1)>0。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "化簡為 132−12k>0，即 k<11。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "k 為整數，最大可能值是 10。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) k=11 時為 3(x−2)²=0，重根是 x=2。"
+          }
+        ]
       },
       "en": {
         "stem": "Let k be an integer. The equation 3x²−12x+k+1=0 has two distinct real roots.\n(a) Find the greatest possible value of k. (3 marks)\n(b) Increase the value of k found in (a) by 1 and substitute it into the same equation. Find the repeated root of the resulting equation. (1 mark)",
-        "page": 15
+        "page": 15,
+        "solution": "Distinct real roots require the discriminant to be positive, so 144 − 12(k + 1) > 0. This gives k < 11 and the greatest integer allowed is 10. Increasing that value to 11 gives 3x² − 12x + 12 = 3(x − 2)² = 0, with repeated root 2.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) Two distinct real roots require (−12)²−4×3(k+1)>0."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Simplify to 132−12k>0, hence k<11."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "As k is an integer, its greatest possible value is 10."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) With k=11 the equation is 3(x−2)²=0, so the repeated root is x=2."
+          }
+        ]
       }
     },
     {
@@ -256,11 +904,57 @@
       ],
       "zh": {
         "stem": "三條彩帶 A、B、C 的長度比滿足 A : B = 3 : 5，B : C = 6 : 7。\n(a) 求 C 的長度除以 A 的長度所得的比值。（2 分）\n(b) 已知 C 比 A 長 51 cm。求 B 的長度。（2 分）",
-        "page": 16
+        "page": 16,
+        "solution": "把 A 與 B 的比 3 比 5 同乘 6，得到 18 比 30。把 B 與 C 的比 6 比 7 同乘 5，得到 30 比 35，故 C/A＝35/18。C 比 A 多 17 份，等於 51 cm，每份長 3 cm。B 佔 30 份，所以長 90 cm。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 把 B 都寫成 30 份，得 A、B、C 的份數為 18、30、35。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "C/A=35/18。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 17 份相差 51 cm，所以每份長 3 cm。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "B 的長度為 30×3=90 cm。"
+          }
+        ]
       },
       "en": {
         "stem": "The lengths of ribbons A and B are in the ratio 3 to 5, while the lengths of B and C are in the ratio 6 to 7.\n(a) Find the length of C divided by the length of A. (2 marks)\n(b) C is 51 cm longer than A. Find the length of B. (2 marks)",
-        "page": 16
+        "page": 16,
+        "solution": "Setting B equal to 30 equal parts gives A = 18 parts and C = 35 parts. Hence C/A = 35/18. Their difference of 17 parts is 51 cm, so each part is 3 cm. B is therefore 30 × 3 = 90 cm long.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) Scale both ratios to make B 30 parts. A, B and C then have 18, 30 and 35 parts."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "C/A=35/18."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The difference of 17 parts represents 51 cm, so one part is 3 cm."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The length of B is 30×3=90 cm."
+          }
+        ]
       }
     },
     {
@@ -272,11 +966,57 @@
       ],
       "zh": {
         "stem": "把一個圓沿兩條不同的半徑剪成兩個扇形。較大的扇形面積為 45π cm²，它的兩條直邊長度之和為 18 cm。\n(a) 求較大扇形的圓心角。（2 分）\n(b) 求較小扇形的周界，以 π 表示。（2 分）",
-        "page": 17
+        "page": 17,
+        "solution": "兩條半徑共長 18 cm，所以半徑為 9 cm，全圓面積為 81π cm²。較大扇形佔 45/81＝5/9，其圓心角是 200°。較小扇形佔 4/9，弧長是 (4/9)×18π＝8π cm，加上兩條半徑，周界為 (18＋8π) cm。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 半徑為 9 cm，列 (θ/360°)×81π=45π。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "較大扇形的圓心角為 200°。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 較小圓心角為 160°，其弧長為 (160/360)×18π=8π cm。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "加上兩條半徑，周界為 (18+8π) cm。"
+          }
+        ]
       },
       "en": {
         "stem": "A circle is cut along two different radii into two sectors. The larger sector has area 45π cm², and its two straight sides have a combined length of 18 cm.\n(a) Find the angle at the centre of the larger sector. (2 marks)\n(b) Find the perimeter of the smaller sector in terms of π. (2 marks)",
-        "page": 17
+        "page": 17,
+        "solution": "The two straight sides of a sector are radii, so r = 18/2 = 9 cm. The larger sector has 45π/(81π) = 5/9 of the circle's area, giving an angle of 360° × 5/9 = 200°. The smaller arc measures 2π × 9 × 4/9 = 8π cm. Adding two radii gives its sector a perimeter of (18 + 8π) cm.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) The radius is 9 cm. Set (θ/360°)×81π=45π."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The larger sector has angle 200°."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The smaller angle is 160°, so its arc length is (160/360)×18π=8π cm."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Add the two radii to obtain a perimeter of (18+8π) cm."
+          }
+        ]
       }
     },
     {
@@ -289,11 +1029,67 @@
       "zh": {
         "stem": "圖中 ABCD 與 EFGH 是直柱體的兩個全等梯形端面，AE、BF、CG、DH 為對應棱。AB∥DC，AD⊥AB。圖上標示 AB=25 cm、DC=18 cm、AD=24 cm。柱體體積為 3096 cm³。\n(a) 求 AE。（2 分）\n(b) 求柱體的總表面面積。（3 分）",
         "page": 18,
+        "solution": "梯形端面面積為 (25＋18)×24/2＝516 cm²，所以 AE＝3096/516＝6 cm。兩底長度相差 7 cm，斜邊 BC＝√(7²＋24²)＝25 cm。兩個端面的總面積是 1032 cm²，四個側面的總面積是 (25＋18＋24＋25)×6＝552 cm²，總表面面積為 1584 cm²。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 梯形端面面積為 (25+18)×24/2=516 cm²。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "AE=3096/516=6 cm。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 斜邊 BC=√[(25−18)²+24²]=25 cm。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "兩端面及四個側面的面積和為 2×516+6(25+18+24+25)。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "總表面面積為 1584 cm²。"
+          }
+        ],
         "figure": "figures/7980445324b9d7f0cecbfa37f8e43708072c45daf11ecdc62c799c0715f786b2.png"
       },
       "en": {
         "stem": "ABCD and EFGH are the congruent trapezoidal ends of the right prism shown, with corresponding edges AE, BF, CG and DH. AB∥DC and AD⊥AB. The marked lengths are AB=25 cm, DC=18 cm and AD=24 cm. The volume of the prism is 3096 cm³.\n(a) Find AE. (2 marks)\n(b) Find the total surface area of the prism. (3 marks)",
         "page": 18,
+        "solution": "The area of one end is (25 + 18) × 24/2 = 516 cm². Its distance from the other end is AE = 3096/516 = 6 cm. The base lengths differ by 7 cm, so the sloping side is √(7² + 24²) = 25 cm. The end perimeter is 25 + 18 + 24 + 25 = 92 cm. The total surface area is 2 × 516 + 6 × 92 = 1584 cm².",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) The area of a trapezoidal end is (25+18)×24/2=516 cm²."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "AE=3096/516=6 cm."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The sloping edge BC is √[(25−18)²+24²]=25 cm."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Add both ends and four lateral faces to get 2×516+6(25+18+24+25)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The total surface area is 1584 cm²."
+          }
+        ],
         "figure": "figures/7980445324b9d7f0cecbfa37f8e43708072c45daf11ecdc62c799c0715f786b2.png"
       }
     },
@@ -303,11 +1099,57 @@
       "parts": [],
       "zh": {
         "stem": "家明走完一段 12 km 的路程。他先以 15 km/h 騎單車，再以 6 km/h 步行，途中沒有停留。全程用了 1 小時 6 分鐘。他騎單車的路程是多少公里？",
-        "page": 19
+        "page": 19,
+        "solution": "設騎單車 d 公里，則步行 12−d 公里，兩段路程均為正，故 0＜d＜12。全程 1 小時 6 分鐘，即 11/10 小時，因此 d/15＋(12−d)/6＝11/10。解得 d＝9，符合路程範圍。騎行 9 公里用 36 分鐘，步行 3 公里用 30 分鐘，恰共 66 分鐘。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設騎單車 x km，則步行 12−x km。亦接受設兩段時間的做法。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "列 x/15+(12−x)/6=1+6/60。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "兩邊乘 30，得 2x+5(12−x)=33，或等價方程。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "騎單車的路程為 9 km。"
+          }
+        ]
       },
       "en": {
         "stem": "Ming travels along a 12 km route, first cycling at 15 km/h and then walking at 6 km/h, with no stops. The whole journey takes 1 hour 6 minutes. How many kilometres does he cycle?",
-        "page": 19
+        "page": 19,
+        "solution": "Let d be the cycling distance in km. The walking distance is 12 − d km and the total time is 1 + 6/60 = 11/10 hours. Hence d/15 + (12 − d)/6 = 11/10. Multiplying by 30 gives 2d + 60 − 5d = 33, so d = 9 km. The remaining 3 km are walked. These take 36 and 30 minutes respectively, matching the 66-minute journey.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Let x km be the cycling distance, so the walking distance is 12−x km. An approach using the two times is also acceptable."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Write x/15+(12−x)/6=1+6/60."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Multiply by 30 to obtain 2x+5(12−x)=33, or an equivalent equation."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The cycling distance is 9 km."
+          }
+        ]
       }
     },
     {
@@ -320,11 +1162,57 @@
       "zh": {
         "stem": "下表顯示一組參展者在開放日獲得的印章數目。每人只有一個紀錄，表中的每一組均包括兩端。\n(a) 求表中的頻數 p 及累積頻數 q，依次寫出答案。（2 分）\n(b) 從這組參展者中隨機抽一人，求該參展者獲得 9 至 16 個印章的概率。（2 分）",
         "page": 20,
+        "solution": "截至 12 個印章的累積人數是 16，故 p＝16−11＝5。加上獲 13 至 16 個印章的 7 人得 q＝23。獲 9 至 16 個的共有 5＋7＝12 人，全組 25 人，所求概率為 12/25。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) p=16−11=5。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "q=16+7=23（亦可用 25−2）。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 9 至 16 個印章共有 5+7=12 人，或用 23−11=12。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "所求概率為 12/25。"
+          }
+        ],
         "figure": "figures/45efe9c6c2ff6d339370d3ed1919c6183a25756c462b41ad4bf5051a804f6e9e.png"
       },
       "en": {
         "stem": "The table shows the numbers of stamps collected by a group of visitors at an open day. Each visitor has one entry and each class includes both endpoints.\n(a) Find the frequency p and the cumulative frequency q in the table, giving them in that order. (2 marks)\n(b) One visitor is chosen at random from the group. Find the probability that this visitor collected from 9 to 16 stamps inclusive. (2 marks)",
         "page": 20,
+        "solution": "Subtracting successive cumulative frequencies gives p = 16 − 11 = 5. Adding the next frequency gives q = 16 + 7 = 23. The two classes from 9 to 16 contain 5 + 7 = 12 of the 25 visitors, giving probability 12/25.",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) p=16−11=5."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "q=16+7=23 (or use 25−2)."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) There are 5+7=12 visitors in the two classes, equivalently 23−11=12."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The required probability is 12/25."
+          }
+        ],
         "figure": "figures/70c5c31b9c5ddadaeccb5ce085f41c1f7d75e99ff590536fdbe447335ae8cc63.png"
       }
     },
@@ -337,11 +1225,57 @@
       ],
       "zh": {
         "stem": "已知 y 與 x 的平方成反比，其中 x>0。當 x=4 時，y=18。\n(a) 求 x=3 時 y 的值。（2 分）\n(b) x 從 3 增至 8，求 y 的改變量（終值減初值）。（2 分）",
-        "page": 21
+        "page": 21,
+        "solution": "設 y＝k/x²，其中 x＞0。由 x＝4、y＝18 得 k＝288。3 和 8 都在定義域內。x＝3 時 y＝288/9＝32，x＝8 時 y＝288/64＝9/2，故改變量為 9/2−32＝−55/2。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 設 y=k/x²，由 18×4² 得 k=288，或用等價的平方比。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "x=3 時，y=288/9=32。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) x=8 時，終值為 288/64=9/2。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "改變量為 9/2−32=−55/2，即減少 27.5。"
+          }
+        ]
       },
       "en": {
         "stem": "It is given that y varies inversely as the square of x, where x>0. When x=4, y=18.\n(a) Find y when x=3. (2 marks)\n(b) As x increases from 3 to 8, find the change in y (final value minus initial value). (2 marks)",
-        "page": 21
+        "page": 21,
+        "solution": "Write y = k/x². With x = 4 and y = 18, k = 18 × 4² = 288. Thus y = 288/9 = 32 at x = 3, and y = 288/64 = 9/2 at x = 8. Both x-values are in the positive domain. The final value minus the initial value is 9/2 − 32 = −55/2.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) Set y=k/x² and obtain k=18×4²=288, or use an equivalent square ratio."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "When x=3, y=288/9=32."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) When x=8, the final value is 288/64=9/2."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The change is 9/2−32=−55/2, a decrease of 27.5."
+          }
+        ]
       }
     }
   ]

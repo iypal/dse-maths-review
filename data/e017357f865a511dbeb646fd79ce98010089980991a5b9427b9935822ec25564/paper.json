@@ -1,0 +1,626 @@
+{
+  "id": "e017357f865a511dbeb646fd79ce98010089980991a5b9427b9935822ec25564",
+  "title": "數學卷一 A2 模擬卷",
+  "displayTitle": "DSE 卷一 A(2) 模擬卷",
+  "english": "Section A(2) mock paper",
+  "count": 5,
+  "marks": 35,
+  "numbers": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "coverQuestion": 10,
+  "cover": "pages/en-1.jpg",
+  "pdfNames": {
+    "zh": "數學卷一 A2 模擬卷 - 中文學生卷.pdf",
+    "en": "數學卷一 A2 模擬卷 - 英文學生卷.pdf"
+  },
+  "pageCounts": {
+    "zh": 5,
+    "en": 5
+  },
+  "sourceFile": "Maths/runs/A2-multiyear/完整試卷/題目及評分.json",
+  "questions": [
+    {
+      "q": 10,
+      "marks": 6,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "已知 f(x) 部分隨 x 變，部分隨 x² 變，且 f(1)＝5 及 f(3)＝27。\n(a)  求 f(x)。   (3 分)\n(b)  設 k 為實數。若方程 f(x)＝k 有兩個相異實根，求 k 的取值範圍。   (3 分)",
+        "page": 1,
+        "solution": "(a) 設 f(x)=a*x+b*x**2。代入已知值，得 a+b=5 及 3*a+9*b=27。解得 a=3、b=2。\n(b) 方程可寫成 2*x**2+3*x-k=0。有兩個相異實根的條件是 9+8*k>0，故 k>-9/8。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設 f(x)＝ax²＋bx，代入得 a＋b＝5。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "另一條方程為 9a＋3b＝27；聯立求解。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "f(x)＝2x²+3x。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "把方程寫成 2x²＋3x−k＝0。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "兩相異實根要求 9＋8k＞0，亦可用拋物線最低點。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "k 的取值範圍為 (−9/8,∞)。",
+            "part": "b"
+          }
+        ]
+      },
+      "en": {
+        "stem": "It is given that f(x) partly varies as x and partly varies as x². Also, f(1) = 5 and f(3) = 27.\n(a)  Find f(x).   (3 marks)\n(b)  Let k be a real number. If the equation f(x) = k has two distinct real roots, find the range of values of k.   (3 marks)",
+        "page": 1,
+        "solution": "(a) Write f(x) = p*x + t*x**2. The given values give p+t=5 and p+3*t=9, so t=2 and p=3.\n(b) The equation 2*x**2+3*x-k=0 has two distinct real roots when its discriminant 9+8*k is positive. Thus k>-9/8.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Set f(x) = ax² + bx and obtain a + b = 5.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The second equation is 9a + 3b = 27. Solve the pair.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "f(x) = 2x²+3x.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Write the equation as 2x² + 3x − k = 0.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Two distinct real roots require 9 + 8k > 0. A minimum-point argument is also valid.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The range of k is (−9/8,∞).",
+            "part": "b"
+          }
+        ]
+      }
+    },
+    {
+      "q": 11,
+      "marks": 7,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "下列莖葉圖顯示十名學生的得分。莖為十位，葉為個位，每行的葉按遞增次序排列。平均數是 30.5 分，極差是 21 分。\n莖   ｜   葉\n2   ｜   a   4   6   8\n3   ｜   0   0   2   4   6\n4   ｜   b\n(a)  求 a、b 及這組得分的中位數。   (5 分)\n(b)  從這十名學生中隨機選出一人。求該學生的得分高於平均數的概率。   (2 分)",
+        "page": 2,
+        "solution": "(a) 總分為 10*30.5=305。把莖葉圖的得分相加得 300+a+b，故 a+b=5。極差為 (40+b)-(20+a)=21，故 b-a=1。解得 a=2、b=3。第 5 及第 6 個得分同為 30，中位數是 30 分。\n(b) 高於 30.5 分的得分為 32、34、36、43，共有 4 人，概率為 4/10=2/5。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "極差為 (40＋b)−(20＋a)＝21，故 b−a＝1。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "總分為 305，已知部分合計 300，故 a＋b＝5。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "a＝2。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "b＝3。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "中間兩個得分相同，中位數為 30 分。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "高於 30.5 分的有 32、34、36、43 分，共四人。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "所求概率為 2/5。",
+            "part": "b"
+          }
+        ],
+        "table": {
+          "headers": [
+            "莖",
+            "葉"
+          ],
+          "rows": [
+            [
+              2,
+              [
+                "a",
+                4,
+                6,
+                8
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                0,
+                2,
+                4,
+                6
+              ]
+            ],
+            [
+              4,
+              [
+                "b"
+              ]
+            ]
+          ]
+        }
+      },
+      "en": {
+        "stem": "The stem-and-leaf diagram shows the scores of ten students. Stems represent tens and leaves represent units. The leaves in each row are in ascending order. The mean is 30.5 points and the range is 21 points.\nStem   ｜   Leaves\n2   ｜   a   4   6   8\n3   ｜   0   0   2   4   6\n4   ｜   b\n(a)  Find a, b and the median score.   (5 marks)\n(b)  One of the ten students is chosen at random. Find the probability that this student's score exceeds the mean.   (2 marks)",
+        "page": 2,
+        "solution": "(a) The total is 305, and the diagram gives a total of 300+a+b, so a+b=5. The range is (40+b)-(20+a)=21, so b-a=1. Thus a=2 and b=3. The fifth and sixth scores are both 30, giving a median of 30.\n(b) Four scores exceed 30.5. They are 32, 34, 36 and 43, so the probability is 4/10=2/5.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The range gives (40 + b) − (20 + a) = 21, so b − a = 1.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The total is 305 and the fixed contributions sum to 300, so a + b = 5.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "a = 2.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "b = 3.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The two middle scores agree. The median is 30 points.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Four scores exceed 30.5, namely 32, 34, 36 and 43.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The probability is 2/5.",
+            "part": "b"
+          }
+        ],
+        "table": {
+          "headers": [
+            "Stem",
+            "Leaves"
+          ],
+          "rows": [
+            [
+              2,
+              [
+                "a",
+                4,
+                6,
+                8
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                0,
+                2,
+                4,
+                6
+              ]
+            ],
+            [
+              4,
+              [
+                "b"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "q": 12,
+      "marks": 7,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "設 f(x)＝x³＋ax²＋bx−2，其中 a、b 為常數。已知 x−1 是 f(x) 的因式，且 f(x) 除以 x＋1 的餘數是 2。\n(a)  求 a 及 b。   (3 分)\n(b)  志明認為方程 f(x)＝0 恰有兩個無理根。你同意嗎？解釋你的答案。   (4 分)",
+        "page": 3,
+        "solution": "(a) 由 f(1)=0 得 a+b=1，由 f(-1)=2 得 a-b=5。聯立兩式得 a=3、b=-2。\n(b) 同意。f(x)=(x-1)*(x**2+4*x+2)。三個根為 1、-2+sqrt(2) 及 -2-sqrt(2)。後兩根相異，且均為無理數。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由 f(1)＝0 及 f(−1)＝2，得 a＋b＝1、a−b＝5。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "a＝3。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "b＝−2。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "分解得 f(x)＝(x−1)(x²＋4x＋2)。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "二次因式的判別式為 4²−4 × 2＝8，為正且非完全平方數。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "這個二次式有兩個相異無理根，剩下一根 1 是有理數。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "同意。",
+            "part": "b"
+          }
+        ]
+      },
+      "en": {
+        "stem": "Let f(x) = x³ + ax² + bx − 2, where a and b are constants. It is given that x − 1 is a factor of f(x) and the remainder when f(x) is divided by x + 1 is 2.\n(a)  Find a and b.   (3 marks)\n(b)  Ming thinks that the equation f(x) = 0 has exactly two irrational roots. Do you agree? Explain your answer.   (4 marks)",
+        "page": 3,
+        "solution": "(a) The factor theorem gives f(1)=0, so a+b=1. The remainder theorem gives f(-1)=2, so a-b=5. Solving gives a=3 and b=-2.\n(b) Yes. The factorization is (x-1)*(x**2+4*x+2). The quadratic has the two distinct irrational roots -2+sqrt(2) and -2-sqrt(2). The remaining root is 1.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "From f(1) = 0 and f(−1) = 2 obtain a + b = 1 and a − b = 5.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "a = 3.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "b = −2.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Factorize to obtain f(x) = (x − 1)(x² + 4x + 2).",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The discriminant of the quadratic factor is 4² − 4 × 2 = 8, positive and not a perfect square.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The quadratic has two distinct irrational roots. The remaining root, 1, is rational.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Agree.",
+            "part": "b"
+          }
+        ]
+      }
+    },
+    {
+      "q": 13,
+      "marks": 7,
+      "parts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "zh": {
+        "stem": "直線 L 分別與正 x 軸及正 y 軸相交於 M 及 N。與 M 及 N 等距的點的軌跡為直線 Γ，其方程為 y＝2x−6。\n(a)  求 Γ 與 L 的夾角。   (1 分)\n(b)  求 L 的方程。   (3 分)\n(c)  Γ 分別與 L 及 x 軸相交於 Q 及 R。設 O 為原點。求四邊形 ONQR 的面積。   (3 分)",
+        "page": 4,
+        "solution": "(a) Γ 是 MN 的垂直平分線，而 M、N 同在 L 上，故 Γ 與 L 的夾角為 90 度。\n(b) Γ 的斜率為 2，故 L 的斜率為 -1/2。設 N=(0,t)，則 M=(2*t,0)，中點為 (t,t/2)。代入 Γ 得 t/2=2*t-6，解得 t=4，所以 L 的方程為 y=-x/2+4。\n(c) Q 是 MN 的中點，故 Q=(4,2)。令 2*x-6=0，得 R=(3,0)。三角形 ONQ 的面積為 4*4/2=8，三角形 OQR 的面積為 3*2/2=3，相加得 11 平方單位。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Γ 是 MN 的垂直平分線，夾角為 90°。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設 M＝(m, 0)、N＝(0, n)。由 L 的斜率為 −1/2 得 n＝m/2。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "中點 (m/2, n/2) 在 Γ 上，故 n/2＝m−6，解得 m＝8、n＝4。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "L 的方程為 x+2y=8。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "兩直線相交於 Q＝(4, 2)，Γ 的橫截距給出 R＝(3, 0)。",
+            "part": "c"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "沿 OQ 把四邊形分成兩個三角形，面積分別為 4 × 4/2 和 3 × 2/2。",
+            "part": "c"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "四邊形的面積為 11 平方單位。",
+            "part": "c"
+          }
+        ]
+      },
+      "en": {
+        "stem": "The line L meets the positive x-axis at M and the positive y-axis at N. The locus of points equidistant from M and N is the line Γ with equation y = 2x − 6.\n(a)  Find the angle between Γ and L.   (1 mark)\n(b)  Find the equation of L.   (3 marks)\n(c)  Γ meets L at Q and the x-axis at R. Let O be the origin. Find the area of quadrilateral ONQR.   (3 marks)",
+        "page": 4,
+        "solution": "(a) The perpendicular bisector of MN meets L at 90 degrees.\n(b) The slope of L is -1/2. Write N=(0,n) and M=(2*n,0). Their midpoint Q=(n,n/2) lies on the locus, so n/2=2*n-6. This gives n=4 and hence y=4-x/2.\n(c) The vertices include N=(0,4), Q=(4,2) and R=(3,0). Triangle ONQ has area 4*4/2=8. Triangle OQR has area 3*2/2=3. Their sum is 11.",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Γ is the perpendicular bisector of MN, so the angle is 90°.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Write M = (m, 0) and N = (0, n). The slope of L is −1/2, so n = m/2.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The midpoint (m/2, n/2) lies on Γ. Thus n/2 = m − 6, giving m = 8 and n = 4.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The equation of L is x+2y=8.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The two lines meet at Q = (4, 2) and the x-intercept gives R = (3, 0).",
+            "part": "c"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Split along OQ. The triangle areas are 4 × 4/2 and 3 × 2/2.",
+            "part": "c"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The area is 11 square units.",
+            "part": "c"
+          }
+        ]
+      }
+    },
+    {
+      "q": 14,
+      "marks": 8,
+      "parts": [
+        "a",
+        "b.i",
+        "b.ii"
+      ],
+      "zh": {
+        "stem": "一個實心直立圓錐的底半徑是 9 cm，曲面面積是 135π cm²。\n(a)  求圓錐的垂直高度。   (3 分)\n(b)(i)  一個平行於底面的平面把圓錐分成一個小圓錐和一個截頭圓錐。截頭圓錐的曲面面積是小圓錐曲面面積的 8 倍。以 π 表示截頭圓錐的體積。   (3 分)\n(b)(ii)  把截頭圓錐熔鑄成 13 個相同的實心直立圓柱，每個高 6 cm。求每個圓柱的底直徑。   (2 分)",
+        "page": 5,
+        "solution": "(a) 設斜高為 l，則 pi*9*l=135*pi，得 l=15 cm。垂直高度為 sqrt(15**2-9**2)=12 cm。\n(b)(i) 原圓錐的曲面面積是小圓錐的 9 倍，因此小圓錐與原圓錐的對應長度比為 1/3，體積比為 1/27。原圓錐的體積為 pi*9**2*12/3=324*pi，截頭圓錐的體積為 324*pi*(1-1/27)=312*pi 立方厘米。\n(b)(ii) 每個圓柱的體積為 312*pi/13=24*pi 立方厘米。設底半徑為 r，則 pi*r**2*6=24*pi，得 r=2 cm，故底直徑為 4 cm。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "用 πrℓ＝135π 求得斜高 15 cm。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由勾股定理，h²＝15²−9²。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "垂直高度為 12 cm。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "小圓錐和原圓錐的曲面面積比為 1 比 9，所以長度比為 1 比 3。",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "原體積為 324π，截頭圓錐佔 1−1/27。",
+            "part": "b.i"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "截頭圓錐的體積為 312π cm³。",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "每個圓柱的體積為 24π，由 6πr²＝24π 得 r＝2 cm。",
+            "part": "b.ii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "底直徑為 4 cm。",
+            "part": "b.ii"
+          }
+        ]
+      },
+      "en": {
+        "stem": "A solid right circular cone has base radius 9 cm and curved surface area 135π cm².\n(a)  Find the perpendicular height of the cone.   (3 marks)\n(b)(i)  A plane parallel to the base divides the cone into a small cone and a frustum. The curved surface area of the frustum is 8 times that of the small cone. Express the volume of the frustum in terms of π.   (3 marks)\n(b)(ii)  The frustum is melted and recast into 13 identical solid right circular cylinders, each of height 6 cm. Find the base diameter of each cylinder.   (2 marks)",
+        "page": 5,
+        "solution": "(a) The slant height is 135*pi/(9*pi)=15 cm. The perpendicular height is sqrt(15**2-9**2)=12 cm.\n(b)(i) The full cone has nine times the curved area of the small cone, so their length ratio is 3 and their volume ratio is 27. The full volume is 324*pi cm**3. The frustum volume is (26/27)*324*pi=312*pi cm**3.\n(b)(ii) Each cylinder has volume 312*pi/13=24*pi cm**3. From 6*pi*r**2=24*pi, the radius is 2 cm and the diameter is 4 cm.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Use πrℓ = 135π to obtain slant height 15 cm.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "By Pythagoras' theorem, h² = 15² − 9².",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The perpendicular height is 12 cm.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The curved areas of the small and original cones are in the ratio 1 to 9, so their length ratio is 1 to 3.",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The original volume is 324π and the frustum occupies the fraction 1 − 1/27.",
+            "part": "b.i"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The volume of the frustum is 312π cm³.",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Each cylinder has volume 24π. Solving 6πr² = 24π gives r = 2 cm.",
+            "part": "b.ii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The base diameter is 4 cm.",
+            "part": "b.ii"
+          }
+        ]
+      }
+    }
+  ]
+}

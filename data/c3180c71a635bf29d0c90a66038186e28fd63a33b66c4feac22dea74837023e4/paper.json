@@ -1,14 +1,37 @@
 {
   "id": "c3180c71a635bf29d0c90a66038186e28fd63a33b66c4feac22dea74837023e4",
   "title": "A1 考法與變式練習",
+  "displayTitle": "A(1) 綜合題型練習",
   "english": "Question variations",
   "count": 16,
   "marks": 63,
+  "numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
   "coverQuestion": 16,
   "cover": "figures/511c00be66a18943e19e2568459fcc86ea78d232a44e71cbfaaad9fb919e4ceb.png",
   "pdfNames": {
     "zh": "A1 考法與變式練習 - 中文學生卷.pdf",
     "en": "A1 考法與變式練習 - 英文學生卷.pdf"
+  },
+  "pageCounts": {
+    "zh": 16,
+    "en": 16
   },
   "sourceFile": "Maths/runs/A1-final/補驗考法/題目及評分.json",
   "questions": [
@@ -21,11 +44,57 @@
       ],
       "zh": {
         "stem": "一個直角三角形的三邊長分別為 (x+1) cm、(x+8) cm 和 (x+9) cm，其中 x>0。\n(a) 求 x。（2 分）\n(b) 三邊各加長 1 cm 後，求兩條較短邊的平方和減去最長邊平方所得的差，並判斷新三角形是否直角三角形。（2 分）",
-        "page": 1
+        "page": 1,
+        "solution": "因 x＞0，三邊均為正，且 x＋9 最長。由勾股定理，(x＋1)²＋(x＋8)²＝(x＋9)²，化簡得 x²＝16。兩根中只有 x＝4 符合條件。原邊長為 5、12、13 cm，各加 1 cm 後為 6、13、14 cm。兩短邊平方和減去最長邊平方為 6²＋13²−14²＝9 cm²。差不為零，故新三角形並非直角三角形。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 列 (x+1)²+(x+8)²=(x+9)²。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "x²=16，因 x>0，故 x=4。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 原有三邊是 5、12、13 cm，新三邊是 6、13、14 cm，以 14 作最長邊。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "6²+13²−14²=9 cm²。差不為零，新三角形並非直角三角形。"
+          }
+        ]
       },
       "en": {
         "stem": "A right-angled triangle has sides of lengths (x+1) cm, (x+8) cm and (x+9) cm, with x>0.\n(a) Find x. (2 marks)\n(b) Each side is increased by 1 cm. Find the sum of the squares of the two shorter lengths minus the square of the longest length, and decide whether the new triangle is right-angled. (2 marks)",
-        "page": 1
+        "page": 1,
+        "solution": "The longest side is x + 9, so Pythagoras gives (x + 1)² + (x + 8)² − (x + 9)² = x² − 16 = 0. The condition x > 0 selects x = 4. The sides 5, 12 and 13 cm become 6, 13 and 14 cm. Their squared-length difference is 6² + 13² − 14² = 9 cm². Since the difference is nonzero, the new triangle is not right-angled.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) Set (x+1)²+(x+8)²=(x+9)²."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "x²=16 and x>0, so x=4."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The sides change from 5, 12 and 13 cm to 6, 13 and 14 cm. Use 14 as the longest side."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "6²+13²−14²=9 cm². The difference is non-zero, so the new triangle is not right-angled."
+          }
+        ]
       }
     },
     {
@@ -37,11 +106,67 @@
       ],
       "zh": {
         "stem": "阿晴於 09:14 從 A 步行出發，先循方位角 035° 行 1.0 km 至 B，再循方位角 125° 行 2.4 km，於 09:48 到達 C。方位角從正北順時針量度。她立即由 C 沿直線返回 A，全程保持相同速率。\n(a) 求 CA 的長度。（2 分）\n(b) 求回程所需的分鐘數，並說明她能否不遲於 10:14 返回 A。（3 分）",
-        "page": 2
+        "page": 2,
+        "solution": "從 B 望 A 的方位角為 035°＋180°＝215°，與從 B 望 C 的 125° 相差 90°。由勾股定理，CA＝√(1²＋2.4²)＝2.6 km。去程走了 3.4 km，用時 34 分鐘，速率為 0.1 km/min。回程需 2.6/0.1＝26 分鐘，從 09:48 起計剛好於 10:14 抵達，符合「不遲於」的要求。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) BA 的方位角是 215°，BC 的方位角是 125°，故 ∠ABC=90°，可用畢氏定理。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "CA=√(1²+2.4²)=2.6 km。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 去程 34 分鐘行 3.4 km，速率為 0.1 km/min。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "用同一速率計算，回程時間為 2.6/0.1=26 分鐘。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "09:48 加 26 分鐘恰為 10:14，符合不遲於 10:14 的條件。"
+          }
+        ]
       },
       "en": {
         "stem": "At 09:14 Ching leaves A on foot. She walks 1.0 km on a bearing of 035° to B, then 2.4 km on a bearing of 125°, reaching C at 09:48. Bearings are measured clockwise from north. She immediately walks straight back from C to A. Her speed is constant throughout.\n(a) Find the length of CA. (2 marks)\n(b) Find the return time in minutes and say whether she gets back to A by 10:14, including 10:14 itself. (3 marks)",
-        "page": 2
+        "page": 2,
+        "solution": "The reverse bearing from B to A is 215°, which differs from the bearing 125° from B to C by 90°. Thus CA = √(1² + 2.4²) = 2.6 km. The outward walk covered 3.4 km in 34 minutes, giving a speed of 0.1 km/min. The return takes 2.6/0.1 = 26 minutes. Adding 26 minutes to 09:48 gives exactly 10:14, so she reaches A by the stated deadline.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) BA has bearing 215° and BC bearing 125°, so ∠ABC=90° and Pythagoras' theorem applies."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "CA=√(1²+2.4²)=2.6 km."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The outward 3.4 km takes 34 minutes, hence the speed is 0.1 km/min."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "At the same speed the return takes 2.6/0.1=26 minutes."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Adding 26 minutes to 09:48 gives exactly 10:14, so she meets the deadline."
+          }
+        ]
       }
     },
     {
@@ -53,11 +178,57 @@
       ],
       "zh": {
         "stem": "m 和 n 是正整數。對所有實數 x，(x+m)(4x+n)≡4x²+17x+c。\n(a) 有多少對不同的有序數對 (m,n) 符合這個恆等式，當中 c 可隨 (m,n) 改變？（2 分）\n(b) 求 c 的最大可能值。（2 分）",
-        "page": 3
+        "page": 3,
+        "solution": "展開左方得 4x²＋(4m＋n)x＋mn。比較係數，n＝17−4m 且 c＝mn。m、n 均為正整數，故 m≥1 且 17−4m≥1，只須考慮 m＝1、2、3、4。相應的 (m,n) 為 (1,13)、(2,9)、(3,5)、(4,1)，共 4 對。四個乘積為 13、18、15、4，最大為 18。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 比較一次項係數，得 4m+n=17。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "m 可為 1、2、3、4，對應 n 為 13、9、5、1，故有 4 對。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 比較常數項得 c=mn，四個候選乘積是 13、18、15、4。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "最大可能值是 18，由 m=2、n=9 取得。"
+          }
+        ]
       },
       "en": {
         "stem": "The variables m and n are positive integers. For every real x, (x+m)(4x+n)≡4x²+17x+c.\n(a) How many different ordered pairs (m,n) are possible, allowing c to vary with the pair? (2 marks)\n(b) Find the greatest possible value of c. (2 marks)",
-        "page": 3
+        "page": 3,
+        "solution": "Equating coefficients gives 4m + n = 17 and c = mn. Since both integers are positive, m can only be 1, 2, 3 or 4, yielding (m, n) = (1, 13), (2, 9), (3, 5) and (4, 1). There are 4 pairs. Their products are 13, 18, 15 and 4, so the greatest c is 18.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) Comparing coefficients of x gives 4m+n=17."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The possible m values 1, 2, 3 and 4 give n values 13, 9, 5 and 1 respectively, hence 4 pairs."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The constant term gives c=mn, with products 13, 18, 15 and 4."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The greatest possible value is 18, attained when m=2 and n=9."
+          }
+        ]
       }
     },
     {
@@ -66,11 +237,47 @@
       "parts": [],
       "zh": {
         "stem": "將 2a³−24a²b+72ab²−18ac² 完全因式分解。",
-        "page": 4
+        "page": 4,
+        "solution": "提出公因式 2a 後，括號內為 a²−12ab＋36b²−9c²，即 (a−6b)²−(3c)²。再用平方差公式，得 2a(a−6b−3c)(a−6b＋3c)。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "提出 2a，餘下 a²−12ab+36b²−9c²。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "把括號認作 (a−6b)²−(3c)²。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "2a(a−6b−3c)(a−6b+3c)，接受等價的完全分解式。"
+          }
+        ]
       },
       "en": {
         "stem": "Factorize 2a³−24a²b+72ab²−18ac² completely.",
-        "page": 4
+        "page": 4,
+        "solution": "Factoring out 2a leaves a² − 12ab + 36b² − 9c² = (a − 6b)² − (3c)². The difference of squares gives the complete factorization 2a(a − 6b − 3c)(a − 6b + 3c).",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Take out 2a to leave a²−12ab+36b²−9c²."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Recognize the bracket as (a−6b)²−(3c)²."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "2a(a−6b−3c)(a−6b+3c), or an equivalent complete factorization."
+          }
+        ]
       }
     },
     {
@@ -82,11 +289,47 @@
       ],
       "zh": {
         "stem": "一匹布的長度錄得 2.40 m，準至最接近的 2 cm。\n(a) 以 mm 為單位，求量度的最大絕對誤差。（2 分）\n(b) 求最大絕對誤差佔記錄長度的幾分之幾，以最簡分數表示。（1 分）",
-        "page": 5
+        "page": 5,
+        "solution": "相鄰記錄值相隔 2 cm，最大絕對誤差為其一半，即 1 cm＝10 mm。記錄長度為 2.40 m＝2400 mm，所以所求分數為 10/2400＝1/240。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 最大絕對誤差是捨入單位一半，即 1 cm。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "1 cm=10 mm。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 以 cm 計，最大絕對誤差除以記錄值為 1/240，答案無單位。"
+          }
+        ]
       },
       "en": {
         "stem": "A length of fabric is recorded as 2.40 m correct to the nearest 2 cm.\n(a) Find the maximum absolute error in mm. (2 marks)\n(b) Express the maximum absolute error as a fraction of the recorded length. Give your answer in lowest terms. (1 mark)",
-        "page": 5
+        "page": 5,
+        "solution": "The rounding interval is 2 cm, so the maximum absolute error is half of 2 cm, which is 1 cm or 10 mm. The recorded 2.40 m equals 2400 mm. The required fraction is 10/2400 = 1/240.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) Half the rounding unit is 1 cm."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "1 cm=10 mm."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) In cm, the maximum absolute error divided by the recorded length is 1/240, with no unit."
+          }
+        ]
       }
     },
     {
@@ -98,11 +341,57 @@
       ],
       "zh": {
         "stem": "一個隊伍原有的成員中，40% 為女生。其後有 8 名女生加入，沒有人離隊，女生佔新隊伍的 50%。\n(a) 求隊伍原有的人數。（3 分）\n(b) 女生人數較原來增加了百分之幾？（1 分）",
-        "page": 6
+        "page": 6,
+        "solution": "設原有 N 人，加入 8 名女生後，0.4N＋8＝0.5(N＋8)，故 0.1N＝4，原有 40 人。原有女生 16 人，增加 8 人，增幅為 (8/16)×100%＝50%。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 設原有 n 人，原有女生 0.4n 人，現有女生 0.4n+8 人。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "新總人數為 n+8，列 0.4n+8=0.5(n+8)。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "隊伍原有 40 人。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 原有女生 16 人，增幅為 8/16×100%=50%。"
+          }
+        ]
       },
       "en": {
         "stem": "Originally, girls made up 40% of a team. Eight girls then joined and nobody left. Girls now make up 50% of the team.\n(a) Find the original number of team members. (3 marks)\n(b) By what percentage did the number of girls increase? (1 mark)",
-        "page": 6
+        "page": 6,
+        "solution": "Let N be the original team size. After eight girls join, the number of girls satisfies 0.4N + 8 = 0.5(N + 8). This gives N = 40. There were originally 16 girls, so the increase in their number is 8/16 × 100% = 50%.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) If the original team size is n, the number of girls rises from 0.4n to 0.4n+8."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The new total is n+8. Set 0.4n+8=0.5(n+8)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The team originally had 40 members."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) There were originally 16 girls. The percentage increase is 8/16×100%=50%."
+          }
+        ]
       }
     },
     {
@@ -114,11 +403,57 @@
       ],
       "zh": {
         "stem": "A、B、C、D 的坐標分別為 (−4,1)、(2,4)、(3,−2)、(7,4)。\n(a) 求 AB 的斜率。（1 分）\n(b) 把 D 垂直平移至 D′，使 CD′ 垂直於 AB。以向上為正，求 D 的有向垂直位移。（3 分）",
-        "page": 7
+        "page": 7,
+        "solution": "AB 的斜率為 (4−1)/(2＋4)＝1/2，故 CD′ 的斜率須為 −2。垂直平移後 D′ 的橫坐標仍為 7。從 C 到 D′，橫坐標增加 4，縱坐標須減少 8，故 D′ 的縱坐標為 −2−8＝−10。相對於 D 的縱坐標 4，有向位移為 −10−4＝−14，即向下 14 個單位。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) AB 的斜率為 (4−1)/(2+4)=1/2。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) CD′ 的斜率必須是 −2。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設位移為 h，則 D′=(7,4+h)，列 (6+h)/4=−2。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "h=−14，即向下 14 單位。"
+          }
+        ]
       },
       "en": {
         "stem": "A, B, C and D have coordinates (−4,1), (2,4), (3,−2) and (7,4) respectively.\n(a) Find the slope of AB. (1 mark)\n(b) D is translated vertically to D′ so that CD′ is perpendicular to AB. Taking upward as positive, find the signed vertical displacement of D. (3 marks)",
-        "page": 7
+        "page": 7,
+        "solution": "The slope of AB is (4 − 1)/(2 − (−4)) = 1/2. A perpendicular line has slope −2. From C to D′ the x-coordinate increases by 7 − 3 = 4, so the y-coordinate decreases by 8. Hence D′ has y-coordinate −2 − 8 = −10. From the original y-coordinate of 4, the signed displacement is −10 − 4 = −14, or 14 units downwards.",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) The slope of AB is (4−1)/(2+4)=1/2."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The slope of CD′ must be −2."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "For displacement h, D′=(7,4+h), giving (6+h)/4=−2."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "h=−14, a downward displacement of 14 units."
+          }
+        ]
       }
     },
     {
@@ -130,11 +465,57 @@
       ],
       "zh": {
         "stem": "阿仁把 20 000 元存放一年，期間沒有存款或提款。計劃甲的名義年利率為 8%，每半年複利一次。計劃乙的年利率為 8.1%，每年複利一次。\n(a) 求計劃甲在年終所得的利息。（2 分）\n(b) 求「計劃甲年終本利和減去計劃乙年終本利和」的差額，並指出哪個計劃的本利和較高。（2 分）",
-        "page": 8
+        "page": 8,
+        "solution": "計劃甲每半年計息一次，每期利率為 4%。年終本利和為 20 000×1.04²＝21 632 元，利息為 1 632 元。計劃乙的本利和為 20 000×1.081＝21 620 元。甲減乙為 12 元，故計劃甲的本利和較高。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 半年利率是 4%，計兩期，計劃甲本利和為 20000(1.04)²。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "計劃甲年終本利和為 21632 元，減本金得利息 1632 元。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 計劃乙本利和為 20000(1.081)=21620 元。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "甲減乙為 12 元，計劃甲較高。"
+          }
+        ]
       },
       "en": {
         "stem": "Yan deposits $20,000 for one year with no further deposits or withdrawals. Plan A has a nominal annual interest rate of 8%, compounded half-yearly. Plan B pays 8.1% per annum, compounded annually.\n(a) Find the interest earned under Plan A by the end of the year. (2 marks)\n(b) Find the year-end amount under Plan A minus that under Plan B, and state which plan has the higher amount. (2 marks)",
-        "page": 8
+        "page": 8,
+        "solution": "Plan A pays 4% in each half-year, giving a final amount of $20,000 × 1.04² = $21,632 and interest of $1,632. Plan B gives $20,000 × 1.081 = $21,620. The difference A minus B is $12, so Plan A has the higher year-end amount.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) Use 4% for each of two periods to obtain the amount 20000(1.04)²."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Plan A ends at $21,632. Subtract the principal to obtain interest of $1,632."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) Plan B ends at 20000(1.081)=$21,620."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Plan A minus Plan B is $12, so Plan A is higher."
+          }
+        ]
       }
     },
     {
@@ -146,11 +527,57 @@
       ],
       "zh": {
         "stem": "(a) 有多少個負整數 n 同時滿足 3−2n<14 及 4n+1≤−7？（3 分）\n(b) 求這些負整數的和。（1 分）",
-        "page": 9
+        "page": 9,
+        "solution": "3−2n＜14 給出 n＞−11/2，4n＋1≤−7 給出 n≤−2。合乎條件的負整數為 −5、−4、−3、−2，共 4 個，總和為 −14。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 首式化為 −2n<11，故 n>−11/2。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "次式給 n≤−2，兩者取交集。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "合資格的整數為 −5、−4、−3、−2，共 4 個。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 總和為 −14。"
+          }
+        ]
       },
       "en": {
         "stem": "(a) How many negative integers n satisfy both 3−2n<14 and 4n+1≤−7? (3 marks)\n(b) Find the sum of these negative integers. (1 mark)",
-        "page": 9
+        "page": 9,
+        "solution": "The first inequality gives −2n < 11, hence n > −11/2. The second gives 4n ≤ −8, hence n ≤ −2. The negative integers in both ranges are −5, −4, −3 and −2. There are 4 and their sum is −14.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) The first inequality gives −2n<11, hence n>−11/2."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The second gives n≤−2. Take the intersection."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The qualifying integers are −5, −4, −3 and −2, giving 4."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) Their sum is −14."
+          }
+        ]
       }
     },
     {
@@ -162,11 +589,57 @@
       ],
       "zh": {
         "stem": "在等腰三角形 ABC 中，AB=AC。點 D 在 B 與 C 之間的線段 BC 上，且 ∠BAD=24°、∠ADB=98°。\n(a) 求 ∠ACD。（2 分）\n(b) 求 ∠DAC。（2 分）",
-        "page": 10
+        "page": 10,
+        "solution": "在 △ABD 中，∠ABD＝180°−24°−98°＝58°。D 位於 B、C 之間，故 ∠ABC＝58°。由 AB＝AC，∠ACB＝58°，而射線 CD 與 CB 相同，故 ∠ACD＝58°。∠BAC＝180°−2×58°＝64°，所以 ∠DAC＝64°−24°＝40°。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) ∠ABD=180°−98°−24°=58°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "D 在 BC 上，而 AB=AC，故 ∠ACD=∠ABC=58°。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) ∠BAC=180°−2×58°=64°。亦接受從 ∠ADC=82° 求解。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠DAC=64°−24°=40°。"
+          }
+        ]
       },
       "en": {
         "stem": "In isosceles triangle ABC, AB=AC. Point D lies on segment BC strictly between B and C, with ∠BAD=24° and ∠ADB=98°.\n(a) Find ∠ACD. (2 marks)\n(b) Find ∠DAC. (2 marks)",
-        "page": 10
+        "page": 10,
+        "solution": "Triangle ABD gives ∠ABD = 180° − 24° − 98° = 58°. Since D is on BC and AB = AC, the base angles ABC and ACB both equal 58°, giving ∠ACD = 58°. Then ∠BAC = 180° − 2 × 58° = 64°, so ∠DAC = 64° − 24° = 40°.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) ∠ABD=180°−98°−24°=58°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Since D lies on BC and AB=AC, ∠ACD=∠ABC=58°."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) ∠BAC=180°−2×58°=64°. A solution using ∠ADC=82° is also valid."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠DAC=64°−24°=40°."
+          }
+        ]
       }
     },
     {
@@ -178,11 +651,47 @@
       ],
       "zh": {
         "stem": "一筆 16 000 元的存款以單利計息。1 年 9 個月後，一次過取回本利和 17 344 元，期間沒有其他交易。\n(a) 求這段期間的總利息。（1 分）\n(b) 求單利年利率。（2 分）",
-        "page": 11
+        "page": 11,
+        "solution": "總利息為 17 344−16 000＝1 344 元。時間為 1＋9/12＝1.75 年，以單利公式計得年利率為 1 344/(16 000×1.75)＝0.048，即 4.8%。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) 總利息為 17344−16000=1344 元。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 設年利率為 r%，以 1344=16000×(r/100)×(7/4) 列式。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "單利年利率為 4.8%。"
+          }
+        ]
       },
       "en": {
         "stem": "A deposit of $16,000 earns simple interest. After 1 year and 9 months, the final amount of $17,344 is withdrawn. There are no other transactions.\n(a) Find the total interest earned. (1 mark)\n(b) Find the simple interest rate per annum. (2 marks)",
-        "page": 11
+        "page": 11,
+        "solution": "The interest is the final amount minus the deposit, $17,344 − $16,000 = $1,344. The time is 1 + 9/12 = 1.75 years. For simple interest the annual rate is 1344/(16000 × 1.75) = 0.048, or 4.8% per annum.",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) The total interest is 17344−16000=$1,344."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) For a rate of r% per annum, write 1344=16000×(r/100)×(7/4)."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The simple interest rate is 4.8% per annum."
+          }
+        ]
       }
     },
     {
@@ -194,11 +703,67 @@
       ],
       "zh": {
         "stem": "在極坐標平面上，O 是極點，P、Q、T 的極坐標分別是 (r,330°)、(r,30°)、(r,210°)，其中 r>0，長度單位為 cm。已知 PQ=8 cm。\n(a) 求 r。（2 分）\n(b) 求 △PQT 的周界，答案保留根式。（3 分）",
-        "page": 12
+        "page": 12,
+        "solution": "由 330° 跨過 0° 至 30° 的小圓心角為 60°。兩條半徑 OP、OQ 等長，故 △OPQ 為等邊三角形，r＝PQ＝8 cm，符合 r＞0。Q 與 T 的極角相差 180°，故 QT 是直徑，長 16 cm。半圓所對的 ∠QPT 為直角。取邊長的正平方根，PT＝√(16²−8²)＝8√3 cm，周界為 (24＋8√3) cm。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) 較小 ∠POQ=60°，且 OP=OQ，故 △POQ 為等邊三角形。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "r=PQ=8。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) Q 和 T 在相反射線上且同半徑，QT 是直徑，長 16 cm。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "∠QPT=90°，得 PT=√(16²−8²)=8√3 cm。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "周界為 (24+8√3) cm。"
+          }
+        ]
       },
       "en": {
         "stem": "In a polar coordinate system with pole O, P, Q and T have polar coordinates (r,330°), (r,30°) and (r,210°) respectively, where r>0 and lengths are in cm. It is given that PQ=8 cm.\n(a) Find r. (2 marks)\n(b) Find the perimeter of triangle PQT in exact surd form. (3 marks)",
-        "page": 12
+        "page": 12,
+        "solution": "The smaller angle between OP and OQ is 60°. Since OP = OQ, triangle OPQ is equilateral. Its side PQ = 8 cm therefore gives r = 8 cm. The polar angles of Q and T differ by 180°, so QT is a diameter of length 16 cm and ∠QPT is a right angle. Thus PT = √(16² − 8²) = 8√3 cm. The perimeter is 8 + 16 + 8√3 = (24 + 8√3) cm.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) The smaller ∠POQ is 60°. Since OP=OQ, triangle POQ is equilateral."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "r=PQ=8."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) Q and T lie on opposite rays at equal radii. QT is a diameter of length 16 cm."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "∠QPT=90°, giving PT=√(16²−8²)=8√3 cm."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The perimeter is (24+8√3) cm."
+          }
+        ]
       }
     },
     {
@@ -210,11 +775,57 @@
       ],
       "zh": {
         "stem": "某隊六次試行所用時間依次為 8、9、11、12、13、19 分鐘。\n(a) 求原來的平均時間。（1 分）\n(b) 8 分鐘及 19 分鐘的兩次紀錄其後均被撤銷。求新平均時間減去原平均時間的差，並說明平均時間如何改變。（3 分）",
-        "page": 13
+        "page": 13,
+        "solution": "原總時間為 8＋9＋11＋12＋13＋19＝72 分鐘，平均為 72/6＝12 分鐘。撤銷兩次紀錄後，剩餘總時間為 72−8−19＝45 分鐘，新平均為 45/4 分鐘。新減舊為 45/4−12＝−3/4 分鐘，所以平均時間減少了 3/4 分鐘。",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) 總和 72 分鐘，原平均為 72/6=12 分鐘。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 新總和為 72−8−19=45 分鐘，餘下 4 次。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "新平均為 45/4=11.25 分鐘。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "新平均減原平均為 −0.75 分鐘，平均時間減少了 0.75 分鐘。"
+          }
+        ]
       },
       "en": {
         "stem": "A team records times of 8, 9, 11, 12, 13 and 19 minutes in six trials.\n(a) Find the original mean time. (1 mark)\n(b) The 8-minute and 19-minute records are both withdrawn. Find the new mean minus the original mean and describe the change. (3 marks)",
-        "page": 13
+        "page": 13,
+        "solution": "The six times add to 72 minutes, so the original mean is 72/6 = 12 minutes. Removing 8 and 19 leaves 45 minutes across four trials, giving a new mean of 45/4 minutes. The new mean minus the old is 45/4 − 12 = −3/4 minute, a decrease of 3/4 minute.",
+        "rubric": [
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) The total is 72 minutes, so the original mean is 72/6=12 minutes."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The remaining four trials have a total of 72−8−19=45 minutes."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The new mean is 45/4=11.25 minutes."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The signed change is −0.75 minute, so the mean decreases by 0.75 minute."
+          }
+        ]
       }
     },
     {
@@ -226,11 +837,57 @@
       ],
       "zh": {
         "stem": "f(x) 除以 x²−4x+3 時，商為 x³−2x+4，餘式為 −2x+k，其中 k 為常數。已知 x−3 是 f(x) 的因式。\n(a) 求 k。（2 分）\n(b) 求 f(x) 除以 x+1 所得的餘數。（2 分）",
-        "page": 14
+        "page": 14,
+        "solution": "按多項式除法恆等式，f(x)＝(x²−4x＋3)(x³−2x＋4)−2x＋k。x−3 是因式，所以 f(3)＝−6＋k＝0，得 k＝6。除以 x＋1 的餘數為 f(−1)＝(1＋4＋3)(−1＋2＋4)＋2＋6＝48。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) f(x)=(x²−4x+3)(x³−2x+4)−2x+k，並以 f(3)=0 代入。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "原除式在 x=3 時為零，−6+k=0，故 k=6。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 新餘數為 f(−1)，原除式的值為 8，商的值為 5，原餘式的值為 8。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "f(−1)=8×5+8=48。"
+          }
+        ]
       },
       "en": {
         "stem": "When f(x) is divided by x²−4x+3, the quotient is x³−2x+4 and the remainder is −2x+k, where k is a constant. It is given that x−3 is a factor of f(x).\n(a) Find k. (2 marks)\n(b) Find the remainder when f(x) is divided by x+1. (2 marks)",
-        "page": 14
+        "page": 14,
+        "solution": "The division identity is f(x) = (x² − 4x + 3)(x³ − 2x + 4) − 2x + k. Since x − 3 is a factor, f(3) = 0. The quadratic divisor also vanishes at 3, so k − 6 = 0 and k = 6. By the remainder theorem, division by x + 1 leaves f(−1) = 8 × 5 + 2 + 6 = 48.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) Write f(x)=(x²−4x+3)(x³−2x+4)−2x+k and use f(3)=0."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The original divisor vanishes at 3, so −6+k=0 and k=6."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The new remainder is f(−1). The values of the original divisor, quotient and remainder are 8, 5 and 8 respectively."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "f(−1)=8×5+8=48."
+          }
+        ]
       }
     },
     {
@@ -242,11 +899,57 @@
       ],
       "zh": {
         "stem": "O 是半徑為 10 cm 的圓的圓心，A 和 B 是圓周上的兩點。弦 AB 與 OA 在 A 所成的內角 ∠OAB=63°。\n(a) 求小弧 AB 所對的圓心角。（2 分）\n(b) 求由 OA、OB 和大弧 AB 圍成的扇形面積，以 π 表示。（2 分）",
-        "page": 15
+        "page": 15,
+        "solution": "OA＝OB，故 △OAB 的兩個底角均為 63°，小弧所對的 ∠AOB＝180°−2×63°＝54°。大弧所對的圓心角為 306°，所求扇形面積為 (306/360)×π×10²＝85π cm²。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) OA=OB，故 ∠OBA=∠OAB=63°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "小弧所對圓心角為 180°−2×63°=54°。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) 大扇形的圓心角是 360°−54°=306°，取全圓面積的 306/360。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "面積為 (306/360)×100π=85π cm²。"
+          }
+        ]
       },
       "en": {
         "stem": "O is the centre of a circle of radius 10 cm, and A and B lie on its circumference. The interior angle ∠OAB between OA and chord AB is 63°.\n(a) Find the angle at the centre subtended by the minor arc AB. (2 marks)\n(b) Find the area of the sector bounded by OA, OB and the major arc AB, in terms of π. (2 marks)",
-        "page": 15
+        "page": 15,
+        "solution": "OA and OB are radii, so the two base angles of triangle OAB both measure 63°. The angle at the centre subtended by the minor arc is 180° − 2 × 63° = 54°. The major sector therefore has area [(360 − 54)/360] × π × 10² = 85π cm².",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(a) OA=OB, so ∠OBA=∠OAB=63°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The central angle for the minor arc is 180°−2×63°=54°."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "(b) The major sector has angle 360°−54°=306° and occupies 306/360 of the circle."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Its area is (306/360)×100π=85π cm²."
+          }
+        ]
       }
     },
     {
@@ -259,11 +962,57 @@
       "zh": {
         "stem": "甲、乙兩人同時沿同一直路騎單車。甲由 O 出發，以均勻速率前進。乙從另一端出發，途中休息一次，最後抵達 O。圖中顯示二人與 O 的距離隨時間的變化。\n(a) 出發後多少分鐘，兩人相遇？\n(b) 求乙全程的平均速率，以 km/h 為單位。",
         "page": 16,
+        "solution": "甲在 3 小時內由 O 騎至 30 km 處，速率為 10 km/h。第一小時結束時甲才到 10 km 處，乙仍在前方的 15 km 處。第 1 至第 2 小時乙停在原地，甲到達 15 km 處的時間為 15/10＝1.5 小時，正處於乙休息的時段，故二人在出發後 90 分鐘相遇。乙兩段路程分別為 36−15＝21 km 及 15 km，連休息一共用了 3 小時，平均速率為 (21＋15)/3＝12 km/h。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由圖知甲在 3 小時內走了 30 km，與乙在距 O 15 km 處相遇。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) 相遇時間為 15 ÷ 10 = 1.5 小時，即出發後 90 分鐘。接受從圖正確讀出交點時刻。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "乙沿同一方向共走 36 km，全程連停留共 3 小時。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 36 ÷ 3 = 12 km/h。"
+          }
+        ],
         "figure": "figures/511c00be66a18943e19e2568459fcc86ea78d232a44e71cbfaaad9fb919e4ceb.png"
       },
       "en": {
         "stem": "Two cyclists start simultaneously on the same straight road. P starts from O and travels at a constant speed. Q starts at the other end, stops once and finally reaches O. The graph shows their distances from O against time.\n(a) How many minutes after the start do they meet?\n(b) Find Q's average speed for the whole journey, in km/h.",
         "page": 16,
+        "solution": "The graph shows P travelling 30 km in 3 hours at a constant speed of 10 km/h. Q stops at 15 km from O between hours 1 and 2. P reaches this point after 15/10 = 1.5 hours, so they meet 90 minutes after the start. Q travels 36 km towards O over 3 hours including the stop. The average speed is 36/3 = 12 km/h.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "P covers 30 km in 3 h and meets Q at 15 km from O."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(a) They meet after 1.5 h, or 90 min. A correct reading from the intersection is acceptable."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Q travels 36 km in one direction. The elapsed time including the stop is 3 h."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(b) 36 ÷ 3 = 12 km/h."
+          }
+        ],
         "figure": "figures/9478e3653136ba2c6bf2bf7ccf90c290e6b38cdcf94675cec611a541482b4a2c.png"
       }
     }

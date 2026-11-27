@@ -2,13 +2,13 @@
 <html lang="zh-Hant-HK">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#183e37">
   <meta name="description" content="試閱 DSE 數學卷一模擬題，按題目、小問及版本複製評語。">
   <title>DSE 數學試閱室</title>
   <link rel="icon" href="icon.png" type="image/png">
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script type="module" src="app.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#main">跳至內容</a>
@@ -23,8 +23,12 @@
   </header>
   <main id="main" tabindex="-1"><p class="loading">正在載入試卷…</p></main>
   <div id="notice" role="status" aria-live="polite"></div>
-  <dialog id="manual-copy">
-    <h2>複製評語</h2><p>請選取以下文字並複製。</p>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head"><h2 id="viewer-title"></h2><button class="button" data-action="close" autofocus>關閉</button></div>
+    <div id="viewer-body"></div>
+  </dialog>
+  <dialog id="manual-copy" aria-labelledby="manual-copy-title">
+    <h2 id="manual-copy-title">手動複製</h2><p>請複製以下內容，再貼到 WhatsApp 傳送。</p>
     <textarea aria-label="可複製的評語" readonly></textarea>
     <form method="dialog"><button class="button primary">完成</button></form>
   </dialog>

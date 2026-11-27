@@ -1,0 +1,239 @@
+{
+  "id": "b76fbd999ab2d8b014dcb820d27bf63caac5d82fc2d6e613579296d081820854",
+  "title": "A2 先導練習",
+  "displayTitle": "A(2) 先導練習",
+  "english": "Section A(2) practice",
+  "count": 2,
+  "marks": 14,
+  "numbers": [
+    1,
+    2
+  ],
+  "coverQuestion": 1,
+  "cover": "pages/en-1.jpg",
+  "pdfNames": {
+    "zh": "A2 先導練習 - 中文學生卷.pdf",
+    "en": "A2 先導練習 - 英文學生卷.pdf"
+  },
+  "pageCounts": {
+    "zh": 2,
+    "en": 2
+  },
+  "sourceFile": "Maths/runs/A2-pilot/試題/題目及評分.json",
+  "questions": [
+    {
+      "q": 1,
+      "marks": 7,
+      "parts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "zh": {
+        "stem": "十二名學生參加問答比賽。得 1、2、3、4、5 分的人數依次為 3、4、2、2、1。\n(a)  求這十二名學生得分的平均數。   (2 分)\n(b)  另有若干名學生各得 5 分。加入他們的紀錄後，平均數為 3.5 分。求加入的學生人數。   (2 分)\n(c)  現只考慮原來十二名學生。剔除其中兩人的紀錄後，平均數不變。阿欣認為極差可能會減少。你同意嗎？解釋你的答案。   (3 分)",
+        "page": 1,
+        "solution": "(a) 十二人的總分為 1*3+2*4+3*2+4*2+5*1=30，平均數為 30/12=2.5 分。\n(b) 設加入 n 人，則 30+5*n=3.5*(12+n)。整理得 1.5*n=12，所以 n=8。\n(c) 剔除兩人後，餘下十人的總分為 10*2.5=25，因此被剔除的兩人合得 5 分。每人最少得 1 分，所以得 5 分的學生必定留下。原有三人得 1 分，剔除兩人後也必定有人得 1 分。極差仍為 5−1=4 分。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "以頻數加權，總分為 3＋8＋6＋8＋5＝30。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "平均數為 5/2 分。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設加入 n 人，由 30＋5n＝3.5(12＋n) 求 n。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "加入 8 人。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "剔除的兩數之和為 2 × 2.5＝5，可能的組合為 1 與 4 或 2 與 3。",
+            "part": "c"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "每種情況下仍有 1 分及 5 分的紀錄，故極差保持 4 分。",
+            "part": "c"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "不同意。",
+            "part": "c"
+          }
+        ]
+      },
+      "en": {
+        "stem": "Twelve students take part in a quiz. The numbers of students scoring 1, 2, 3, 4 and 5 points are 3, 4, 2, 2 and 1 respectively.\n(a)  Find the mean score of the twelve students.   (2 marks)\n(b)  Some other students each score 5 points. When their scores are included, the mean is 3.5 points. Find the number of students added.   (2 marks)\n(c)  Consider only the original twelve students. Two of their scores are removed and the mean stays the same. Yan thinks the range may decrease. Do you agree? Explain your answer.   (3 marks)",
+        "page": 1,
+        "solution": "(a) The total score is 1*3+2*4+3*2+4*2+5*1=30. The mean is 30/12=5/2 points.\n(b) Let n be the number of students added. Each adds 5 points, so 30+5*n=3.5*(12+n). Expanding gives 30+5*n=42+3.5*n, hence 1.5*n=12 and n=8.\n(c) The remaining ten students must have a total of 10*(5/2)=25 points, so the two removed scores must sum to 30-25=5. The only possible pairs are 1 and 4, or 2 and 3. Both pairs leave the only score of 5 in place and remove at most one of the three scores of 1. The range stays at 5-1=4 in both cases.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Weighting by frequency gives a total of 30 points.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Mean = 5/2 points.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Let n be the number added. Solve 30 + 5n = 3.5(12 + n).",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Number added = 8.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The sum removed is 2 × 2.5 = 5. The pairs are 1 and 4 or 2 and 3.",
+            "part": "c"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "At least one 1 and the 5 remain in each case, so the range stays at 4.",
+            "part": "c"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Disagree.",
+            "part": "c"
+          }
+        ]
+      }
+    },
+    {
+      "q": 2,
+      "marks": 7,
+      "parts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "zh": {
+        "stem": "點 A 的坐標為 (−2, 1)。B 是異於 A 的定點。與 A 及 B 等距的動點 P 的軌跡為直線 y＝−2x＋12。\n(a)  求 AB 的斜率。   (2 分)\n(b)  求直線 AB 的方程。   (2 分)\n(c)  求以 AB 為直徑的圓的方程。   (3 分)",
+        "page": 2,
+        "solution": "(a) 垂直平分線的斜率為 −2，故 AB 的斜率為 1/2。\n(b) AB 通過 A(−2, 1)，所以 y-1=(x+2)/2，即 y=x/2+2。\n(c) 令 x/2+2=-2*x+12，解得 x=4，代入得 y=4，故圓心為 (4, 4)。半徑的平方為 (4-(-2))**2+(4-1)**2=45。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "軌跡為 AB 的垂直平分線，故兩斜率之積為 −1。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "斜率為 1/2。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "以 A 及所得斜率寫出點斜式。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "直線方程為 x−2y+4=0。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "聯立兩線得交點 (4, 4)，此點平分 AB，故為圓心。",
+            "part": "c"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由圓心至 A 的距離平方為 (4＋2)²＋(4−1)²＝45。",
+            "part": "c"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "圓方程為 (x−4)²+(y−4)²=45。",
+            "part": "c"
+          }
+        ]
+      },
+      "en": {
+        "stem": "The coordinates of A are (−2, 1). B is a fixed point distinct from A. The locus of a moving point P equidistant from A and B is the line y = −2x + 12.\n(a)  Find the slope of AB.   (2 marks)\n(b)  Find the equation of the line AB.   (2 marks)\n(c)  Find the equation of the circle with diameter AB.   (3 marks)",
+        "page": 2,
+        "solution": "(a) The locus has slope -2. Since AB is perpendicular to it, the slope m of AB satisfies (-2)*m=-1, giving m=1/2.\n(b) The line through A=(-2,1) with slope 1/2 satisfies y-1=(x+2)/2. Simplifying gives y=x/2+2.\n(c) At the midpoint of AB, the two line equations give x/2+2=-2*x+12. This yields x=4 and y=4, so the centre is (4,4). The squared radius is the squared distance from the centre to A, which is (4+2)**2+(4-1)**2=45. The circle therefore satisfies (x-4)**2+(y-4)**2=45.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The locus is the perpendicular bisector of AB, so the product of the slopes is −1.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Slope = 1/2.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Use A and the slope in the point-slope equation.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Line equation: x−2y+4=0.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The lines meet at (4, 4), the midpoint of AB and hence the centre.",
+            "part": "c"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The squared distance from the centre to A is (4 + 2)² + (4 − 1)² = 45.",
+            "part": "c"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Circle equation: (x−4)²+(y−4)²=45.",
+            "part": "c"
+          }
+        ]
+      }
+    }
+  ]
+}
