@@ -44,6 +44,41 @@
     ]
   },
   {
+    "id": "558da32b284e75a72c76fbc25708c68e692d6a7bb7da08e7583854348f1e5b29",
+    "title": "數學卷一 甲部完整模擬卷",
+    "displayTitle": "DSE 卷一甲部完整模擬卷",
+    "english": "Paper 1 · Complete Section A",
+    "count": 14,
+    "marks": 70,
+    "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "coverQuestion": 7,
+    "cover": "figures/8ffb5da07a9c830e5b7d683b69371a5fa43ef8bdc1128b1430f3641323fb4735.png",
+    "featured": [
+      {
+        "q": 7,
+        "topic": "圓的性質",
+        "description": "圖中，AC 是圓 ABCD 的直徑，弦 BD 與 AC 相交於 E。",
+        "en": "figures/8ffb5da07a9c830e5b7d683b69371a5fa43ef8bdc1128b1430f3641323fb4735.png",
+        "zh": "figures/8ffb5da07a9c830e5b7d683b69371a5fa43ef8bdc1128b1430f3641323fb4735.png"
+      }
+    ]
+  },
+  {
     "id": "c0637dc68269ad65dfb1803ee9297d64a3633cd0f80a4442d9b2b0742a80a7af",
     "title": "A1 圖表練習（修訂版）",
     "displayTitle": "A(1) 圖表與幾何練習",

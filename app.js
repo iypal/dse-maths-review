@@ -151,7 +151,7 @@ function marking(item, lang) {
     <div class="marking-body" lang="${lang === "en" ? "en" : "zh-Hant-HK"}">
       <h3>${lang === "en" ? "Reference solution" : "參考解答"}</h3><p class="solution">${esc(item.solution)}</p>
       <h3>${lang === "en" ? "Marking scheme" : "評分步驟"}</h3>
-      <ol>${item.rubric.map(s=>`<li><b>${s.marks}${esc(s.kind)}</b><span>${s.part ? esc(partLabel(s.part))+" " : ""}${esc(s.text)}</span></li>`).join("")}</ol>
+      <ol>${item.rubric.map(s=>`<li><b>${s.marks}${esc(s.kind)}</b><span>${s.part && s.part !== "whole" ? esc(partLabel(s.part))+" " : ""}${esc(s.text)}</span></li>`).join("")}</ol>
       <p class="grading-key">${lang === "en" ? "M · Method　 A · Accuracy" : "M · 方法分　 A · 答案分"}</p>
     </div></details>`;
 }
@@ -530,7 +530,7 @@ window.addEventListener("storage",event=>{
 });
 document.querySelector(".skip").addEventListener("click",e=>{e.preventDefault(); main.focus();});
 try {
-  catalog=await loadJSON("data/catalog.json",5);
+  catalog=await loadJSON("data/catalog.json",6);
   await render();
 } catch {
   main.innerHTML='<div class="wrap empty"><h1>試卷暫時未能載入</h1><p>請重新整理頁面再試。</p></div>';

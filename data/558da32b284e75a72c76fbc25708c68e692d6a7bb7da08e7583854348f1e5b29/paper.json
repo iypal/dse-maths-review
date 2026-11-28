@@ -1,0 +1,1237 @@
+{
+  "id": "558da32b284e75a72c76fbc25708c68e692d6a7bb7da08e7583854348f1e5b29",
+  "title": "數學卷一 甲部完整模擬卷",
+  "displayTitle": "DSE 卷一甲部完整模擬卷",
+  "english": "Paper 1 · Complete Section A",
+  "count": 14,
+  "marks": 70,
+  "numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "coverQuestion": 7,
+  "cover": "figures/8ffb5da07a9c830e5b7d683b69371a5fa43ef8bdc1128b1430f3641323fb4735.png",
+  "pdfNames": {
+    "zh": "數學卷一 甲部完整模擬卷 - 中文學生卷.pdf",
+    "en": "數學卷一 甲部完整模擬卷 - 英文學生卷.pdf"
+  },
+  "pageCounts": {
+    "zh": 14,
+    "en": 14
+  },
+  "sourceFile": "Maths/runs/Part-A-1203/題目及評分.json",
+  "questions": [
+    {
+      "q": 1,
+      "marks": 3,
+      "parts": [],
+      "zh": {
+        "stem": "卷一　甲部（一）　35 分\n設 a 及 b 均為非零實數。\n  化簡 (3a⁻¹b²)² ÷ (6a⁻⁴b)，並以正指數表示答案。   (3 分)",
+        "page": 1,
+        "solution": "先平方括號內的每個因子，得 9a⁻²b⁴。再除以 6a⁻⁴b，係數為 9/6，a 的指數為 −2−(−4)＝2，b 的指數為 4−1＝3，所得為 3a²b³/2。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "分子化為 9a⁻²b⁴。",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "相除後，a 的指數為 −2−(−4)，b 的指數為 4−1。",
+            "part": "whole"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "所得為 3a² × b³/2。",
+            "part": "whole"
+          }
+        ]
+      },
+      "en": {
+        "stem": "Paper 1 · Section A(1) · 35 marks\nLet a and b be non-zero real numbers.\n  Simplify (3a⁻¹b²)² ÷ (6a⁻⁴b) and express your answer with positive indices.   (3 marks)",
+        "page": 1,
+        "solution": "The square of 3*a**(-1)*b**2 is 9*a**(-2)*b**4. On dividing by 6*a**(-4)*b, the coefficient becomes 3/2, the exponent of a becomes -2-(-4) = 2, and the exponent of b becomes 4-1 = 3.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Expand the numerator to give 9a⁻²b⁴.",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "On division, the indices of a and b become −2 − (−4) and 4 − 1.",
+            "part": "whole"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The result is 3a² × b³/2.",
+            "part": "whole"
+          }
+        ]
+      }
+    },
+    {
+      "q": 2,
+      "marks": 3,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "把下列各式因式分解。\n(a)  x² − x − 20。   (2 分)\n(b)  x³ − x² − 20x。   (1 分)",
+        "page": 2,
+        "solution": "(a) −5 與 4 的積為 −20，和為 −1，所以 x²−x−20＝(x−5)(x＋4)。\n(b) 先提出公因式 x，得 x(x²−x−20)，再代入 (a) 的因式分解，得 x(x−5)(x＋4)。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "取積為 −20、和為 −1 的兩整數。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(x−5) × (x+4)。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "x × (x−5) × (x+4)。",
+            "part": "b"
+          }
+        ]
+      },
+      "en": {
+        "stem": "Factorize each of the following expressions.\n(a)  x² − x − 20.   (2 marks)\n(b)  x³ − x² − 20x.   (1 mark)",
+        "page": 2,
+        "solution": "(a) Two numbers with sum -1 and product -20 are -5 and 4, so x**2-x-20 = (x-5)*(x+4).\n(b) Extract the common factor x to get x*(x**2-x-20), then use the factors from (a).",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Choose two integers with product −20 and sum −1.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "(x−5) × (x+4).",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "x × (x−5) × (x+4).",
+            "part": "b"
+          }
+        ]
+      }
+    },
+    {
+      "q": 3,
+      "marks": 3,
+      "parts": [],
+      "zh": {
+        "stem": "已知 (3h＋1)/(h−2)＝k，其中 h ≠ 2 及 k ≠ 3。\n  以 h 作公式的主項。   (3 分)",
+        "page": 3,
+        "solution": "由 h≠2，可將兩邊同乘 h−2，得 3h＋1＝kh−2k。移項後 (k−3)h＝2k＋1，由 k≠3 可除以 k−3，故 h＝(2k＋1)/(k−3)。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "清分母得 3h＋1＝kh−2k。",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "收集 h 項得 (k−3)h＝2k＋1。",
+            "part": "whole"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "h＝(2k+1)/(k−3)。",
+            "part": "whole"
+          }
+        ]
+      },
+      "en": {
+        "stem": "It is given that (3h + 1)/(h − 2) = k, where h ≠ 2 and k ≠ 3.\n  Make h the subject of the formula.   (3 marks)",
+        "page": 3,
+        "solution": "Because h differs from 2, multiply by h-2 to obtain k*(h-2) = 3*h+1. Collect the h terms to get (k-3)*h = 2*k+1. Division by k-3 is valid under the given condition, giving h = (2*k+1)/(k-3).",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Clear the denominator to obtain 3h + 1 = kh − 2k.",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Collect the h terms to obtain (k − 3)h = 2k + 1.",
+            "part": "whole"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "h = (2k+1)/(k−3).",
+            "part": "whole"
+          }
+        ]
+      }
+    },
+    {
+      "q": 4,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "考慮不等式 (3x＋1)/2 ≤ x＋4 及 4−2x < 15。\n(a)  求同時滿足這兩條不等式的 x 的取值範圍。   (2 分)\n(b)  有多少個負整數同時滿足這兩條不等式？   (2 分)",
+        "page": 4,
+        "solution": "(a) 第一條不等式化為 3x＋1≤2x＋8，故 x≤7。第二條化為 −2x<11，除以負數 −2 須反轉不等號，得 x>−11/2。兩者的交集為 −11/2<x≤7。\n(b) 交集中的負整數為 −5、−4、−3、−2、−1，共 5 個。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "分別解得 x ≤ 7 及 x > −11/2。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "解集為 (−11/2,7]。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "符合的負整數為 −5、−4、−3、−2、−1。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "共有 5 個。",
+            "part": "b"
+          }
+        ]
+      },
+      "en": {
+        "stem": "Consider the inequalities (3x + 1)/2 ≤ x + 4 and 4 − 2x < 15.\n(a)  Find the range of values of x satisfying both inequalities.   (2 marks)\n(b)  How many negative integers satisfy both inequalities?   (2 marks)",
+        "page": 4,
+        "solution": "(a) Multiplication of the first inequality by 2 gives 3*x+1 <= 2*x+8, or x <= 7. The second gives -2*x < 11, so division by -2 reverses the inequality to x > -11/2. Both hold when -11/2 < x <= 7.\n(b) The admissible negative integers are -5, -4, -3, -2 and -1. There are five.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Separately, x ≤ 7 and x > −11/2.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The solution set is (−11/2,7].",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The qualifying negative integers are −5, −4, −3, −2 and −1.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "There are 5.",
+            "part": "b"
+          }
+        ]
+      }
+    },
+    {
+      "q": 5,
+      "marks": 4,
+      "parts": [],
+      "zh": {
+        "stem": "設 a、b 及 c 均為正數。已知 a/b＝7/4 及 (b＋c)/c＝5/3。\n  求 (3a−c)/(a＋b) 的值。   (4 分)",
+        "page": 5,
+        "solution": "由 (b＋c)/c＝5/3 得 3b＝2c。配合 a/b＝7/4，可取 a＝7t、b＝4t、c＝6t，其中 t>0。代入得 (21t−6t)/(7t＋4t)＝15/11。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由第二個條件得 b/c＝2/3。",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "統一 b 的份數，得 a、b、c 的連比為 7 比 4 比 6。",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "將相應份數代入，得 (3 × 7−6)/(7＋4)。",
+            "part": "whole"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "所求值為 15/11。",
+            "part": "whole"
+          }
+        ]
+      },
+      "en": {
+        "stem": "Let a, b and c be positive numbers. It is given that a/b = 7/4 and (b + c)/c = 5/3.\n  Find the value of (3a − c)/(a + b).   (4 marks)",
+        "page": 5,
+        "solution": "The first ratio gives a = 7*t and b = 4*t for positive t. The second gives 3*b+3*c = 5*c, so c = 3*b/2 = 6*t. Substitution in (3*a-c)/(a+b) gives (21*t-6*t)/(7*t+4*t) = 15/11.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The second condition gives b/c = 2/3.",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Use a common scale for b to obtain a, b and c in the ratio 7 to 4 to 6.",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Substitute the shares to obtain (3 × 7 − 6)/(7 + 4).",
+            "part": "whole"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The required value is 15/11.",
+            "part": "whole"
+          }
+        ]
+      }
+    },
+    {
+      "q": 6,
+      "marks": 4,
+      "parts": [],
+      "zh": {
+        "stem": "一個相機袋的標價較成本高 60%。商店以標價的八折售出相機袋，獲利 $84。\n  求該相機袋的標價。   (4 分)",
+        "page": 6,
+        "solution": "設成本為 C 元，則標價為 1.6C 元，售價為 0.8×1.6C＝1.28C 元。由 1.28C−C＝84 得 C＝300，因此標價為 1.6×300＝480 元。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設成本為 C 元，標價為 1.6C 元。",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "售價為 0.8 × 1.6C＝1.28C 元。",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由 0.28C＝84 得成本為 $300。",
+            "part": "whole"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "標價為 $480。",
+            "part": "whole"
+          }
+        ]
+      },
+      "en": {
+        "stem": "The marked price of a camera bag is 60% above its cost. The shop sells the bag at a discount of 20% on the marked price and makes a profit of $84.\n  Find the marked price of the camera bag.   (4 marks)",
+        "page": 6,
+        "solution": "Let the cost be c dollars. Adding 60% gives the marked price 1.6*c. Applying the 20% discount gives a selling price of 0.8*1.6*c = 1.28*c, so the profit is 0.28*c dollars. Since 0.28*c = 84, the cost is 300 dollars and the marked price is 1.6*300 = 480 dollars.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Let the cost be C dollars. The marked price is 1.6C dollars.",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The selling price is 0.8 × 1.6C = 1.28C dollars.",
+            "part": "whole"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The profit equation 0.28C = 84 gives a cost of $300.",
+            "part": "whole"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The marked price is $480.",
+            "part": "whole"
+          }
+        ]
+      }
+    },
+    {
+      "q": 7,
+      "marks": 4,
+      "parts": [],
+      "zh": {
+        "stem": "圖中，AC 是圓 ABCD 的直徑，弦 BD 與 AC 相交於 E。連接 AD。已知 ∠BAC = 37° 及 ∠BEC = 82°。求 ∠DAC。",
+        "page": 7,
+        "solution": "AC 是直徑，所以半圓內的圓周角 ∠ABC＝90°。△ABC 中，∠BCA＝180°−90°−37°＝53°。由 A、E、C 共線，∠BCE＝53°，故 △BCE 中的 ∠EBC＝180°−53°−82°＝45°。E 在弦 BD 上，故 ∠DBC＝45°。連接 AD 後，∠DAC 與 ∠DBC 同為弦 DC 在同一弓形內所對的圓周角，故 ∠DAC＝45°。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由 AC 為直徑，得 ∠ABC＝90°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠BCE＝90°−37°＝53°。"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "在 △BCE 中，∠CBE＝180°−82°−53°＝45°。"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠DAC 和 ∠DBC 同為弦 DC 所對的圓周角，故 ∠DAC＝45°。"
+          }
+        ],
+        "figure": "figures/8ffb5da07a9c830e5b7d683b69371a5fa43ef8bdc1128b1430f3641323fb4735.png"
+      },
+      "en": {
+        "stem": "In the figure, AC is a diameter of circle ABCD. Chord BD meets AC at E. Join A to D. It is given that ∠BAC = 37° and ∠BEC = 82°. Find ∠DAC.",
+        "page": 7,
+        "solution": "Join A to D. Angle ABC is 90 degrees because it subtends diameter AC. In triangle ABC, angle BCA = 180-90-37 = 53 degrees. Since E lies on AC, angle BCE = 53 degrees. In triangle BEC, angle EBC = 180-82-53 = 45 degrees. Ray BE is ray BD, so angle DBC = 45 degrees. Angles DBC and DAC stand on chord DC in the same segment, giving angle DAC = 45 degrees.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AC is a diameter, so ∠ABC = 90°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠BCE = 90° − 37° = 53°."
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "In triangle BCE, ∠CBE = 180° − 82° − 53° = 45°."
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Angles DAC and DBC subtend chord DC in the same segment, so ∠DAC = 45°."
+          }
+        ],
+        "figure": "figures/8ffb5da07a9c830e5b7d683b69371a5fa43ef8bdc1128b1430f3641323fb4735.png"
+      }
+    },
+    {
+      "q": 8,
+      "marks": 5,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "在等腰三角形 ABC 中，AB＝AC。D 是底邊 BC 的中點，連接 AD。\n(a)  證明 △ABD ≅ △ACD。   (3 分)\n(b)  若 ∠BAC 比 ∠ABC 大 18°，求 ∠BAD。   (2 分)",
+        "page": 8,
+        "solution": "(a) AB＝AC（已知），BD＝CD（D 是 BC 的中點），且 AD＝AD（公共邊）。三組對應邊分別相等，故 △ABD≅△ACD（邊邊邊，SSS）。\n(b) 設 ∠ABC＝t，則因 AB＝AC，∠ACB＝t。又 ∠BAC＝t＋18°，由三角形內角和得 3t＋18°＝180°，即 t＝54°，故 ∠BAC＝72°。由 (a) 全等三角形的對應角相等，∠BAD＝∠CAD＝72°/2＝36°。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AB＝AC，且由 D 為中點得 BD＝CD。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AD 為公共邊。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "因此 △ABD ≅ △ACD（三邊對應相等，SSS）。亦接受以底角相等使用 SAS。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設底角為 t，則 3t＋18°＝180°，故 ∠BAC＝72°。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "由兩個相等的對應角，∠BAD＝36°。",
+            "part": "b"
+          }
+        ]
+      },
+      "en": {
+        "stem": "In isosceles triangle ABC, AB = AC. Let D be the midpoint of the base BC. Join A to D.\n(a)  Prove that △ABD ≅ △ACD.   (3 marks)\n(b)  If ∠BAC is 18° greater than ∠ABC, find ∠BAD.   (2 marks)",
+        "page": 8,
+        "solution": "(a) AB = AC by hypothesis. Since D is the midpoint of BC, BD = CD. The triangles share AD, so AD = AD. Their three corresponding sides are equal, proving triangle ABD is congruent to triangle ACD by SSS.\n(b) Let each base angle be x degrees, since AB = AC. Then angle BAC is x+18 degrees. The triangle angle sum gives 2*x+(x+18) = 180, so x = 54 and angle BAC is 72 degrees. By (a), corresponding angles BAD and CAD are equal, so angle BAD is 72/2 = 36 degrees.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AB = AC and BD = CD since D is the midpoint.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AD is a common side.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Thus △ABD ≅ △ACD by SSS. SAS using equal base angles is also valid.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "If each base angle is t, then 3t + 18° = 180°, so ∠BAC = 72°.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The corresponding angles are equal, so ∠BAD = 36°.",
+            "part": "b"
+          }
+        ]
+      }
+    },
+    {
+      "q": 9,
+      "marks": 5,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "莖葉圖顯示 12 名學生的測驗得分，每行的葉由小至大排列。莖代表十位，葉代表個位。平均數為 25 分，極差為 26 分。\n莖   ｜   葉\n1   ｜   a   6   8\n2   ｜   1   3   3   5   7\n3   ｜   1   2   4   b\n(a)  求 a 的值及這組分數的中位數。   (3 分)\n(b)  從這些學生中隨機選出一人。求該學生的得分高於平均數的概率。   (2 分)",
+        "page": 9,
+        "solution": "(a) 最低分為 10＋a，最高分為 30＋b。由極差得 (30＋b)−(10＋a)＝26，即 b−a＝6。12 個分數的總和為 290＋a＋b＝12×25＝300，故 a＋b＝10。聯立得 a＝2、b＝8。第 6 和第 7 個分數分別為 23 和 25，故中位數為 24。\n(b) 高於 25 分的分數為 27、31、32、34 和 38，共 5 人。每人獲選的機會相同，故所求概率為 5/12。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "總分為 300，故 a＋b＝10；極差給出 (30＋b)−(10＋a)＝26，故 b−a＝6。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "解得 a＝2。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "取中間兩數的平均，中位數為 24 分。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "高於 25 分的有 27、31、32、34、38 分，共五人。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "概率為 5/12。",
+            "part": "b"
+          }
+        ],
+        "table": {
+          "headers": [
+            "莖",
+            "葉"
+          ],
+          "rows": [
+            [
+              1,
+              [
+                "a",
+                6,
+                8
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3,
+                3,
+                5,
+                7
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                2,
+                4,
+                "b"
+              ]
+            ]
+          ]
+        }
+      },
+      "en": {
+        "stem": "The stem-and-leaf diagram shows the test scores of 12 students, with the leaves in each row in ascending order. Stems represent tens and leaves represent units. The mean is 25 points and the range is 26 points.\nStem   ｜   Leaves\n1   ｜   a   6   8\n2   ｜   1   3   3   5   7\n3   ｜   1   2   4   b\n(a)  Find a and the median score.   (3 marks)\n(b)  One of the students is chosen at random. Find the probability that this student's score exceeds the mean.   (2 marks)",
+        "page": 9,
+        "solution": "(a) The twelve scores are 10+a, 16, 18, 21, 23, 23, 25, 27, 31, 32, 34 and 30+b. Their total is 12*25 = 300, so 290+a+b = 300 and a+b = 10. The sorted endpoints give (30+b)-(10+a) = 26, so b-a = 6. Solving gives a = 2 and b = 8. The sixth and seventh scores are 23 and 25, hence the median is (23+25)/2 = 24.\n(b) Scores strictly above the mean of 25 are 27, 31, 32, 34 and 38. Five out of twelve students are eligible, so the probability is 5/12.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The total is 300, so a + b = 10. The range gives (30 + b) − (10 + a) = 26, so b − a = 6.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Solving gives a = 2.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Averaging the two middle scores gives a median of 24 points.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Five scores exceed 25, namely 27, 31, 32, 34 and 38.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The probability is 5/12.",
+            "part": "b"
+          }
+        ],
+        "table": {
+          "headers": [
+            "Stem",
+            "Leaves"
+          ],
+          "rows": [
+            [
+              1,
+              [
+                "a",
+                6,
+                8
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3,
+                3,
+                5,
+                7
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                2,
+                4,
+                "b"
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "q": 10,
+      "marks": 6,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "卷一　甲部（二）　35 分\n函數 g(x) 是兩項之和，其中一項是常數，另一項隨 x 正變。已知 g(2)＝−2 及 g(6)＝10。\n(a)  以 x 表示 g(x)。   (3 分)\n(b)  設 k 為實數。若方程 xg(x)＋k＝0 沒有實根，求 k 的取值範圍。   (3 分)",
+        "page": 10,
+        "solution": "(a) 設 g(x)＝mx＋c。由已知值可列 2m＋c＝−2 及 6m＋c＝10。兩式相減得 4m＝12，即 m＝3，代回得 c＝−8，所以 g(x)＝3x−8。\n(b) 代入 g(x) 得 3x²−8x＋k＝0。這是一元二次方程，無實根的充要條件是判別式 (−8)²−4×3×k<0，故 k>16/3。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設 g(x)＝mx＋c。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由 2m＋c＝−2 及 6m＋c＝10，解得 m＝3、c＝−8。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "所以 g(x)＝3x−8。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "代入得 3x²−8x＋k＝0。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "判別式必須嚴格小於零，故 64−12k＜0。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "故 k 的取值區間為 (16/3,∞)。",
+            "part": "b"
+          }
+        ]
+      },
+      "en": {
+        "stem": "Paper 1 · Section A(2) · 35 marks\nThe function g(x) is the sum of a constant and a term that varies directly as x. It is given that g(2) = −2 and g(6) = 10.\n(a)  Express g(x) in terms of x.   (3 marks)\n(b)  Let k be a real number. If the equation xg(x) + k = 0 has no real roots, find the range of values of k.   (3 marks)",
+        "page": 10,
+        "solution": "(a) Write g(x) = p*x+c. The data give 2*p+c = -2 and 6*p+c = 10. Subtracting gives 4*p = 12, so p = 3. The first equation then gives c = -8, hence g(x) = 3*x-8.\n(b) Substitution gives 3*x**2-8*x+k = 0. Its discriminant is (-8)**2-4*3*k = 64-12*k. No real root is equivalent to 64-12*k < 0, or k > 16/3.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Write g(x) = mx + c.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Solve 2m + c = −2 and 6m + c = 10 to give m = 3 and c = −8.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Thus g(x) = 3x−8.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Substitution gives 3x² − 8x + k = 0.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The discriminant must be strictly negative, giving 64 − 12k < 0.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The interval for k is (16/3,∞).",
+            "part": "b"
+          }
+        ]
+      }
+    },
+    {
+      "q": 11,
+      "marks": 6,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "三次多項式 f(x) 可被 x²−2x−7 整除。f(x) 除以 x−1 和 x＋1 的餘式分別是 −40 和 −4。\n(a)  求 f(x) 除以 x²−2x−7 的商。   (3 分)\n(b)  求方程 f(x)＝0 的所有有理根，並解釋為何沒有其他有理根。   (3 分)",
+        "page": 11,
+        "solution": "(a) 三次多項式被二次多項式整除，設 f(x)＝(x²−2x−7)(mx＋n)。由餘式定理，f(1)＝−40、f(−1)＝−4，所以 −8(m＋n)＝−40 及 −4(−m＋n)＝−4。解得 m＝2、n＝3，故商為 2x＋3。\n(b) 由零乘積性質，2x＋3＝0 給出有理根 x＝−3/2。另一因式 x²−2x−7＝0 等價於 (x−1)²＝8，兩根為 1±2√2。由於 √2 是無理數，兩根均為無理數，因此有理根只有 −3/2。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設商為 ux＋v。由餘式定理，f(1)＝−40，f(−1)＝−4。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由 −8(u＋v)＝−40 及 −4(−u＋v)＝−4，得 u＝2、v＝3。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "商為 2x+3。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由 f(x)＝(2x＋3)(x²−2x−7)，可分別令兩因式為零。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "二次因式的判別式為 32，並非完全平方數，兩根 1±2√2 均為無理數。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "唯一的有理根為 −3/2。",
+            "part": "b"
+          }
+        ]
+      },
+      "en": {
+        "stem": "The cubic polynomial f(x) is divisible by x² − 2x − 7. The remainders when f(x) is divided by x − 1 and x + 1 are −40 and −4 respectively.\n(a)  Find the quotient when f(x) is divided by x² − 2x − 7.   (3 marks)\n(b)  Find all the rational roots of f(x) = 0 and explain why there are no others.   (3 marks)",
+        "page": 11,
+        "solution": "(a) The quotient must be linear because f is cubic and divisible by the given quadratic. Write f(x) = (x**2-2*x-7)*(p*x+t). By the remainder theorem, f(1) = -8*(p+t) = -40 and f(-1) = -4*(-p+t) = -4. Thus p+t = 5 and -p+t = 1, which give p = 2 and t = 3. The quotient is 2*x+3.\n(b) By (a), f(x) vanishes precisely when 2*x+3 = 0 or x**2-2*x-7 = 0. The first gives x = -3/2. Completing the square in the second gives (x-1)**2 = 8, so its roots are 1+2*sqrt(2) and 1-2*sqrt(2). Both are irrational because sqrt(2) is irrational. Hence -3/2 is the only rational root.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Let the quotient be ux + v. The remainder theorem gives f(1) = −40 and f(−1) = −4.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Solving −8(u + v) = −40 and −4(−u + v) = −4 gives u = 2 and v = 3.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The quotient is 2x+3.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Set the two factors of f(x) = (2x + 3)(x² − 2x − 7) equal to zero in turn.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The quadratic has discriminant 32, which is not a perfect square. Its roots 1 ± 2√2 are irrational.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The only rational root is −3/2.",
+            "part": "b"
+          }
+        ]
+      }
+    },
+    {
+      "q": 12,
+      "marks": 7,
+      "parts": [
+        "a",
+        "b.i",
+        "b.ii"
+      ],
+      "zh": {
+        "stem": "九名跑手訓練前的完成時間（秒）由小至大為 8，12，18，20，22，26，a，34，40。四分位數間距是極差的一半。求四分位數時，先撇除中位數，再取各半的中位數。\n(a)  求 a 的值。   (3 分)\n(b)(i)  訓練後，這組跑手完成時間的五數概括（秒）為 6，17，21，28，42。上四分位數下降了多少秒？   (2 分)\n(b)(ii)  教練認為訓練後極差及四分位數間距都變小。你同意嗎？解釋你的答案。   (2 分)",
+        "page": 12,
+        "solution": "(a) 訓練前的極差為 40−8＝32，故四分位數間距為 16。撇除中位數 22 後，下四分位數為 (12＋18)/2＝15，上四分位數為 (a＋34)/2。由 (a＋34)/2−15＝16 得 a＝28。\n(b)(i) 訓練前的上四分位數為 15＋16＝31 秒，訓練後為 28 秒，因此減少了 31−28＝3 秒。\n(b)(ii) 不同意。訓練後的極差為 42−6＝36 秒，大於訓練前的 32 秒。四分位數間距則由 16 秒降至 28−17＝11 秒。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "下四分位數為 (12＋18)/2＝15，上四分位數為 (a＋34)/2。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由題意，(a＋34)/2−15＝(40−8)/2＝16。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "解得 a＝28。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "上四分位數由 31 秒下降至 28 秒。",
+            "part": "b.i"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "減少了 3 秒。",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "極差由 32 秒增至 36 秒，已是反例。四分位數間距則由 16 秒減至 11 秒。",
+            "part": "b.ii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "不同意。",
+            "part": "b.ii"
+          }
+        ]
+      },
+      "en": {
+        "stem": "The times taken by nine runners before training, in seconds and in ascending order, are as follows.\n8, 12, 18, 20, 22, 26, a, 34, 40\nThe interquartile range is half the range. To find the quartiles, exclude the overall median and take the median of each half.\n(a)  Find a.   (3 marks)\n(b)(i)  After training, the five-number summary of the same runners' times, in seconds and in ascending order, is 6, 17, 21, 28, 42. By how many seconds did the upper quartile decrease?   (2 marks)\n(b)(ii)  The coach claims that the range and the interquartile range both show that the times are less dispersed after training. Do you agree? Explain your answer.   (2 marks)",
+        "page": 12,
+        "solution": "(a) The range is 40-8 = 32, so the interquartile range is 16. Excluding the median 22, the lower half is 8, 12, 18, 20 and its median is 15. The upper half is 26, a, 34, 40, so its median is (a+34)/2. It must equal 15+16 = 31, giving a = 28.\n(b)(i) The original upper quartile was 31 seconds, and the new upper quartile is 28 seconds. Its decrease is 31-28 = 3 seconds.\n(b)(ii) No. The range grows from 32 to 42-6 = 36 seconds, while the interquartile range shrinks from 16 to 28-17 = 11 seconds. Only the interquartile range indicates less dispersion.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The lower quartile is (12 + 18)/2 = 15 and the upper quartile is (a + 34)/2.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The condition gives (a + 34)/2 − 15 = (40 − 8)/2 = 16.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Solving gives a = 28.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The upper quartile fell from 31 s to 28 s.",
+            "part": "b.i"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "It decreased by 3 s.",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The range rose from 32 s to 36 s, a counterexample. The interquartile range fell from 16 s to 11 s.",
+            "part": "b.ii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Disagree.",
+            "part": "b.ii"
+          }
+        ]
+      }
+    },
+    {
+      "q": 13,
+      "marks": 7,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "一個正四角錐的底面邊長為 24 cm，垂直高度為 18 cm。一平行於底面的平面切去頂部一個垂直高度為 6 cm 的小角錐，餘下的截頭角錐記為 X。\n(a)  求 X 的體積。   (3 分)\n(b)  另一截頭角錐 Y 與 X 相似，兩者的體積之和為 4732 cm³。有人認為 Y 的總表面面積大於 X 的總表面面積的 60%。你同意嗎？解釋你的答案。   (4 分)",
+        "page": 13,
+        "solution": "(a) 因切面平行於底面，小角錐與原角錐相似。對應長度比為 6/18＝1/3，故小角錐底面邊長為 8 cm。原角錐體積為 24²×18/3＝3456 cm³，小角錐體積為 8²×6/3＝128 cm³，故 X 的體積為 3456−128＝3328 cm³。\n(b) Y 的體積為 4732−3328＝1404 cm³。Y 與 X 的體積比為 1404/3328＝27/64，故對應長度比為 3/4。相似立體的總表面面積之比為相似比的平方，即 (3/4)²＝9/16＝56.25%。由於 56.25% 小於 60%，我不同意。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "原角錐的體積為 24² × 18/3＝3456 cm³。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "頂部小角錐的線性比為 1/3，體積為 3456/27＝128 cm³。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "相減得 X 的體積為 3328 cm³。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Y 的體積為 4732−3328＝1404 cm³，故體積比 Y/X＝27/64。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "取立方根得對應長度比 3/4。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "總表面面積比為 (3/4)²＝9/16，即 56.25%，小於 60%。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "不同意。",
+            "part": "b"
+          }
+        ]
+      },
+      "en": {
+        "stem": "A right square pyramid has base side 24 cm and perpendicular height 18 cm. A plane parallel to its base cuts off a smaller pyramid of perpendicular height 6 cm at the top. Denote the remaining frustum by X.\n(a)  Find the volume of X.   (3 marks)\n(b)  Another frustum Y is similar to X. Their volumes sum to 4732 cm³. It is claimed that the total surface area of Y exceeds 60% of that of X. Do you agree? Explain your answer.   (4 marks)",
+        "page": 13,
+        "solution": "(a) The original pyramid has volume 24**2*18/3 = 3456 cubic centimetres. The parallel cut makes the two pyramids similar. The smaller has height ratio 6/18 = 1/3, hence base side 24/3 = 8 cm and volume 8**2*6/3 = 128 cubic centimetres. Subtracting gives the volume of X as 3456-128 = 3328 cubic centimetres.\n(b) The volume of Y is 4732-3328 = 1404 cubic centimetres. The volume ratio Y to X is 1404/3328 = 27/64. For similar frustums, the corresponding length ratio is therefore 3/4 and the total surface area ratio is (3/4)**2 = 9/16 = 56.25%. This is below 60%, so the answer is no.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The original volume is 24² × 18/3 = 3456 cm³.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The small pyramid has linear scale 1/3 and hence volume 3456/27 = 128 cm³.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Subtracting gives the volume of X as 3328 cm³.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The volume of Y is 4732 − 3328 = 1404 cm³, so the volume ratio Y/X is 27/64.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Taking the cube root gives a length ratio of 3/4.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The total surface area ratio is (3/4)² = 9/16, or 56.25%, below 60%.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Disagree.",
+            "part": "b"
+          }
+        ]
+      }
+    },
+    {
+      "q": 14,
+      "marks": 9,
+      "parts": [
+        "a",
+        "b.i",
+        "b.ii",
+        "b.iii"
+      ],
+      "zh": {
+        "stem": "圓 C 通過 A(−2, 1) 和 B(10, 1)，圓心 G 位於直線 y＝7 上。\n(a)  求圓 C 的方程。   (3 分)\n(b)(i)  設 L 為直線 BG，m 為另一條與 L 平行的直線。與 L 和 m 的垂直距離相等的動點軌跡記為 Γ。證明 Γ 與 L 平行。   (2 分)\n(b)(ii)  已知 Γ 通過 A。求 Γ 的方程。   (2 分)\n(b)(iii)  小晴認為，除 A 外，Γ 與圓 C 還有另一個交點。你同意嗎？解釋你的答案。   (2 分)",
+        "page": 14,
+        "solution": "(a) 弦 AB 為水平線段，中點為 (4,1)，故其中垂線為 x＝4。圓心亦在 y＝7 上，故 G 為 (4,7)。半徑平方 GA²＝(4＋2)²＋(7−1)²＝72，故圓方程為 (x−4)²＋(y−7)²＝72。\n(b)(i) 由 B、G 的座標得 L 的斜率為 −1，方程為 x＋y＝11。設另一條平行線 m 為 x＋y＝c，其中 c≠11。對任意點 (x,y)，它到 L 及 m 的垂直距離相等，等價於 |x＋y−11|/√2＝|x＋y−c|/√2。兩邊平方並因式分解得 (c−11)(2x＋2y−11−c)＝0，因此軌跡 Γ 正是直線 x＋y＝(11＋c)/2。它的斜率與 L 同為 −1，截距與 L 相異，故 Γ∥L。\n(b)(ii) Γ 的斜率為 −1 且通過 A(−2,1)，故 y−1＝−(x＋2)，即 y＝−x−1。\n(b)(iii) 不同意。半徑 GA 的斜率為 (7−1)/(4＋2)＝1，與 Γ 的斜率 −1 的乘積為 −1，故 GA⊥Γ。過圓上一點並垂直於該點半徑的直線是圓的切線，因此 Γ 只在 A 點與圓相交。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AB 中點為 (4,1)，其垂直平分線為 x＝4，故 G＝(4,7)。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "GA²＝(−2−4)²＋(1−7)²＝72。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "圓的方程為 (x−4)²+(y−7)²=72。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "每條公垂線上，兩線之間線段的中點恰好與兩線等距。",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "這些中點組成位於兩線正中且與兩線平行的直線，故 Γ 與 L 平行。",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "BG 的斜率為 (7−1)/(4−10)＝−1，故 Γ 通過 A 且斜率為 −1。",
+            "part": "b.ii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Γ 的方程為 x+y+1=0。",
+            "part": "b.ii"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "半徑 GA 的斜率為 1，與 Γ 垂直，故 Γ 是圓在 A 的切線。",
+            "part": "b.iii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "不同意。",
+            "part": "b.iii"
+          }
+        ]
+      },
+      "en": {
+        "stem": "Circle C passes through A(−2, 1) and B(10, 1). Its centre G lies on the line y = 7.\n(a)  Find the equation of C.   (3 marks)\n(b)(i)  Let L be the line BG and m a distinct line parallel to L. Let Γ be the locus of points at equal perpendicular distances from L and m. Prove that Γ is parallel to L.   (2 marks)\n(b)(ii)  It is given that Γ passes through A. Find the equation of Γ.   (2 marks)\n(b)(iii)  Ching claims that Γ meets C at another point besides A. Do you agree? Explain your answer.   (2 marks)",
+        "page": 14,
+        "solution": "(a) AB is horizontal and its midpoint is (4,1), so the perpendicular bisector of chord AB is x = 4. Its intersection with y = 7 is G = (4,7). The squared radius is GA**2 = (-2-4)**2+(1-7)**2 = 72. The equation is (x-4)**2+(y-7)**2 = 72.\n(b)(i) The slope of BG is (7-1)/(4-10) = -1, so L is x+y = 11. Write the distinct parallel line m as x+y = c with c different from 11. For a point (u,v), put t = u+v. Its distances to L and m are abs(t-11)/sqrt(2) and abs(t-c)/sqrt(2). They are equal exactly when (t-11)**2 = (t-c)**2, which factors as (c-11)*(2*t-11-c) = 0. Since c differs from 11, this is equivalent to t = (11+c)/2. The entire locus is therefore the line x+y = (11+c)/2. It has the same slope as L and a different intercept, proving parallelism.\n(b)(ii) The locus has slope -1 by (b)(i). Substituting A = (-2,1) into x+y = constant gives the constant -1, so the equation is x+y = -1.\n(b)(iii) No. The slope of radius GA is (7-1)/(4-(-2)) = 1. The slope of the locus is -1, so it passes through A perpendicular to the radius there. It is the tangent to the circle at A and therefore has no second intersection.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The midpoint of AB is (4,1). Its perpendicular bisector is x = 4, so G = (4,7).",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "GA² = (−2 − 4)² + (1 − 7)² = 72.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The circle has equation (x−4)²+(y−7)²=72.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "On each common perpendicular, exactly the midpoint of the segment between the lines is equidistant from them.",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "These midpoints form the line midway between and parallel to both lines. Hence Γ is parallel to L.",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "BG has slope (7 − 1)/(4 − 10) = −1, so Γ has slope −1 and passes through A.",
+            "part": "b.ii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The equation of Γ is x+y+1=0.",
+            "part": "b.ii"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Radius GA has slope 1 and is perpendicular to Γ, so Γ is tangent to C at A.",
+            "part": "b.iii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Disagree.",
+            "part": "b.iii"
+          }
+        ]
+      }
+    }
+  ]
+}
