@@ -19,14 +19,17 @@ const selected = yes => yes ? " selected" : "";
 const fileURL = (id, file) => "data/" + id + "/" + file;
 const folderLink = id => "#reviews=" + encodeURIComponent(id);
 const arrow = '<span class="arrow" aria-hidden="true">↗</span>';
+const featureKey = "maths-review:featured:" + location.pathname.replace(/index\.html$/, "");
+let featureHistory = [];
+let homeFeature;
 let catalog = [];
 let active = null;
 let routeTicket = 0;
 let toastTimer;
 let previewPage = 1;
 
-async function loadJSON(path) {
-  const response = await fetch(path + "?v=2");
+async function loadJSON(path, version = 2) {
+  const response = await fetch(path + "?v=" + version);
   if (!response.ok) throw Error("無法取得試卷資料");
   return response.json();
 }
@@ -57,11 +60,42 @@ function resumeText(done, next) {
   if (next === "paper") return "查看全卷總評";
   return done.size ? "繼續評 Q" + pad(next) : "開始試閱";
 }
-function home() {
+function nextFeature() {
+  const pool = catalog.flatMap(paper => (paper.featured || []).map(figure => ({
+    ...figure, paper, key: paper.id+"/"+figure.q,
+  })));
+  if (!pool.length) return null;
+  try {
+    const saved = JSON.parse(localStorage.getItem(featureKey));
+    if (Array.isArray(saved)) featureHistory = saved.filter(key => pool.some(f => f.key === key));
+  } catch { /* Rotation still works during this visit when device storage is unavailable. */ }
+  const previous = featureHistory[featureHistory.length-1] || catalog[0].id+"/"+catalog[0].coverQuestion;
+  let choices = pool.filter(f => !featureHistory.includes(f.key));
+  if (!choices.length) {
+    featureHistory = [];
+    choices = pool;
+  }
+  if (choices.length > 1) choices = choices.filter(f => f.key !== previous);
+  const next = choices[Math.floor(Math.random()*choices.length)];
+  featureHistory.push(next.key);
+  try { localStorage.setItem(featureKey,JSON.stringify(featureHistory)); } catch { /* Keep the in-memory history. */ }
+  return next;
+}
+function featureCard(feature) {
+  if (!feature) return "";
+  const {paper,q,topic,description} = feature;
+  const language = preferredLanguage();
+  return `<a class="featured" href="${linkTo(paper.id,q,language)}" aria-label="試閱${esc(titleOf(paper))}第 ${q} 題 · ${esc(topic)}">
+    <div class="feature-heading"><span>${esc(titleOf(paper))}</span><span class="mono">Q${pad(q)}</span></div>
+    <div class="feature-plot"><img src="${fileURL(paper.id,feature[language])}" alt="${esc(description)}"></div>
+    <div class="feature-foot"><span>${esc(topic)}</span><span>試閱這題 ↗</span></div></a>`;
+}
+function home(entering) {
   const all = reviews();
-  const featured = catalog[0];
-  const featuredDone = progress(all, featured.id).done;
-  const first = resume(featured, featuredDone);
+  if (entering || !homeFeature) homeFeature = nextFeature();
+  const starter = catalog[0];
+  const starterDone = progress(all, starter.id).done;
+  const first = resume(starter, starterDone);
   const tiles = catalog.map((p, index) => {
     const { done } = progress(all, p.id);
     const next = resume(p, done);
@@ -75,12 +109,9 @@ function home() {
   main.innerHTML = `<div class="wrap home"><section class="hero">
     <div class="hero-copy"><div class="subject"><span></span>香港中學文憑試 · 數學必修部分</div>
       <h1>DSE 數學<span>試閱室</span></h1><p>逐題審閱，把評語連同原題交給出題者。</p>
-      <a class="button primary" href="${linkTo(featured.id,first)}">${featuredDone.size ? esc(resumeText(featuredDone,first)) : "先試閱模擬卷"} <b aria-hidden="true">→</b></a>
+      <a class="button primary" href="${linkTo(starter.id,first)}">${starterDone.size ? esc(resumeText(starterDone,first)) : "先試閱模擬卷"} <b aria-hidden="true">→</b></a>
     </div>
-    <a class="featured" href="${linkTo(featured.id, featured.coverQuestion)}" aria-label="試閱模擬卷第 ${featured.coverQuestion} 題">
-      <div class="feature-heading"><span>模擬卷題圖</span><span class="mono">Q${pad(featured.coverQuestion)}</span></div>
-      <div class="feature-plot"><img src="${fileURL(featured.id, featured.cover)}" alt="四邊形及相交的對角線"></div>
-      <div class="feature-foot"><span>相似三角形</span><span>試閱這題 ↗</span></div></a></section>
+    ${featureCard(homeFeature)}</section>
     <section class="library" aria-labelledby="library-title"><div class="section-head"><h2 id="library-title">試卷目錄</h2>
       <p>${catalog.length} 份試卷 · ${catalog.reduce((sum,p)=>sum+p.count,0)} 題 · 中英雙語</p></div>
       <div class="volume-grid">${tiles}</div><p class="time-note">試閱時間按每題約 1–2 分鐘估算，可隨時接續。</p></section></div>`;
@@ -188,10 +219,14 @@ function paperScreen(keepOpen, showMarking) {
       <section class="question-index"><h2>題號</h2><div class="index-grid">${questionGrid()}</div>
         ${question ? `<div class="index-footer"><a href="${nav("paper")}">全卷總評 →</a></div>` : ""}</section></div>
       <aside class="review-panel" aria-label="評語編輯">${feedbackForm(reviews(),keepOpen,nextLink)}
-        <nav class="reader-tools${atEnd ? " paper-end" : ""}" aria-label="${atEnd ? "卷尾操作" : "手機題目導覽"}">
+        <nav class="reader-tools${atEnd ? " paper-end" : ""}" aria-label="${atEnd ? "卷尾操作" : "題目操作"}">
           <div class="mobile-paging">${pageLink(previous,"上一題")}<button data-action="jump">${question ? "Q"+pad(number) : "全卷"} ▾ <small id="mobile-progress"></small></button>${pageLink(next,nextText)}</div>
-          ${atEnd ? `<div class="end-copy"><small id="copy-scope"></small>${paperCopyButton(paper.id,"copy-scope")}</div>` :
-            `<a class="mobile-reviews" href="${folderLink(paper.id)}">我的評語</a>`}
+          <div class="review-copy"><small id="copy-scope" data-copy-info="${atEnd ? "paper" : "question"}"></small>
+            <div class="copy-buttons${question ? " split" : ""}">
+              ${copyButton(paper.id,atEnd ? null : number,"copy-scope")}
+              ${question ? `<details class="copy-picker"><summary aria-label="選擇複製範圍" title="選擇複製範圍"><span aria-hidden="true"></span></summary>
+                <div class="copy-menu" role="group" aria-label="複製評語範圍">${copyButton(paper.id,number)}${copyButton(paper.id,null)}</div></details>` : ""}
+            </div></div>
         </nav></aside></div></div>`;
   if (showMarking && main.querySelector(".marking")) main.querySelector(".marking").open = true;
   refreshForm();
@@ -230,10 +265,16 @@ function refreshForm() {
     main.querySelector('[data-action="undo-ok"]').hidden = !onQuestion.some(r=>r.overall==="ok");
   }
   document.querySelector("#mobile-progress").textContent = "已評 "+done.size+"/"+paper.count;
-  const copy = main.querySelector('[data-action="copy-paper"]');
-  if (copy) {
-    copy.disabled = !items.length;
-    document.querySelector("#copy-scope").textContent = items.length ? reviewScope(paper,items,done) : "暫未有評語";
+  const copyInfo = {
+    paper: items.length ? reviewScope(paper,items,done) : "全卷暫未有評語",
+    question: question ? "Q"+pad(question.q)+" · "+(onQuestion.length ? onQuestion.length+" 則意見" : "暫未有評語") : "",
+  };
+  for (const info of main.querySelectorAll("[data-copy-info]")) {
+    const text = copyInfo[info.dataset.copyInfo];
+    if (info.textContent !== text) info.textContent = text;
+  }
+  for (const button of main.querySelectorAll('[data-action="copy"]')) {
+    button.disabled = !(button.hasAttribute("data-question") ? onQuestion.length : items.length);
   }
   markNumbers(main,done);
 }
@@ -251,8 +292,14 @@ function reviewScope(paper, items, done) {
   const count = paper.count ? done.size+"/"+paper.count : done.size;
   return "已評 "+count+" 題"+(hasPaperReview(items) ? " · 有全卷總評" : "");
 }
-function paperCopyButton(id, describedBy) {
-  return `<button type="button" class="button primary" data-action="copy-paper" data-paper="${esc(id)}" aria-describedby="${esc(describedBy)}">複製這份卷的評語</button>`;
+function copyButton(id, number, descriptionId) {
+  const byQuestion = number != null;
+  const attrs = `type="button" data-action="copy" data-paper="${esc(id)}"${byQuestion ? ` data-question="${number}"` : ""}`;
+  const label = byQuestion ? "複製本題評語" : "複製這份卷的評語";
+  if (descriptionId) {
+    return `<button ${attrs} class="button primary" aria-describedby="${esc(descriptionId)}">${label}</button>`;
+  }
+  return `<button ${attrs} class="copy-option"><strong>${byQuestion ? "本題評語" : "全卷評語"}</strong><small data-copy-info="${byQuestion ? "question" : "paper"}"></small></button>`;
 }
 function savedScreen(currentPaper, entering) {
   const all = reviews();
@@ -272,7 +319,7 @@ function savedScreen(currentPaper, entering) {
         <button id="toggle-${esc(p.id)}" class="folder-toggle" data-action="folder" data-paper="${esc(p.id)}" aria-controls="folder-${esc(p.id)}" aria-expanded="${open}">
           <span class="folder-caret" aria-hidden="true"></span><span><strong id="title-${esc(p.id)}">${esc(titleOf(p))}</strong>
           <small id="scope-${esc(p.id)}">${reviewScope(p,items,done)}${p.count ? "" : " · 版本 "+esc(p.id.slice(0,12))}</small></span></button>
-        ${items.length ? paperCopyButton(p.id,"title-"+p.id+" scope-"+p.id) : ""}</div>
+        ${items.length ? copyButton(p.id,null,"title-"+p.id+" scope-"+p.id) : ""}</div>
         <div class="folder-rows" id="folder-${esc(p.id)}"${open ? "" : " hidden"}>${rows.map(r=>{
           const s=r.source;
           return `<a class="saved-row" href="${linkTo(s.practice_id,s.question??"paper",s.language,s.part,s.language)}">
@@ -338,7 +385,7 @@ async function render(keepScroll = false) {
       document.title = titleOf(paper)+" · "+position(source)+"｜數學試閱室";
     } else {
       active=null;
-      if (showingReviews) savedScreen(currentFolder,!keepScroll); else home();
+      if (showingReviews) savedScreen(currentFolder,!keepScroll); else home(!keepScroll);
       document.title = showingReviews ? "我的評語｜數學試閱室" : "DSE 數學試閱室";
     }
     document.querySelector("#draft-count").textContent = reviews().length;
@@ -369,14 +416,44 @@ function clearQuick() {
   const quick=reviews().find(r=>r.source.practice_id===active.paper.id && r.source.question===active.source.question && r.overall==="ok");
   if (quick) setField(quick.source,"overall","");
 }
-async function copyPaperReviews(id) {
-  const {items, done} = progress(reviews(),id);
-  if (!items.length || !await copyValue(exportReviews(items))) return;
+async function copyReviews({paper,question}) {
+  const {items, done} = progress(reviews(),paper);
+  const selected = question === undefined ? items : items.filter(r => r.source.question === Number(question));
+  if (!selected.length || !await copyValue(exportReviews(selected))) return;
   const contents = [];
-  if (done.size) contents.push(done.size+" 題評語");
-  if (hasPaperReview(items)) contents.push("全卷總評");
+  if (question !== undefined) contents.push("Q"+pad(question)+" 的評語");
+  else {
+    if (done.size) contents.push(done.size+" 題評語");
+    if (hasPaperReview(items)) contents.push("全卷總評");
+  }
   notify("✓ 已複製 "+contents.join("及")+"，可直接貼到 WhatsApp 傳送");
 }
+function closeCopyPicker(picker, restoreFocus) {
+  picker.open = false;
+  if (restoreFocus) picker.querySelector("summary").focus({preventScroll:true});
+}
+document.addEventListener("click",event=>{
+  const picker = main.querySelector(".copy-picker[open]");
+  if (picker && !picker.contains(event.target)) closeCopyPicker(picker,false);
+});
+main.addEventListener("keydown",event=>{
+  const picker = event.target.closest(".copy-picker[open]");
+  if (picker && event.key === "Escape") {
+    event.preventDefault();
+    closeCopyPicker(picker,true);
+  }
+});
+main.addEventListener("focusout",event=>{
+  const picker = event.target.closest(".copy-picker[open]");
+  if (picker && event.relatedTarget && !picker.contains(event.relatedTarget)) closeCopyPicker(picker,false);
+});
+main.addEventListener("toggle",event=>{
+  const picker = event.target;
+  if (!picker.matches(".copy-picker[open]")) return;
+  const box = picker.getBoundingClientRect();
+  const below = window.innerHeight - box.bottom;
+  picker.classList.toggle("above",below < picker.querySelector(".copy-menu").offsetHeight+8 && box.top > below);
+},true);
 main.addEventListener("click",async event=>{
   const langLink=event.target.closest("[data-language]");
   if (langLink && active) {
@@ -397,7 +474,11 @@ main.addEventListener("click",async event=>{
     if (open) openFolders.add(id); else openFolders.delete(id);
     btn.setAttribute("aria-expanded",open);
     document.getElementById("folder-"+id).hidden=!open;
-  } else if (action==="copy-paper") await copyPaperReviews(btn.dataset.paper);
+  } else if (action==="copy") {
+    const picker = btn.closest(".copy-picker");
+    if (picker) closeCopyPicker(picker,true);
+    await copyReviews(btn.dataset);
+  }
   else if (active) {
     const {paper,question,language,source}=active;
     switch (action) {
@@ -411,7 +492,7 @@ main.addEventListener("click",async event=>{
       case "figure":
         setViewer(position(source)+" · 題圖",`<div class="figure-surface"><img src="${esc(source.figure_url)}" alt="第 ${question.q} 題題圖"></div><button class="button" data-action="zoom" aria-pressed="false">原尺寸放大</button>`); break;
       case "jump":
-        setViewer("跳至題目",`<div class="index-grid">${questionGrid()}</div><a class="pdf-link" href="${linkTo(paper.id,"paper",language,"paper")}">全卷總評 →</a>`);
+        setViewer("跳至題目",`<div class="index-grid">${questionGrid()}</div><div class="jump-links"><a class="pdf-link" href="${linkTo(paper.id,"paper",language,"paper")}">全卷總評 →</a><a class="pdf-link" href="${folderLink(paper.id)}">我的評語 →</a></div>`);
         markNumbers(viewer,progress(reviews(),paper.id).done); break;
     }
   }
@@ -439,13 +520,17 @@ viewer.addEventListener("click",event=>{
 });
 viewer.addEventListener("close",()=>{document.querySelector("#viewer-body").replaceChildren();});
 window.addEventListener("hashchange",()=>render());
-window.addEventListener("storage",()=>{
+window.addEventListener("pageshow",event=>{
+  if (event.persisted && main.querySelector(".home")) render();
+});
+window.addEventListener("storage",event=>{
+  if (event.key === featureKey) return;
   if (active && document.activeElement?.id==="note") refreshForm();
   else render(true);
 });
 document.querySelector(".skip").addEventListener("click",e=>{e.preventDefault(); main.focus();});
 try {
-  catalog=await loadJSON("data/catalog.json");
+  catalog=await loadJSON("data/catalog.json",5);
   await render();
 } catch {
   main.innerHTML='<div class="wrap empty"><h1>試卷暫時未能載入</h1><p>請重新整理頁面再試。</p></div>';

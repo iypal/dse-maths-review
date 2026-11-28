@@ -18,7 +18,30 @@
       9
     ],
     "coverQuestion": 8,
-    "cover": "figures/3933f55ee11e96fcf6de83ffc38d920f5624f80e9dcfa59593076fe9709ab4ae.png"
+    "cover": "figures/3933f55ee11e96fcf6de83ffc38d920f5624f80e9dcfa59593076fe9709ab4ae.png",
+    "featured": [
+      {
+        "q": 7,
+        "topic": "圓的性質",
+        "description": "圖中，AC 是圓 ABCD 的直徑，AC 與 BD 相交於 E。",
+        "en": "figures/7e3a10d9eed965ab323554e443b294225ce9e99ac7aeb1743ff62acc126853e5.png",
+        "zh": "figures/7e3a10d9eed965ab323554e443b294225ce9e99ac7aeb1743ff62acc126853e5.png"
+      },
+      {
+        "q": 8,
+        "topic": "幾何",
+        "description": "圖中，四邊形 ABCD 的邊 AB 與 CD 平行，對角線 AC 與 BD 相交於 E。",
+        "en": "figures/3933f55ee11e96fcf6de83ffc38d920f5624f80e9dcfa59593076fe9709ab4ae.png",
+        "zh": "figures/3933f55ee11e96fcf6de83ffc38d920f5624f80e9dcfa59593076fe9709ab4ae.png"
+      },
+      {
+        "q": 9,
+        "topic": "統計",
+        "description": "莖葉圖顯示一組學生在測驗中所得的分數。",
+        "en": "figures/130b2691a41b3d0f4f9c82db211b8291afb6fb0f6ea9992e20dd736438b224e9.png",
+        "zh": "figures/130b2691a41b3d0f4f9c82db211b8291afb6fb0f6ea9992e20dd736438b224e9.png"
+      }
+    ]
   },
   {
     "id": "c0637dc68269ad65dfb1803ee9297d64a3633cd0f80a4442d9b2b0742a80a7af",
@@ -44,7 +67,86 @@
       14
     ],
     "coverQuestion": 3,
-    "cover": "figures/f481d2a85d54288de09b101b5d2260e9042cc1cde8a36ad556b412a3ddc2fea5.png"
+    "cover": "figures/f481d2a85d54288de09b101b5d2260e9042cc1cde8a36ad556b412a3ddc2fea5.png",
+    "featured": [
+      {
+        "q": 1,
+        "topic": "圓的性質",
+        "description": "AC 是圓 ABCD 的直徑。",
+        "en": "figures/e846d29bc440cf9375115194800d8c129d8919e3680af1238f08eb3800076ebd.png",
+        "zh": "figures/e846d29bc440cf9375115194800d8c129d8919e3680af1238f08eb3800076ebd.png"
+      },
+      {
+        "q": 2,
+        "topic": "概率",
+        "description": "下列棒形圖顯示一組學生在活動中完成的摺紙件數。",
+        "en": "figures/60076fca68d1950e56d0392164305ce26bffe7aa79396a5f1ea931c4c6adef34.png",
+        "zh": "figures/725a11085169b2e7c814c956b966ea1fc813e4d948a6155474f4574ecbbc2b6d.png"
+      },
+      {
+        "q": 3,
+        "topic": "立體量度",
+        "description": "圖中直柱體的兩個梯形端面為 ABCD 和 EFGH，對應頂點以 AE、BF、CG 和 DH 連接。",
+        "en": "figures/f481d2a85d54288de09b101b5d2260e9042cc1cde8a36ad556b412a3ddc2fea5.png",
+        "zh": "figures/f481d2a85d54288de09b101b5d2260e9042cc1cde8a36ad556b412a3ddc2fea5.png"
+      },
+      {
+        "q": 4,
+        "topic": "幾何",
+        "description": "D 和 E 分別位於 △ABC 的邊 AB 和 AC 上，DE ∥ BC。",
+        "en": "figures/5bccfaca890231daa861d0b54ca00cd4ebbbc2050ad9a8fdea2a35673e3086f9.png",
+        "zh": "figures/5bccfaca890231daa861d0b54ca00cd4ebbbc2050ad9a8fdea2a35673e3086f9.png"
+      },
+      {
+        "q": 6,
+        "topic": "統計",
+        "description": "圓形圖顯示學生所選的四項活動 A、B、C 和 D。",
+        "en": "figures/9dccd690d6ffc8cc63b095c5f1e07169f1df7bab8d60c036e89bc20d013c05ca.png",
+        "zh": "figures/9dccd690d6ffc8cc63b095c5f1e07169f1df7bab8d60c036e89bc20d013c05ca.png"
+      },
+      {
+        "q": 7,
+        "topic": "統計",
+        "description": "箱線圖顯示一組學生完成某項任務所用的時間，單位為分鐘。",
+        "en": "figures/26bc44c76e4c709e9f1162fa2525a5bbfbe173b1caa2691fb9557b14c6eeff55.png",
+        "zh": "figures/26bc44c76e4c709e9f1162fa2525a5bbfbe173b1caa2691fb9557b14c6eeff55.png"
+      },
+      {
+        "q": 8,
+        "topic": "統計",
+        "description": "莖葉圖顯示一組學生的測驗分數。",
+        "en": "figures/7926c53dceeabb5220b9d6ec2d8fcc9361ba91d01b41e259dfa749d87a17846b.png",
+        "zh": "figures/7926c53dceeabb5220b9d6ec2d8fcc9361ba91d01b41e259dfa749d87a17846b.png"
+      },
+      {
+        "q": 9,
+        "topic": "統計",
+        "description": "下表顯示 20 名學生在一個月內各自借閱的書冊數目。",
+        "en": "figures/f8ac64925276aaf93bdc0e4bb9167b52b95c1a887a760f8649ec05175259d80f.png",
+        "zh": "figures/b0273a09259c4a68a4e49c9a956c27de1f06ac52f9d32dca1710b1c294dbfc17.png"
+      },
+      {
+        "q": 10,
+        "topic": "統計",
+        "description": "下表顯示一組學生各自完成的挑戰數目。",
+        "en": "figures/8abad1e421c6739f8a4f836e7a19ba0eb86c84fdb6ea986c6e9059b0cd1df7fc.png",
+        "zh": "figures/e750807143eb47036ecfff3099751b63314923ca8722f88aaf058fe41449792f.png"
+      },
+      {
+        "q": 11,
+        "topic": "扇形量度",
+        "description": "圖中 O 為圓心，半徑為 6 cm，較小的圓心角為 120°。",
+        "en": "figures/fe6cfb1e2776adf0f4a17f8fad2afb31906f3b835f9657f78c452e8a4ad1c850.png",
+        "zh": "figures/fe6cfb1e2776adf0f4a17f8fad2afb31906f3b835f9657f78c452e8a4ad1c850.png"
+      },
+      {
+        "q": 12,
+        "topic": "幾何",
+        "description": "四邊形 ABCD 的邊上，相同的短劃表示長度相等。",
+        "en": "figures/b4f7690e63e05f18852100da7698263cde146d8fc1ff63496a218d1c0108851d.png",
+        "zh": "figures/b4f7690e63e05f18852100da7698263cde146d8fc1ff63496a218d1c0108851d.png"
+      }
+    ]
   },
   {
     "id": "4bf73072ca9c2b699c06162d4c0e85c2ea334d1cbe9322aea615350d5c4835a7",
@@ -77,7 +179,37 @@
       21
     ],
     "coverQuestion": 4,
-    "cover": "figures/ad5be78ef87d19e0687f4b06a02ad6c2d8e91ccc320534a95ea19a5d826c7d24.png"
+    "cover": "figures/ad5be78ef87d19e0687f4b06a02ad6c2d8e91ccc320534a95ea19a5d826c7d24.png",
+    "featured": [
+      {
+        "q": 4,
+        "topic": "圓的性質",
+        "description": "AC 是圓 ABCD 的直徑。",
+        "en": "figures/ad5be78ef87d19e0687f4b06a02ad6c2d8e91ccc320534a95ea19a5d826c7d24.png",
+        "zh": "figures/ad5be78ef87d19e0687f4b06a02ad6c2d8e91ccc320534a95ea19a5d826c7d24.png"
+      },
+      {
+        "q": 7,
+        "topic": "幾何",
+        "description": "圖中 D、E 分別在 △ABC 的邊 AB、AC 上，且 DE∥BC。",
+        "en": "figures/6a76eba64e3d09d8342e14b210aab84641f7c3fdf3aaa29f8c19df8295bc90ed.png",
+        "zh": "figures/6a76eba64e3d09d8342e14b210aab84641f7c3fdf3aaa29f8c19df8295bc90ed.png"
+      },
+      {
+        "q": 18,
+        "topic": "立體量度",
+        "description": "圖中 ABCD 與 EFGH 是直柱體的兩個全等梯形端面，AE、BF、CG、DH 為對應棱。",
+        "en": "figures/7980445324b9d7f0cecbfa37f8e43708072c45daf11ecdc62c799c0715f786b2.png",
+        "zh": "figures/7980445324b9d7f0cecbfa37f8e43708072c45daf11ecdc62c799c0715f786b2.png"
+      },
+      {
+        "q": 20,
+        "topic": "統計",
+        "description": "下表顯示一組參展者在開放日獲得的印章數目。",
+        "en": "figures/70c5c31b9c5ddadaeccb5ce085f41c1f7d75e99ff590536fdbe447335ae8cc63.png",
+        "zh": "figures/45efe9c6c2ff6d339370d3ed1919c6183a25756c462b41ad4bf5051a804f6e9e.png"
+      }
+    ]
   },
   {
     "id": "c3180c71a635bf29d0c90a66038186e28fd63a33b66c4feac22dea74837023e4",
@@ -105,7 +237,16 @@
       16
     ],
     "coverQuestion": 16,
-    "cover": "figures/511c00be66a18943e19e2568459fcc86ea78d232a44e71cbfaaad9fb919e4ceb.png"
+    "cover": "figures/511c00be66a18943e19e2568459fcc86ea78d232a44e71cbfaaad9fb919e4ceb.png",
+    "featured": [
+      {
+        "q": 16,
+        "topic": "速率",
+        "description": "甲、乙兩人同時沿同一直路騎單車。",
+        "en": "figures/9478e3653136ba2c6bf2bf7ccf90c290e6b38cdcf94675cec611a541482b4a2c.png",
+        "zh": "figures/511c00be66a18943e19e2568459fcc86ea78d232a44e71cbfaaad9fb919e4ceb.png"
+      }
+    ]
   },
   {
     "id": "e017357f865a511dbeb646fd79ce98010089980991a5b9427b9935822ec25564",
@@ -122,7 +263,8 @@
       14
     ],
     "coverQuestion": 10,
-    "cover": "pages/en-1.jpg"
+    "cover": "pages/en-1.jpg",
+    "featured": []
   },
   {
     "id": "b76fbd999ab2d8b014dcb820d27bf63caac5d82fc2d6e613579296d081820854",
@@ -136,6 +278,7 @@
       2
     ],
     "coverQuestion": 1,
-    "cover": "pages/en-1.jpg"
+    "cover": "pages/en-1.jpg",
+    "featured": []
   }
 ]
