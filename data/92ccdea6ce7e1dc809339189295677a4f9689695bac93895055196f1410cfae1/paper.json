@@ -1,0 +1,582 @@
+{
+  "id": "92ccdea6ce7e1dc809339189295677a4f9689695bac93895055196f1410cfae1",
+  "title": "數學卷一 乙部模擬卷（35 分）",
+  "displayTitle": "DSE 數學卷一乙部模擬卷（35 分）",
+  "english": "Paper 1 · Section B",
+  "count": 5,
+  "marks": 35,
+  "numbers": [
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "coverQuestion": 18,
+  "cover": "figures/7cd306fb827b4bd6d1153a849fc7251af65b8b046847448a7c3bddc7876a158e.png",
+  "pdfNames": {
+    "zh": "數學卷一 乙部模擬卷（35 分） - 中文學生卷.pdf",
+    "en": "數學卷一 乙部模擬卷（35 分） - 英文學生卷.pdf"
+  },
+  "pageCounts": {
+    "zh": 6,
+    "en": 6
+  },
+  "sourceFile": "Maths/runs/Section-B/印前修訂/完整乙部/題目及評分.json",
+  "questions": [
+    {
+      "q": 15,
+      "marks": 4,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "展覽會有 5 件科學展品和 7 件藝術展品，每件展品只屬其中一類。主辦方從全部展品中隨機抽出 4 件放在入口，每組展品被抽中的機會相同。\n(a)  求入口處兩類展品數目相同的概率。   (2 分)\n(b)  求入口處其中一類展品超過半數的概率。   (2 分)",
+        "page": 1,
+        "solution": "(a) 十二件展品中抽四件共有 C(12,4)＝495 組等可能的選法。兩類件數相等須各抽兩件，有 C(5,2)×C(7,2)＝10×21＝210 組，故概率為 210/495＝14/33。\n(b) 四件分屬兩類。除兩類各佔兩件外，其餘選法必有一類佔三件或四件。所求概率為 1−14/33＝19/33。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "從兩類各選兩件，共有 C(5,2) × C(7,2)＝210 種，總選法為 C(12,4)＝495。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "所求概率為 14/33。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "四件展品只分兩類，只有各兩件時沒有一類佔多數，故取 (a) 的補事件。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "所求概率為 19/33。",
+            "part": "b"
+          }
+        ]
+      },
+      "en": {
+        "stem": "An exhibition has 5 science exhibits and 7 art exhibits. Each exhibit belongs to exactly one category. The organiser randomly selects 4 exhibits for the entrance, with every selection equally likely.\n(a)  Find the probability that the two categories are equally represented at the entrance.   (2 marks)\n(b)  Find the probability that one category accounts for more than half of the exhibits at the entrance.   (2 marks)",
+        "page": 1,
+        "solution": "(a) The number of equally likely selections is C(12,4) = 495. For equal representation choose two science and two art exhibits, giving C(5,2) × C(7,2) = 10 × 21 = 210 selections. The probability is 210/495 = 14/33.\n(b) If the two categories do not have two exhibits each, one must have three or four of the four exhibits. This event is the complement of equal representation, with probability 1 − 14/33 = 19/33.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Choose two from each category. This gives C(5,2) × C(7,2) = 210 selections out of C(12,4) = 495.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The probability is 14/33.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "With four exhibits in two categories, a majority fails to occur only in a two–two split. Take the complement of (a).",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The probability is 19/33.",
+            "part": "b"
+          }
+        ]
+      }
+    },
+    {
+      "q": 16,
+      "marks": 5,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "直線 L 的 x 截距是 -3。直線 N 在 (2, 5) 與 L 垂直相交。L、N 和 x 軸圍成的有界區域記為 R，包括邊界。\n(a)  寫出以 R 為解集的一組聯立不等式。   (3 分)\n(b)  當 (x, y) 在 R 內或其邊界上時，求 2x − 3y 的最小值。   (2 分)",
+        "page": 2,
+        "solution": "(a) L 經 (−3,0) 和 (2,5)，斜率為 5/(2＋3)＝1，方程為 y＝x＋3。N 與 L 垂直且經 (2,5)，方程為 y＝−x＋7。三線圍成的三角形在 x 軸之上、兩條斜線之下，且包括各邊，故 y≥0、y≤x＋3、y≤−x＋7。\n(b) 三邊交於 (−3,0)、(2,5)、(7,0)。線性式 2x−3y 在三角形上的最小值可在頂點取得。代入三點分別得 −6、−11、14，故最小值為 −11。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由 (−3,0)、(2,5) 得 L 的斜率為 1，故 L 為 y＝x＋3。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "N 的斜率為 −1，故 y＝7−x。區域在 x 軸上方及兩條斜線下方。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "聯立不等式為 y≥0，y≤x+3，y≤7−x。直接寫出三條完整不等式並包括邊界，可得本小問全分。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "在三個頂點 (−3,0)、(2,5)、(7,0) 的值依次為 −6、−11、14。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "最小值為 −11。",
+            "part": "b"
+          }
+        ]
+      },
+      "en": {
+        "stem": "The x-intercept of the straight line L is -3. The straight line N meets L at right angles at (2, 5). Let R be the bounded region enclosed by L, N and the x-axis, including its boundary.\n(a)  Write down a system of inequalities whose solution set is R.   (3 marks)\n(b)  Find the minimum value of 2x − 3y for (x, y) in R or on its boundary.   (2 marks)",
+        "page": 2,
+        "solution": "(a) Through (−3, 0) and (2, 5), L has slope (5 − 0)/(2 + 3) = 1 and equation y = x + 3. The perpendicular N through (2, 5) has slope −1 and equation y = 7 − x. The bounded triangle lies on or above the x-axis and on or below both lines, giving y ≥ 0, y ≤ x + 3 and y ≤ 7 − x.\n(b) The vertices are (−3, 0), (2, 5) and (7, 0). The linear objective 2x − 3y has values −6, −11 and 14 there. It attains its minimum over the closed triangle at a vertex, so the minimum is −11 at (2, 5).",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "From (−3,0) and (2,5), L has slope 1 and equation y = x + 3.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "N has slope −1 and equation y = 7 − x. The region lies above the x-axis and below both oblique lines.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The system is y≥0, y≤x+3, y≤7−x. Award full credit for this part if all three inequalities are stated correctly, including the boundaries.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "At (−3,0), (2,5) and (7,0) the values are −6, −11 and 14 respectively.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The minimum is −11.",
+            "part": "b"
+          }
+        ]
+      }
+    },
+    {
+      "q": 17,
+      "marks": 7,
+      "parts": [
+        "a",
+        "b"
+      ],
+      "zh": {
+        "stem": "T(n) 是一個等差數列的第 n 項。已知 T(3)＝10 及 T(7)＝22。\n(a)  求 T(1)。   (2 分)\n(b)  對每個正整數 n，G(n) 的以 1/2 為底的對數等於 T(n)。求使 G(1) × G(2) × ⋯ × G(k) > (1/4)^325 的最大正整數 k。   (5 分)",
+        "page": 3,
+        "solution": "(a) 從第 3 項到第 7 項相隔四個公差，故公差 d＝(22−10)/4＝3。首項 T(1)＝10−2×3＝4。\n(b) 由對數定義，G(n)＝(1/2) 的 T(n) 次方，且 T(n)＝4＋3(n−1)＝3n＋1。前 k 項 G(n) 的乘積可寫成 (1/2) 的 Sₖ 次方，其中 Sₖ＝k(4＋3k＋1)/2＝k(3k＋5)/2。右方 (1/4)³²⁵＝(1/2)⁶⁵⁰，因底數小於 1，所求條件為 Sₖ<650。各項 T(n) 均為正數，故 Sₖ 遞增，而 S₁₉＝589、S₂₀＝650。最大 k 為 19。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "由四個項距的增量 22−10＝12，得公差 3。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "首項為 4。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設 S 為首 k 項和。由 G(n)＝(1/2) 的 T(n) 次方，乘積是 (1/2) 的 S 次方。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "右方為 (1/2) 的 650 次方。底小於 1，故須有 S < 650。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "S＝k[8＋3(k−1)]/2＝k(3k＋5)/2。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "所有項均為正。第 19 個部分和為 589，第 20 個恰為 650，須排除等號。",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "最大的 k 為 19。",
+            "part": "b"
+          }
+        ]
+      },
+      "en": {
+        "stem": "T(n) is the nth term of an arithmetic sequence. It is given that T(3) = 10 and T(7) = 22.\n(a)  Find T(1).   (2 marks)\n(b)  For every positive integer n, the logarithm of G(n) to base 1/2 equals T(n). Find the greatest positive integer k for which G(1) × G(2) × ⋯ × G(k) > (1/4)^325.   (5 marks)",
+        "page": 3,
+        "solution": "(a) The common difference is (22 − 10)/(7 − 3) = 3, so T(1) = T(3) − 2 × 3 = 4.\n(b) The nth term is 4 + 3(n − 1) = 3n + 1, so G(n) = (1/2)^(3n + 1). The product through k has exponent S(k) = 3k(k + 1)/2 + k = k(3k + 5)/2 on base 1/2. Since (1/4)^325 = (1/2)^650 and the base is less than 1, the strict condition is S(k) < 650. S(19) = 589 and S(20) = 650. Since S increases strictly at every positive integer, the greatest permitted k is 19.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Across four steps the increase is 22 − 10 = 12, so the common difference is 3.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The first term is 4.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Let S denote the sum of the first k terms. Each G(n) is (1/2) raised to T(n), so their product is (1/2) raised to S.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The right side is (1/2) raised to 650. Since the base is below 1, S < 650 is required.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "S = k[8 + 3(k − 1)]/2 = k(3k + 5)/2.",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "All terms are positive. The 19th partial sum is 589 and the 20th is exactly 650, which is excluded.",
+            "part": "b"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The greatest k is 19.",
+            "part": "b"
+          }
+        ]
+      }
+    },
+    {
+      "q": 18,
+      "marks": 7,
+      "parts": [
+        "a",
+        "b.i",
+        "b.ii"
+      ],
+      "zh": {
+        "stem": "圖（I）顯示一張凸箏形紙卡 ABCD。AB＝AD＝13 cm，CB＝CD，BD＝24 cm。紙卡攤平時，AC＝14 cm。\n(a)  求 BC 的長度。   (2 分)\n(b)(i)  現沿 BD 摺起紙卡，直至 A 與 C 相距 10 cm，如圖（II）中的虛線 AC 所示。求 ∠ABC，答案準確至三位有效數字。   (2 分)\n(b)(ii)  求平面 ABD 與平面 CBD 的銳夾角，答案準確至三位有效數字。   (3 分)",
+        "page": 4,
+        "solution": "(a) 取 BD 中點 M，則 BM＝12。由 AB＝AD、CB＝CD，A、C 均在 BD 的中垂線上。圖（I）的凸箏形中，A、C 在 BD 兩側，所以 M 在線段 AC 上。由直角三角形 ABM 得 AM＝√(13²−12²)＝5，故 CM＝14−5＝9，BC＝√(9²＋12²)＝15 厘米。\n(b)(i) 圖（II）以 BD 為摺痕，摺起後兩片紙的邊長 AB＝13、BC＝15 保持原長。虛線標示此時的 AC＝10。在 △ABC 應用餘弦定理，cos∠ABC＝(13²＋15²−10²)/(2×13×15)＝49/65，故 ∠ABC＝41.1°（三位有效數字）。\n(b)(ii) 摺起後，AM 和 CM 分別在平面 ABD、CBD 內，並仍在 M 垂直於公共摺痕 BD。因此在垂直 BD 的截面上可量得兩平面的夾角。△AMC 的邊長為 5、9、10，故 cos∠AMC＝(5²＋9²−10²)/(2×5×9)＝1/15。這個餘弦為正，故 ∠AMC 已是所求銳角，為 86.2°（三位有效數字）。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "設 M 為 BD 中點。攤平時 AC 是 BD 的中垂線，BM＝12，AM＝√(13²−12²)＝5，CM＝14−5＝9。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "在直角三角形 BMC 中得 BC＝15 cm。",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "摺後 AB、BC 不變。由餘弦定理得 cos ∠ABC＝(13²＋15²−10²)/(2 × 13 × 15)＝49/65。",
+            "part": "b.i"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠ABC ≈ 41.1°。",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AM、CM 各在所屬的面上，摺後仍同時垂直交線 BD，故以 ∠AMC 作截面角。",
+            "part": "b.ii"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "在 △AMC 中，cos ∠AMC＝(5²＋9²−10²)/(2 × 5 × 9)＝1/15，為正值。",
+            "part": "b.ii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "所求銳角約為 86.2°。",
+            "part": "b.ii"
+          }
+        ],
+        "figure": "figures/7cd306fb827b4bd6d1153a849fc7251af65b8b046847448a7c3bddc7876a158e.png"
+      },
+      "en": {
+        "stem": "Figure (I) shows a convex kite-shaped card ABCD. AB = AD = 13 cm, CB = CD and BD = 24 cm. When the card is flat, AC = 14 cm.\n(a)  Find the length of BC.   (2 marks)\n(b)(i)  The card is folded along BD until A and C are 10 cm apart, as indicated by the dashed segment AC in Figure (II). Find ∠ABC, correct to three significant figures.   (2 marks)\n(b)(ii)  Find the acute angle between planes ABD and CBD, correct to three significant figures.   (3 marks)",
+        "page": 4,
+        "solution": "(a) Let M be the midpoint of BD. The equalities AB = AD and CB = CD put A and C on the perpendicular bisector of BD in the flat card. By convexity, M lies between A and C. BM = 12, so AM = √(13² − 12²) = 5 and CM = 14 − 5 = 9. Thus BC = √(12² + 9²) = 15 cm.\n(b)(i) Folding preserves the face lengths AB = 13 and BC = 15. The dashed segment in the folded figure gives AC = 10. By the cosine rule in triangle ABC, cos ∠ABC = (13² + 15² − 10²)/(2 × 13 × 15) = 49/65. Thus ∠ABC = 41.1° to three significant figures.\n(b)(ii) AM and CM each remain perpendicular to the fold BD in their respective faces. Thus the acute angle between the planes is the acute angle between these lines. In the folded triangle AMC, AM = 5, CM = 9 and AC = 10, so cos ∠AMC = (5² + 9² − 10²)/(2 × 5 × 9) = 1/15. This is positive, giving the required acute angle of 86.2° to three significant figures.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Let M be the midpoint of BD. In the flat card AC is the perpendicular bisector of BD. Hence BM = 12, AM = √(13² − 12²) = 5 and CM = 14 − 5 = 9.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The right triangle BMC gives BC = 15 cm.",
+            "part": "a"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AB and BC retain their lengths. The cosine rule gives cos ∠ABC = (13² + 15² − 10²)/(2 × 13 × 15) = 49/65.",
+            "part": "b.i"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "∠ABC ≈ 41.1°.",
+            "part": "b.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "AM and CM remain perpendicular to the common edge BD in their respective planes. Thus ∠AMC is the angle in a normal section.",
+            "part": "b.ii"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "In triangle AMC, cos ∠AMC = (5² + 9² − 10²)/(2 × 5 × 9) = 1/15, which is positive.",
+            "part": "b.ii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The acute angle is approximately 86.2°.",
+            "part": "b.ii"
+          }
+        ],
+        "figure": "figures/7cd306fb827b4bd6d1153a849fc7251af65b8b046847448a7c3bddc7876a158e.png"
+      }
+    },
+    {
+      "q": 19,
+      "marks": 12,
+      "parts": [
+        "a",
+        "b",
+        "c.i",
+        "c.ii",
+        "c.iii"
+      ],
+      "zh": {
+        "stem": "設 k > 0，f(x)＝x² − 6kx − 4x + 9k² + 16k + 9。在同一直角坐標平面上，Q 和 R 分別是 y＝f(x) 和 y＝f(4−x) 的圖像的頂點。點 S 的坐標為 (2, 5)。\n(a)  利用配方法，以 k 表示 Q 的坐標。   (2 分)\n(b)  以 k 表示 R 的坐標。   (1 分)\n(c)(i)  求直線 SQ 的方程。   (2 分)\n(c)(ii)  設 C 為 △SQR 的內切圓。以 k 表示 C 的方程。   (4 分)\n(c)(iii)  求使直線 y＝13 與 C 相切的所有正 k 值。阿明認為剛好有兩個這樣的值。你同意嗎？以計算說明理由。   (3 分)",
+        "page": 5,
+        "solution": "(a) 配方得 f(x)＝[x−(3k＋2)]²＋9k²＋16k＋9−(3k＋2)²＝[x−(3k＋2)]²＋4k＋5，故 Q＝(2＋3k,5＋4k)。\n(b) 把 x 代成 4−x 後，平方項在 4−x＝2＋3k 時為零，故 R＝(2−3k,5＋4k)。\n(c)(i) 由 S 到 Q 的水平及垂直位移分別是 3k、4k。因 k>0，直線斜率是 4/3，故方程為 y−5＝(4/3)(x−2)，即 y＝(4x＋7)/3。\n(c)(ii) QR 水平，長 6k，S 至 QR 的高度為 4k。兩腰長均為 √[(3k)²＋(4k)²]＝5k，故三角形面積為 12k²，半周長為 8k。把內心分別連至三頂點，三個小三角形以內切圓半徑 r 為高，得 12k²＝8kr，即 r＝3k/2。等腰三角形的內心在對稱軸 x＝2 上，並位於底邊 y＝5＋4k 的下方 r 處，故圓心為 (2,5＋5k/2)。圓的方程為 (x−2)²＋(y−5−5k/2)²＝(3k/2)²。\n(c)(iii) 圓的最高點及最低點的縱坐標分別為 5＋5k/2＋3k/2＝5＋4k 及 5＋5k/2−3k/2＝5＋k。水平線 y＝13 相切，當且僅當 13 等於兩者之一，分別得 k＝2 或 k＝8，兩者均為正。因此同意剛好有兩個值。",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "把 x 的項配方，f(x)＝[x−(2＋3k)]²＋5＋4k。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Q 的坐標為 (2+3k,5+4k)。",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "反射後 R 的坐標為 (2−3k,5+4k)。",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "SQ 的斜率為 4k/(3k)＝4/3，且 SQ 通過 (2,5)。",
+            "part": "c.i"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "直線方程為 4x−3y+7=0。",
+            "part": "c.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "面積法：底 6k、高 4k、腰 5k，故面積為 12k²，半周界為 8k。等距法：由對稱設內心為 (2, 5＋h)，其中 0＜h＜4k。",
+            "part": "c.ii"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "面積法：由面積除以半周界得半徑 3k/2。等距法：到 SQ 和 QR 的距離相等，故 3h/5＝4k−h。",
+            "part": "c.ii"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "面積法：內心在 x＝2 上，其縱坐標為 5＋4k−3k/2＝5＋5k/2。等距法：解得 h＝5k/2，半徑為 3k/2。",
+            "part": "c.ii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "內切圓的方程為 (x−2)²+(y−5−5k/2)²=9k²/4。",
+            "part": "c.ii"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "列出圓心至切線的距離條件 |13−5−5k/2|＝3k/2，或圓頂、圓底兩種相切條件，即得方法分。兩支的解分別為 2、8。",
+            "part": "c.iii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "k 的解集為 {2,8}。",
+            "part": "c.iii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "判斷為「同意」。須以計算說明兩個解均為正，且兩種水平相切情況已盡列，才給此分。",
+            "part": "c.iii"
+          }
+        ],
+        "partPages": {
+          "a": 5,
+          "b": 5,
+          "c.i": 5,
+          "c.ii": 6,
+          "c.iii": 6
+        }
+      },
+      "en": {
+        "stem": "Let k > 0 and f(x) = x² − 6kx − 4x + 9k² + 16k + 9. In the same rectangular coordinate plane, Q and R are the vertices of the graphs of y = f(x) and y = f(4 − x) respectively. The coordinates of S are (2, 5).\n(a)  Using the method of completing the square, express the coordinates of Q in terms of k.   (2 marks)\n(b)  Express the coordinates of R in terms of k.   (1 mark)\n(c)(i)  Find the equation of the straight line SQ.   (2 marks)\n(c)(ii)  Let C be the inscribed circle of triangle SQR. Find the equation of C in terms of k.   (4 marks)\n(c)(iii)  Find all positive values of k for which the line y = 13 is tangent to C. Ming claims that there are exactly two such values. Do you agree? Justify your answer by calculation.   (3 marks)",
+        "page": 5,
+        "solution": "(a) Complete the square to get f(x) = (x − (3k + 2))² + 9k² + 16k + 9 − (3k + 2)² = (x − (3k + 2))² + 4k + 5. The vertex Q is (2 + 3k, 5 + 4k).\n(b) For f(4 − x), the squared term vanishes when 4 − x = 2 + 3k. Its minimum value is still 5 + 4k, so the vertex R is (2 − 3k, 5 + 4k).\n(c)(i) For k > 0, SQ has slope 4k/(3k) = 4/3. Through S(2, 5), its equation is y − 5 = (4/3)(x − 2), equivalently y = (4x + 7)/3.\n(c)(ii) QR is horizontal with length 6k and S is 4k below it. The two equal sides have length √((3k)² + (4k)²) = 5k. The triangle has area (6k)(4k)/2 = 12k² and semiperimeter (6k + 5k + 5k)/2 = 8k. Dividing the area by the semiperimeter gives inradius r = 3k/2. The incentre lies on the axis of symmetry x = 2 and is r below QR. Its ordinate is 5 + 4k − 3k/2 = 5 + 5k/2. The incircle therefore has equation (x − 2)² + (y − 5 − 5k/2)² = (3k/2)².\n(c)(iii) The horizontal tangents are at the highest and lowest points of the circle, with ordinates 5 + 5k/2 ± 3k/2, namely 5 + 4k and 5 + k. Setting the first equal to 13 gives k = 2. Setting the second equal to 13 gives k = 8. Both are positive and these exhaust the possibilities, so yes, there are exactly two values.",
+        "rubric": [
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Completing the square gives f(x) = [x − (2 + 3k)]² + 5 + 4k.",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The coordinates of Q are (2+3k,5+4k).",
+            "part": "a"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "After reflection, the coordinates of R are (2−3k,5+4k).",
+            "part": "b"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "The slope of SQ is 4k/(3k) = 4/3, and SQ passes through (2,5).",
+            "part": "c.i"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The line has equation 4x−3y+7=0.",
+            "part": "c.i"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Area method: the base, height and equal sides are 6k, 4k and 5k, giving area 12k² and semiperimeter 8k. Distance method: by symmetry set the incentre to (2, 5 + h), with 0 < h < 4k.",
+            "part": "c.ii"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Area method: dividing the area by the semiperimeter gives radius 3k/2. Distance method: equate the distances to SQ and QR to obtain 3h/5 = 4k − h.",
+            "part": "c.ii"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Area method: the incentre lies on x = 2 and its y-coordinate is 5 + 4k − 3k/2 = 5 + 5k/2. Distance method: solve for h = 5k/2 and hence radius 3k/2.",
+            "part": "c.ii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The incircle has equation (x−2)²+(y−5−5k/2)²=9k²/4.",
+            "part": "c.ii"
+          },
+          {
+            "kind": "M",
+            "marks": 1,
+            "text": "Award the method mark for the tangent-distance condition |13 − 5 − 5k/2| = 3k/2, or for the top and bottom tangency conditions. The two branches give 2 and 8.",
+            "part": "c.iii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "The solution set for k is {2,8}.",
+            "part": "c.iii"
+          },
+          {
+            "kind": "A",
+            "marks": 1,
+            "text": "Verdict: Agree. Award this mark for a conclusion supported by calculations showing that both values are positive and exhaust the possible horizontal tangencies.",
+            "part": "c.iii"
+          }
+        ],
+        "partPages": {
+          "a": 5,
+          "b": 5,
+          "c.i": 5,
+          "c.ii": 6,
+          "c.iii": 6
+        }
+      }
+    }
+  ],
+  "downloads": {
+    "marking": "marking.pdf",
+    "feedback": "feedback.pdf"
+  }
+}

@@ -1,5 +1,78 @@
 [
   {
+    "id": "92ccdea6ce7e1dc809339189295677a4f9689695bac93895055196f1410cfae1",
+    "title": "數學卷一 乙部模擬卷（35 分）",
+    "displayTitle": "DSE 數學卷一乙部模擬卷（35 分）",
+    "english": "Paper 1 · Section B",
+    "count": 5,
+    "marks": 35,
+    "numbers": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "coverQuestion": 18,
+    "cover": "figures/7cd306fb827b4bd6d1153a849fc7251af65b8b046847448a7c3bddc7876a158e.png",
+    "featured": [
+      {
+        "q": 18,
+        "topic": "續三角學",
+        "description": "圖（I）顯示一張凸箏形紙卡 ABCD。",
+        "en": "figures/7cd306fb827b4bd6d1153a849fc7251af65b8b046847448a7c3bddc7876a158e.png",
+        "zh": "figures/7cd306fb827b4bd6d1153a849fc7251af65b8b046847448a7c3bddc7876a158e.png"
+      }
+    ]
+  },
+  {
+    "id": "e25059ed25a85d891b92f19eea8b1a4e4d682e4c03fdc6a699fb5fb62026769e",
+    "title": "數學卷一 完整模擬卷（105 分）",
+    "displayTitle": "DSE 數學卷一完整模擬卷（105 分）",
+    "english": "Paper 1 · Full mock paper",
+    "count": 19,
+    "marks": 105,
+    "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "coverQuestion": 7,
+    "cover": "figures/8ffb5da07a9c830e5b7d683b69371a5fa43ef8bdc1128b1430f3641323fb4735.png",
+    "featured": [
+      {
+        "q": 7,
+        "topic": "圓的性質",
+        "description": "圖中，AC 是圓 ABCD 的直徑，弦 BD 與 AC 相交於 E。",
+        "en": "figures/8ffb5da07a9c830e5b7d683b69371a5fa43ef8bdc1128b1430f3641323fb4735.png",
+        "zh": "figures/8ffb5da07a9c830e5b7d683b69371a5fa43ef8bdc1128b1430f3641323fb4735.png"
+      },
+      {
+        "q": 18,
+        "topic": "續三角學",
+        "description": "圖（I）顯示一張凸箏形紙卡 ABCD。",
+        "en": "figures/7cd306fb827b4bd6d1153a849fc7251af65b8b046847448a7c3bddc7876a158e.png",
+        "zh": "figures/7cd306fb827b4bd6d1153a849fc7251af65b8b046847448a7c3bddc7876a158e.png"
+      }
+    ]
+  },
+  {
     "id": "d3960457db4d25bab7d9f6c78c55c3dbb40663007900fdb6f37a22574cab41b0",
     "title": "數學卷一 A1 模擬卷",
     "displayTitle": "DSE 卷一 A(1) 模擬卷",

@@ -123,12 +123,13 @@ export function sourceFor(paper, question, language, part) {
   const item = question?.[language];
   const base = new URL("data/" + paper.id + "/", document.baseURI);
   const pdf = new URL(language + ".pdf", base);
-  if (item) pdf.hash = "page=" + item.page;
+  const page = item?.partPages?.[part] ?? item?.page ?? null;
+  if (page !== null) pdf.hash = "page=" + page;
   return {
     paper: paper.title, display_title: paper.displayTitle || paper.title, practice_id: paper.id,
     question: question?.q ?? null, part, part_label: partLabel(part), language,
     marks: question?.marks ?? paper.marks, pdf_name: paper.pdfNames[language],
-    pdf_page: item?.page ?? null, pdf_url: pdf.href, source_file: paper.sourceFile,
+    pdf_page: page, pdf_url: pdf.href, source_file: paper.sourceFile,
     question_url: new URL(linkTo(paper.id, question?.q ?? "paper", language, part), document.baseURI).href,
     question_text: item?.stem ?? "", figure_url: item?.figure ? new URL(item.figure, base).href : null,
   };

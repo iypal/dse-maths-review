@@ -2,7 +2,7 @@ import {
   atPosition, categories, copyValue, exportReviews, linkTo, partLabel, position,
   preferredLanguage, ratingLines, rememberLanguage, reviews, savedOnDevice,
   setField, sharedValues, sourceFor, uniqueQuestions,
-} from "./review.js?v=2";
+} from "./review.js?v=3";
 
 const main = document.querySelector("#main");
 const viewer = document.querySelector("#viewer");
@@ -17,6 +17,7 @@ const esc = value => String(value ?? "").replace(/[&<>"']/g, c => (
 ));
 const selected = yes => yes ? " selected" : "";
 const fileURL = (id, file) => "data/" + id + "/" + file;
+const mathHTML = value => esc(value).replace(/\^(\d+)/g, "<sup>$1</sup>");
 const folderLink = id => "#reviews=" + encodeURIComponent(id);
 const arrow = '<span class="arrow" aria-hidden="true">↗</span>';
 const featureKey = "maths-review:featured:" + location.pathname.replace(/index\.html$/, "");
@@ -118,7 +119,7 @@ function home(entering) {
 }
 
 function leadHTML(lead, table) {
-  if (!table) return lead ? `<p class="stem-lead">${esc(lead)}</p>` : "";
+  if (!table) return lead ? `<p class="stem-lead">${mathHTML(lead)}</p>` : "";
   // The student packet includes a plain-text copy of the table for feedback exports.
   const intro = lead.split("\n").slice(0, -(table.rows.length + 1)).join("\n");
   const rows = table.rows.map(([stem, leaves]) => `<tr><th scope="row">${esc(stem)}</th>
@@ -143,9 +144,13 @@ function splitStem(item, parts) {
   const lead = stem.slice(0,starts[0]?.start ?? stem.length).trim();
   return leadHTML(lead, table) + starts.map(({part, token, body}, i) =>
     `<div class="subquestion${active.part === part ? " targeted" : ""}"><span>${esc(token)}</span>
-      <p>${esc(stem.slice(body, starts[i+1]?.start ?? stem.length).trim())}</p></div>`).join("");
+      <p>${mathHTML(stem.slice(body, starts[i+1]?.start ?? stem.length).trim())}</p></div>`).join("");
 }
-function marking(item, lang) {
+function downloadLink(paper, key, title) {
+  const file = paper.downloads?.[key];
+  return file ? `<a class="link-button" href="${esc(fileURL(paper.id,file))}" download="${esc(paper.title + " - " + title + ".pdf")}">下載${esc(title)} PDF</a>` : "";
+}
+function marking(item, lang, paper) {
   if (!item.rubric?.length) return "";
   return `<details class="marking"><summary>查看參考答案與評分</summary>
     <div class="marking-body" lang="${lang === "en" ? "en" : "zh-Hant-HK"}">
@@ -153,6 +158,7 @@ function marking(item, lang) {
       <h3>${lang === "en" ? "Marking scheme" : "評分步驟"}</h3>
       <ol>${item.rubric.map(s=>`<li><b>${s.marks}${esc(s.kind)}</b><span>${s.part && s.part !== "whole" ? esc(partLabel(s.part))+" " : ""}${esc(s.text)}</span></li>`).join("")}</ol>
       <p class="grading-key">${lang === "en" ? "M · Method　 A · Accuracy" : "M · 方法分　 A · 答案分"}</p>
+      ${downloadLink(paper, "marking", "雙語評分參考")}
     </div></details>`;
 }
 
@@ -213,8 +219,8 @@ function paperScreen(keepOpen, showMarking) {
       <div class="lang-switch" aria-label="題目語言">${languages.map(l=>`<a data-language="${l}" class="${l===language?"on":""}" href="${linkTo(paper.id,number,l,active.part)}"${l===language ? ' aria-current="true"' : ""}>${l==="zh"?"中文":"English"}</a>`).join("")}</div></div>
     <div class="reader-columns"><div class="question-column"><section class="question-sheet">
       <div class="sheet-title"><h2><a href="${esc(source.question_url)}" title="${question ? "題目連結" : "試卷連結"}">${question ? `<span class="mono">Q${pad(number)}</span>` : "全卷回顧"}</a></h2><span class="mark">${question ? question.marks+" 分" : paper.count+" 題 · "+paper.marks+" 分"}</span></div>
-      ${question ? `<div class="stem" lang="${language==="en"?"en":"zh-Hant-HK"}">${splitStem(item,question.parts)}</div>${figure}${marking(item,language)}` : '<p class="overall-copy">全卷總評可以留空。在這裡可以一併複製已填的逐題評語和總評。</p>'}
-      <div class="sheet-source"><button class="link-button" data-action="pdf">查看原卷${item ? " · 第 "+item.page+" 頁" : ""}</button></div></section>
+      ${question ? `<div class="stem" lang="${language==="en"?"en":"zh-Hant-HK"}">${splitStem(item,question.parts)}</div>${figure}${marking(item,language,paper)}` : '<p class="overall-copy">全卷總評可以留空。在這裡可以一併複製已填的逐題評語和總評。</p>'}
+      <div class="sheet-source"><button class="link-button" data-action="pdf">查看原卷${item ? " · 第 "+source.pdf_page+" 頁" : ""}</button>${question ? "" : downloadLink(paper,"feedback","試做回饋表")}</div></section>
       <div class="turn-page">${prevLink}<span>${question ? (index+1)+" / "+paper.count : "全卷"}</span>${nextLink}</div>
       <section class="question-index"><h2>題號</h2><div class="index-grid">${questionGrid()}</div>
         ${question ? `<div class="index-footer"><a href="${nav("paper")}">全卷總評 →</a></div>` : ""}</section></div>
@@ -530,7 +536,7 @@ window.addEventListener("storage",event=>{
 });
 document.querySelector(".skip").addEventListener("click",e=>{e.preventDefault(); main.focus();});
 try {
-  catalog=await loadJSON("data/catalog.json",6);
+  catalog=await loadJSON("data/catalog.json",7);
   await render();
 } catch {
   main.innerHTML='<div class="wrap empty"><h1>試卷暫時未能載入</h1><p>請重新整理頁面再試。</p></div>';
